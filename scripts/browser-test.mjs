@@ -29,6 +29,7 @@
 //     { "shot": "home" },                  // screenshot + automatic layout checks (no page overflow)
 //     { "tapEval": "<js returning a selector>" },  // also clickEval: tap/click an element chosen at run time
 //     { "keyUntil": "ArrowRight", "until": "<js boolean>", "max": 8 },  // press until true
+//     { "offline": true }, { "reload": true }  // emulate no network; reload the page (service worker test)
 //     { "repeat": 4, "steps": [ ... ] }    // nested steps, run n times
 //   ]
 // }
@@ -238,6 +239,16 @@ async function runSize(port, baseUrl, scn, sizeName, outDir) {
         await key(cdp, s.keyUntil); await sleep(s.after ?? 200);
       }
       throw new Error(`keyUntil ${s.keyUntil}: never true: ${s.until}`);
+    }
+    if ('offline' in s) {
+      await cdp.send('Network.emulateNetworkConditions', { offline: !!s.offline, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
+      return `offline ${!!s.offline}`;
+    }
+    if ('reload' in s) {
+      const done = new Promise((res) => cdp.on((m) => { if (m.method === 'Page.loadEventFired') res(); }));
+      await cdp.send('Page.reload', { ignoreCache: false });
+      await Promise.race([done, sleep(10000)]); await sleep(s.after ?? 400);
+      return 'reload';
     }
     if ('wait' in s) { await sleep(s.wait); return `wait ${s.wait}`; }
     if ('waitFor' in s) {

@@ -4,11 +4,6 @@
   "sizes": [
     "desktop"
   ],
-  "allowFailedRequests": [
-    "manifest.webmanifest",
-    "sw.js",
-    "fetching the script"
-  ],
   "steps": [
     {
       "eval": "window.__len0=history.length;1"

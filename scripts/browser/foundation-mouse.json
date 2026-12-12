@@ -5,11 +5,6 @@
     "tv",
     "desktop"
   ],
-  "allowFailedRequests": [
-    "manifest.webmanifest",
-    "sw.js",
-    "fetching the script"
-  ],
   "steps": [
     {
       "eval": "(() => { const p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { const m = String(this.src || '').match(/demo\\.find\\.([a-z]+)/); if (m) window.__find = m[1]; return p.apply(this, arguments); }; return true; })()",

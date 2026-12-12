@@ -5,11 +5,6 @@
     "tv",
     "tablet"
   ],
-  "allowFailedRequests": [
-    "manifest.webmanifest",
-    "sw.js",
-    "fetching the script"
-  ],
   "steps": [
     {
       "eval": "(()=>{const mk=(p)=>({index:0,connected:true,axes:[0,0],buttons:Array.from({length:16},(_,i)=>({pressed:i===0&&p}))});window.__pad=false;navigator.getGamepads=()=>[mk(window.__pad)];return [navigator.userActivation.hasBeenActive]})()",
