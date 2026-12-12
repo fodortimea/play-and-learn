@@ -24,6 +24,24 @@
       "equals": true
     },
     {
+      "eval": "fetch('assets/voice/hu/core.welcome.m4a', {headers: {Range: 'bytes=0-99'}}).then(async r => [r.status, (await r.arrayBuffer()).byteLength, r.headers.get('Content-Range')])",
+      "truthy": true
+    },
+    {
+      "eval": "fetch('assets/voice/hu/core.welcome.m4a', {headers: {Range: 'bytes=0-99'}}).then(async r => [r.status, (await r.arrayBuffer()).byteLength])",
+      "equals": [
+        206,
+        100
+      ]
+    },
+    {
+      "eval": "fetch('assets/voice/hu/core.welcome.m4a').then(async r => [r.status, (await r.arrayBuffer()).byteLength > 1000])",
+      "equals": [
+        200,
+        true
+      ]
+    },
+    {
       "eval": "(() => { const p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { const m = String(this.src || '').match(/demo\\.find\\.([a-z]+)/); if (m) window.__find = m[1]; return p.apply(this, arguments); }; return true; })()",
       "equals": true
     },

@@ -32,7 +32,7 @@ test('every file needed offline is precached', () => {
   const needed = [
     'index.html', 'manifest.webmanifest',
     ...walk('css'), ...walk('js'), ...walk('lang'),
-    ...walk('assets/voice/hu'), ...walk('assets/shared'),
+    ...walk('assets'),
   ];
   for (const f of needed) assert.ok(list.includes(f), `not in sw.js PRECACHE: ${f}`);
 });
@@ -43,4 +43,18 @@ test('precache paths are relative and unique', () => {
   }
   assert.equal(new Set(list).size, list.length, 'duplicate entries');
   assert.ok(list.includes('./'));
+});
+
+test('parseRange handles bytes=a-b, a-, -n and out of range', () => {
+  const body = src.match(/RANGE-START\n([\s\S]*?)\/\/ RANGE-END/)[1];
+  const parseRange = new Function(`${body}; return parseRange;`)();
+  assert.deepEqual(parseRange('bytes=0-99', 1000), { start: 0, end: 99 });
+  assert.deepEqual(parseRange('bytes=900-', 1000), { start: 900, end: 999 });
+  assert.deepEqual(parseRange('bytes=-100', 1000), { start: 900, end: 999 });
+  assert.deepEqual(parseRange('bytes=0-5000', 1000), { start: 0, end: 999 });
+  assert.deepEqual(parseRange('bytes=-5000', 1000), { start: 0, end: 999 });
+  assert.equal(parseRange('bytes=1000-', 1000), null);
+  assert.equal(parseRange('bytes=5-2', 1000), null);
+  assert.equal(parseRange('bytes=-', 1000), null);
+  assert.equal(parseRange('items=0-1', 1000), null);
 });
