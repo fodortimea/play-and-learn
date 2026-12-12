@@ -130,7 +130,7 @@ Plain HTML, CSS and JavaScript ES modules; no framework, no build step, no runti
 
 ```sh
 python3 -m http.server 8000      # serve locally, open http://localhost:8000
-node scripts/browser-test.mjs <scenario>   # headless Chrome: play a scenario, screenshots at TV/tablet/desktop (built in H-8, before M0-T1 is reviewed)
+node scripts/browser-test.mjs <scenario>   # headless Chrome: play a scenario, screenshots at TV/tablet/desktop (self-test: bash scripts/browser/selftest/run.sh)
 bash scripts/check.sh            # syntax + JSON + unit tests + invariants (what the Stop hook runs)
 bash scripts/check-invariants.sh # invariant sweep only (--file <path> for one file)
 node --test tests/               # unit tests (pure logic only)

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><title>browser-test fixture</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;font:20px sans-serif}button{font:inherit;padding:20px;margin:20px}
+#overlay{display:none;position:fixed;inset:0;background:#0008}#overlay.on{display:block}
+body.bad #wide{width:150vw;height:50px;background:#c00}</style></head>
+<body>
+<button id="a">A</button><button id="b">B</button>
+<div id="overlay"><button id="keep">keep</button></div>
+<div id="wide"></div>
+<script>
+const a = document.getElementById('a'), b = document.getElementById('b'), ov = document.getElementById('overlay');
+a.focus();
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight') b.focus();
+  if (e.key === 'Escape') { ov.classList.add('on'); document.getElementById('keep').focus(); }
+});
+document.addEventListener('touchend', () => { document.body.dataset.touched = 'yes'; });
+b.addEventListener('click', () => { document.body.dataset.clicked = 'yes'; });
+if (location.hash === '#bad') { document.body.classList.add('bad'); console.error('deliberate error'); }
+</script></body></html>
