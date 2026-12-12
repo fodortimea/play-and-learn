@@ -85,7 +85,11 @@ EOF
             grep_report INV-11 "$DIALOG_RE" "$f" "no alert/confirm/prompt: they freeze controller input on the TV"
             grep_report LAZY "$LAZY_RE" "$f" "stub presented as code ('No laziness')"
         fi
-        grep_report INV-8 "$BARE_IMPORT_RE" "$f" "bare import specifier; no runtime dependencies, import with ./ or ../ (ADR-1)"
+        if is_test "$f"; then   # tests are never served: Node built-ins (node:test, node:assert) are allowed, nothing else
+            grep_report INV-8 "$BARE_IMPORT_RE" "$f" "bare import specifier in a test (only node: built-ins are allowed there)" "node:"
+        else
+            grep_report INV-8 "$BARE_IMPORT_RE" "$f" "bare import specifier; no runtime dependencies, import with ./ or ../ (ADR-1)"
+        fi
         is_test "$f" && grep_report TEST "$FOCUS_RE" "$f" "focused/skipped test (never weaken tests to get green)"
         ;;
     esac

@@ -27,6 +27,8 @@
 //     { "expectFocused": "[data-action=keep-playing]" }, // document.activeElement matches
 //     { "eval": "document.querySelectorAll('.choice').length", "equals": 3 },
 //     { "shot": "home" },                  // screenshot + automatic layout checks (no page overflow)
+//     { "tapEval": "<js returning a selector>" },  // also clickEval: tap/click an element chosen at run time
+//     { "keyUntil": "ArrowRight", "until": "<js boolean>", "max": 8 },  // press until true
 //     { "repeat": 4, "steps": [ ... ] }    // nested steps, run n times
 //   ]
 // }
@@ -192,7 +194,7 @@ async function runSize(port, baseUrl, scn, sizeName, outDir) {
       errors.push('console.error: ' + m.params.args.map((a) => a.value ?? a.description ?? '').join(' ').slice(0, 200));
     if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error') {
       const u = m.params.entry.url || '';
-      if (!allow.some((s) => u.includes(s))) errors.push('log: ' + m.params.entry.text.slice(0, 160) + (u ? ` (${u.replace(baseUrl, '')})` : ''));
+      if (!allow.some((s) => u.includes(s) || m.params.entry.text.includes(s))) errors.push('log: ' + m.params.entry.text.slice(0, 160) + (u ? ` (${u.replace(baseUrl, '')})` : ''));
     }
     if (m.method === 'Network.responseReceived' && m.params.response.status >= 400) {
       const u = m.params.response.url;
@@ -222,6 +224,20 @@ async function runSize(port, baseUrl, scn, sizeName, outDir) {
       for (const type of ['mouseMoved', 'mousePressed', 'mouseReleased'])
         await cdp.send('Input.dispatchMouseEvent', { type, x: c.x, y: c.y, button: 'left', clickCount: 1 });
       await sleep(s.after ?? 150); return `click ${s.click}`;
+    }
+    if ('tapEval' in s || 'clickEval' in s) {
+      // the expression returns a selector, e.g. computed from what the page just said
+      const sel = await evaluate(cdp, s.tapEval || s.clickEval);
+      if (!sel) throw new Error(`no selector from ${s.tapEval || s.clickEval}`);
+      return step('tapEval' in s ? { tap: sel, after: s.after } : { click: sel, after: s.after }, label);
+    }
+    if ('keyUntil' in s) {
+      // press a key until the expression is true (e.g. focus reached a target); fails after max presses
+      for (let n = 0; n <= (s.max ?? 8); n++) {
+        if (await evaluate(cdp, s.until)) return `keyUntil ${s.keyUntil} (${n} presses)`;
+        await key(cdp, s.keyUntil); await sleep(s.after ?? 200);
+      }
+      throw new Error(`keyUntil ${s.keyUntil}: never true: ${s.until}`);
     }
     if ('wait' in s) { await sleep(s.wait); return `wait ${s.wait}`; }
     if ('waitFor' in s) {
@@ -299,7 +315,7 @@ async function main() {
       const ok = !r.aborted && !bad.length && !r.errors.length && !r.failed.length;
       allOk &&= ok;
       console.log(`\n[${ok ? 'PASS' : 'FAIL'}] ${s} ${SIZES[s].join('x')}: ${r.results.filter((x) => x.ok).length} steps ok, ${bad.length} failed`);
-      for (const x of r.results) if (!x.ok || x.d.startsWith('shot')) console.log(`  ${x.ok ? '✓' : '✗'} ${x.label} ${x.d}`);
+      for (const x of r.results) if (!x.ok || x.d.startsWith('shot') || x.d.startsWith('eval')) console.log(`  ${x.ok ? '✓' : '✗'} ${x.label} ${x.d}`);
       for (const e of r.errors) console.log(`  ✗ ${e}`);
       for (const f of r.failed) console.log(`  ✗ request failed: ${f}`);
     }

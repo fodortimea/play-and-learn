@@ -1,0 +1,140 @@
+{
+  "name": "foundation-keyboard",
+  "path": "index.html",
+  "sizes": [
+    "tv",
+    "desktop"
+  ],
+  "allowFailedRequests": [
+    "manifest.webmanifest",
+    "sw.js"
+  ],
+  "steps": [
+    {
+      "eval": "(() => { const p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { const m = String(this.src || '').match(/demo\\.find\\.([a-z]+)/); if (m) window.__find = m[1]; return p.apply(this, arguments); }; return true; })()",
+      "equals": true
+    },
+    {
+      "expectFocused": ".btn--play"
+    },
+    {
+      "shot": "start"
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "waitFor": ".screen--home"
+    },
+    {
+      "expectFocused": ".btn--tile"
+    },
+    {
+      "shot": "home"
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "waitFor": ".screen--levels"
+    },
+    {
+      "shot": "levels"
+    },
+    {
+      "keyUntil": "ArrowRight",
+      "until": "document.activeElement === document.querySelectorAll('.btn--level')[1]",
+      "max": 3
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "waitFor": ".screen--game",
+      "timeout": 6000
+    },
+    {
+      "wait": 2600
+    },
+    {
+      "shot": "game-3-choices"
+    },
+    {
+      "keyUntil": "ArrowRight",
+      "until": "(() => { const s = (window.__find ? '.btn--choice[data-color=\"' + window.__find + '\"]' : null); const a = document.activeElement; return !!s && a.matches('.btn--choice') && !a.matches(s); })()",
+      "max": 3
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "wait": 2500
+    },
+    {
+      "expectVisible": ".btn--choice.is-wrong"
+    },
+    {
+      "shot": "wrong-answer"
+    },
+    {
+      "key": "Escape"
+    },
+    {
+      "waitFor": ".overlay"
+    },
+    {
+      "expectFocused": ".btn--dialog-primary"
+    },
+    {
+      "shot": "go-home-overlay",
+      "settle": 500
+    },
+    {
+      "key": "Escape"
+    },
+    {
+      "expectHidden": ".overlay"
+    },
+    {
+      "repeat": 4,
+      "steps": [
+        {
+          "keyUntil": "ArrowLeft",
+          "until": "(() => { const c = [...document.querySelectorAll('.btn--choice:not([aria-disabled=true])')]; return document.activeElement === c[0]; })()",
+          "max": 4
+        },
+        {
+          "keyUntil": "ArrowRight",
+          "until": "(() => { const s = (window.__find ? '.btn--choice[data-color=\"' + window.__find + '\"]' : null); return !!s && document.activeElement.matches(s); })()",
+          "max": 4
+        },
+        {
+          "key": "Enter"
+        },
+        {
+          "wait": 2800
+        }
+      ]
+    },
+    {
+      "waitFor": ".screen--celebration",
+      "timeout": 9000
+    },
+    {
+      "shot": "celebration",
+      "settle": 900
+    },
+    {
+      "expectFocused": ".btn--home"
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "waitFor": ".screen--home"
+    },
+    {
+      "expectFocused": ".btn--tile"
+    }
+  ]
+}
