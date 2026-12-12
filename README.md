@@ -4,14 +4,19 @@ Simple educational games for young children who are new to screens, playable on 
 
 - Plain HTML + vanilla JavaScript, no build step.
 - Live site: https://fodortimea.github.io/play-and-learn/
-- Plan and game designs: [PLAN.md](PLAN.md)
+- Plan and game designs: [docs/PLAN.md](docs/PLAN.md)
 
 ## Run locally
 
 ```sh
-python3 -m http.server
+python3 -m http.server 8000
 # open http://localhost:8000
+bash scripts/check.sh   # syntax, JSON, unit tests, invariants
 ```
+
+## How it's built
+
+Built with Claude Code under the ALGOL harness: see [CLAUDE.md](CLAUDE.md) and `.claude/` (ledger, decisions, agents, hooks). One game at a time, each on a `game/<n>-<name>` branch; releases are merged and pushed by a human.
 
 ## Controls
 

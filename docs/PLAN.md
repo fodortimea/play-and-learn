@@ -27,9 +27,9 @@ Each game is finished, tested on the TV and played by the kids before the next o
 | # | Game | Learning goal |
 |---|------|---------------|
 | 0 | **Foundation** (shell, input, asset loading) | — |
-| 1 | ♻️ Recycling Factory | Sorting, recycling, ecology |
-| 2 | 🤖 Robot Factory | Planning, sequencing, loops |
-| 3 | 🦕 Dinosaur Detective | Noticing details, spatial puzzles, prehistoric life |
+| 1 | 🦕 Dinosaur Detective (moved first for the wow factor, user decision 2026-12-12) | Noticing details, spatial puzzles, prehistoric life |
+| 2 | ♻️ Recycling Factory | Sorting, recycling, ecology |
+| 3 | 🤖 Robot Factory | Planning, sequencing, loops |
 | 4 | 🧪 Magic Laboratory | Cause and effect, color mixing, states of matter |
 | 5 | 🌱 Little Farmer | Plant life cycles, what plants need, seasons |
 | 6 | 🥁 Music Adventure | Rhythm, pitch, listening memory |
@@ -49,6 +49,14 @@ Each game is finished, tested on the TV and played by the kids before the next o
 
 ## 3. Game designs
 
+**Accept, for every game milestone** (plus anything specific listed with the game):
+1. All three levels are playable start to finish with controller, keyboard and touch.
+2. Every instruction is spoken from a recorded clip; a child who can't read can play without help after the first try.
+3. A wrong answer never ends the game: gentle sound, spoken hint, retry.
+4. The game's learning goal is visible in play (the parent can say what it teaches after watching).
+5. All assets are credited in `CREDITS.md` with an allowed license; `bash scripts/check.sh` is green.
+6. Kid test: the user watches both children play on the TV; findings are fixed or explicitly accepted by the user.
+
 ### 0. Foundation
 - Menus: Home (game tiles) → Level choice (⭐ / ⭐⭐ / ⭐⭐⭐) → Game → Celebration.
 - Input: Gamepad API (D-pad or left stick, A/X select, B back, Y repeat), keyboard and TV-remote arrows, touch and mouse. Moving around a screen picks the nearest button in the direction pressed.
@@ -57,7 +65,8 @@ Each game is finished, tested on the TV and played by the kids before the next o
 - Asset loader: preloads each game's images and sounds behind a short loading screen.
 - `CREDITS.md`, plus a license check for every asset (see section 4).
 - A home button during a game asks "Go home?" first, so a stray press of B doesn't end the game.
-- The existing `js/core.js` already covers most of this. It needs the asset loader, file-based sounds, voice clips, the stylesheet, the switch to JavaScript modules, and the star counter removed.
+- **Accept:** (1) on desktop Chrome at `http://localhost:8000`, the start screen → home → level → demo game → celebration → home loop works with keyboard only, mouse only, and a controller; (2) the same loop works by touch on a tablet; (3) every line the child hears plays from a recorded Hungarian clip, and a deleted clip falls back to the browser's Hungarian voice without an error; (4) back during a game asks "go home?" with "keep playing" focused; (5) after one online visit the app loads with the network off; (6) `bash scripts/check.sh` is green; (7) the user confirms the loop on the real TV with the controller (M0-U1).
+- The pre-harness draft (`docs/drafts/core-draft.js`, `docs/drafts/index-draft.html`) covers much of this and is the reference for milestone 0. Still missing: the asset loader, file-based sounds, voice clips, the stylesheet, the switch to JavaScript modules, and removing the star counter.
 
 ### 1. ♻️ Recycling Factory
 A conveyor belt brings items one by one. Steer each item into the right bin.
@@ -75,13 +84,12 @@ Guide a robot across a factory floor grid to deliver parts.
 - **⭐⭐⭐**: Plan first: build a list of arrow steps, then press ▶ and watch the robot run it. Fix the list if it bumps into something. Later puzzles add a "repeat ×2" block (a first taste of loops).
 - Assets: robot sprite with animations, factory floor tiles, crates, conveyor pieces.
 
-### 3. 🦕 Dinosaur Detective
-Dig up fossils in a sand grid, then assemble the skeleton.
-- **⭐**: Dig (select tiles) until all bones are found, then place 3 large pieces into their outline.
-- **⭐⭐**: More pieces (5–6), and some bones need turning to fit (rotate with a button).
-- **⭐⭐⭐**: Clue digging: "The skull is next to the rock". Then match the skeleton to the living dinosaur and hear one fact ("T-Rex ate meat. Look at its sharp teeth!").
-- Dinosaurs: T-Rex, Triceratops, Stegosaurus, Brachiosaurus, Pteranodon (strictly a flying reptile, not a dinosaur, which is itself a fact to share).
-- Assets: dinosaur illustrations and matching skeleton pieces (likely the hardest art to find; may draw simplified skeletons as SVG), sand/digging sounds.
+### 3. 🦕 Dinosaur Detective (built first)
+**Detailed plan: [`docs/games/dinosaur-detective.md`](games/dinosaur-detective.md)** (levels, art sources, words, code, tasks).
+Dig up fossil bones, clean them, assemble the skeleton, then see **how the creature looked** with a few true facts (and the real skeleton in a museum photo). 20 real prehistoric creatures, two of them from Romania. No classification quiz.
+- **⭐ / ⭐⭐ (mode A):** one creature per round: dig → clean → assemble → how it looked. Fewer peeking bones and turned pieces at ⭐⭐.
+- **⭐⭐⭐ (mode B):** bones of 2–3 creatures mixed in one field; sort them onto the right outline and assemble.
+- Assets: stylised skeletons in one skeletal-diagram look, made by the `skeleton-artist` agent from free modern references (old outdated drawings rejected); life looks and museum photos under CC0 / CC BY / CC BY-SA / public domain. Sound optional.
 
 ### 4. 🧪 Magic Laboratory
 A friendly lab with jars, a cauldron, a burner and a freezer.
@@ -202,7 +210,7 @@ Rules that come with hosting:
 - `.nojekyll` file in the root, so GitHub serves every file as-is.
 - Bump the offline cache version on each release so devices pick up changes.
 
-**Daily workflow:** run `python3 -m http.server` in the project folder, open `http://localhost:8000`, commit and push when done.
+**Daily workflow:** run `python3 -m http.server 8000` in the project folder and open `http://localhost:8000`. Agents build each game on a branch `game/<n>-<name>` under the ALGOL harness (`CLAUDE.md`); the user merges to `main` and pushes, and GitHub Pages publishes it.
 
 ## 6. Project structure
 
@@ -211,18 +219,23 @@ index.html              single page; one click unlocks sound for the session
 manifest.webmanifest    app icon/name for "add to home screen"
 sw.js                   offline cache
 css/style.css
-js/core.js              input, focus, voice, sounds, screens, round runner, asset loader
-js/games/<game>.js      one file per game, self-registering
-lang/hu.json            all spoken and written text (Hungarian)
-assets/voice/hu/        generated voice clips
+js/core/                input, focus, voice, audio, storage, screens, round runner (the only place for platform APIs)
+js/games/<game>.js      one module per game; pure logic tested separately
+lang/hu.json            all spoken and written text (Hungarian), key -> text
+assets/voice/hu/        generated voice clips, one per key
 assets/<game>/...       images and sounds per game
-assets/shared/...       UI sounds, celebration, etc.
+assets/shared/...       UI sounds, icons
 tools/make-voice.sh     generates voice clips from lang/hu.json
+tests/                  unit tests for pure logic (node --test, no npm)
 CREDITS.md              asset licenses
+CLAUDE.md, .claude/     ALGOL harness: rules, ledger, ADRs, agents, skills, hooks
+scripts/                check.sh (all checks), check-invariants.sh
+docs/                   this plan, drafts, spike findings
 ```
 
 ## 7. Testing (per game)
 
+0. `bash scripts/check.sh`: syntax, JSON, unit tests and invariants (also run automatically by the harness).
 1. Desktop Chrome: keyboard, mouse, and a USB or Bluetooth controller.
 2. Tablet: touch, portrait and landscape.
 3. TV: the real setup, readable from the sofa, controller.
