@@ -1,0 +1,71 @@
+{
+  "name": "foundation-mouse",
+  "path": "index.html",
+  "sizes": [
+    "tv",
+    "desktop"
+  ],
+  "steps": [
+    {
+      "eval": "(() => { const p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { const m = String(this.src || '').match(/demo\\.find\\.([a-z]+)/); if (m) window.__find = m[1]; return p.apply(this, arguments); }; return true; })()",
+      "equals": true
+    },
+    {
+      "click": ".btn--play"
+    },
+    {
+      "waitFor": ".screen--home"
+    },
+    {
+      "click": ".btn--tile"
+    },
+    {
+      "waitFor": ".screen--levels"
+    },
+    {
+      "click": ".level-row .btn--level:nth-child(1)"
+    },
+    {
+      "waitFor": ".screen--game",
+      "timeout": 6000
+    },
+    {
+      "wait": 2600
+    },
+    {
+      "eval": "document.querySelectorAll('.btn--choice').length",
+      "equals": 2
+    },
+    {
+      "shot": "game-2-choices"
+    },
+    {
+      "repeat": 4,
+      "steps": [
+        {
+          "clickEval": "(window.__find ? '.btn--choice[data-color=\"' + window.__find + '\"]' : null)"
+        },
+        {
+          "wait": 2800
+        }
+      ]
+    },
+    {
+      "waitFor": ".screen--celebration",
+      "timeout": 9000
+    },
+    {
+      "shot": "celebration",
+      "settle": 900
+    },
+    {
+      "click": ".btn--home"
+    },
+    {
+      "waitFor": ".screen--home"
+    },
+    {
+      "expectFocused": ".btn--tile"
+    }
+  ]
+}

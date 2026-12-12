@@ -1,0 +1,10 @@
+{ "name": "selftest-pass", "path": "fixture.html", "sizes": ["desktop", "tablet"],
+  "steps": [
+    { "expectFocused": "#a" },
+    { "key": "ArrowRight" }, { "expectFocused": "#b" },
+    { "click": "#b" }, { "eval": "document.body.dataset.clicked", "equals": "yes" },
+    { "tap": "#a" }, { "eval": "document.body.dataset.touched", "equals": "yes" },
+    { "key": "Escape" }, { "waitFor": "#overlay" }, { "expectFocused": "#keep" },
+    { "repeat": 2, "steps": [ { "wait": 10 } ] },
+    { "shot": "overlay" }
+  ] }

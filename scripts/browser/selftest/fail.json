@@ -1,0 +1,2 @@
+{ "name": "selftest-fail", "path": "fixture.html#bad", "sizes": ["desktop"],
+  "steps": [ { "shot": "bad" } ] }

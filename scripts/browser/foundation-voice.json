@@ -1,0 +1,75 @@
+{
+  "name": "foundation-voice",
+  "path": "index.html",
+  "sizes": [
+    "desktop"
+  ],
+  "steps": [
+    {
+      "eval": "(() => { window.__srcs = []; window.__speaks = []; const p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__srcs.push(String(this.src).split('/').pop()); const m = String(this.src).match(/demo\\.find\\.([a-z]+)/); if (m) window.__find = m[1]; return p.apply(this, arguments); }; if (window.speechSynthesis) { const s = speechSynthesis.speak.bind(speechSynthesis); speechSynthesis.speak = (u) => { window.__speaks.push(u.text); return s(u); }; } return true; })()",
+      "equals": true
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "waitFor": ".screen--home"
+    },
+    {
+      "wait": 3500
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "waitFor": ".screen--levels"
+    },
+    {
+      "wait": 1800
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "waitFor": ".screen--game",
+      "timeout": 6000
+    },
+    {
+      "wait": 3200
+    },
+    {
+      "repeat": 4,
+      "steps": [
+        {
+          "clickEval": "(window.__find ? '.btn--choice[data-color=\"' + window.__find + '\"]' : null)"
+        },
+        {
+          "wait": 3000
+        }
+      ]
+    },
+    {
+      "waitFor": ".screen--celebration",
+      "timeout": 9000
+    },
+    {
+      "wait": 3000
+    },
+    {
+      "eval": "window.__srcs.filter(s => !s.endsWith('.m4a')).length",
+      "equals": 0
+    },
+    {
+      "eval": "window.__srcs.length >= 10",
+      "equals": true
+    },
+    {
+      "eval": "window.__speaks.length",
+      "equals": 0
+    },
+    {
+      "eval": "[...new Set(window.__srcs)].join(' ')",
+      "truthy": true
+    }
+  ]
+}

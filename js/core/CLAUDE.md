@@ -1,0 +1,13 @@
+# js/core — edge rules
+
+The engine every game uses: screens, input and focus, audio, voice, storage, the round runner and the celebration. See ADR-3, ADR-4, ADR-5 and ADR-7.
+
+- **The only place for raw platform APIs.** `input.js` is the only file that listens to keyboard/gamepad events or calls `getGamepads()`. `audio.js` is the only file with an `AudioContext`. `voice.js` is the only file that touches `speechSynthesis`. `storage.js` is the only file that touches browser storage, and it stores **device settings only** (sound on/off), never scores, progress or names. `scripts/check-invariants.sh` enforces this.
+- **Games talk to the core through a small, documented API** (actions: move, choose, back, hear again; `say(key)`; sound effects; `correct()` / `wrong()`; the round runner). Keep the API small and stable: every change ripples into every game. Document it at the top of the module that exports it.
+- **Audio unlock (ADR-3).** Browsers allow sound only after a real tap, click or key press, and in Chrome a controller press does not count. The start screen must accept a key press, click or tap; then sound stays unlocked for the session because the app is one page.
+- **Voice (ADR-5).** `say(key)` plays `assets/voice/hu/<key>.m4a`. A missing or failing clip falls back to the browser `hu-HU` voice, and if there's none, stays silent without an error. Speaking a new line interrupts the previous one. `say` resolves when the line has finished (with a timeout, because end events are unreliable).
+- **Input (ADR-4).** Prevent the default action of Enter/Space so a focused `<button>` doesn't also fire a native click (double action). Direction repeat on a held D-pad or stick is slow (first repeat ~450 ms, then ~250 ms): children hold buttons down. Back during a game opens "go home?" with "keep playing" focused.
+- **Focus.** Direction moves to the nearest focusable element in that direction. Hidden, removed or zero-size elements are never focus targets. The focus ring is big and obvious, and hides while a pointer (mouse, touch) is in use.
+- **Leaving a screen cleans up:** timers, listeners and pending speech of the previous screen must not fire into the next one.
+- **Pure parts are tested** in `tests/core/` with `node --test`: the focus-direction scoring and the round runner's sequencing. Keep DOM access out of those functions so they run in Node.
+- `docs/drafts/core-draft.js` and `docs/drafts/index-draft.html` are the pre-harness draft: reuse ideas, don't copy blindly. In the draft, text was English and inline, and there was a star counter; both are against ADR-6 and ADR-7.
