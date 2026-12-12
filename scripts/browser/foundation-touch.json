@@ -3,7 +3,8 @@
   "path": "index.html",
   "allowFailedRequests": [
     "manifest.webmanifest",
-    "sw.js"
+    "sw.js",
+    "fetching the script"
   ],
   "steps": [
     {

@@ -1,0 +1,89 @@
+{
+  "name": "foundation-pad",
+  "path": "index.html",
+  "sizes": [
+    "tv",
+    "tablet"
+  ],
+  "allowFailedRequests": [
+    "manifest.webmanifest",
+    "sw.js",
+    "fetching the script"
+  ],
+  "steps": [
+    {
+      "eval": "(()=>{const mk=(p)=>({index:0,connected:true,axes:[0,0],buttons:Array.from({length:16},(_,i)=>({pressed:i===0&&p}))});window.__pad=false;navigator.getGamepads=()=>[mk(window.__pad)];return [navigator.userActivation.hasBeenActive]})()",
+      "equals": [
+        false
+      ]
+    },
+    {
+      "wait": 300
+    },
+    {
+      "eval": "window.__pad=true;1"
+    },
+    {
+      "wait": 120
+    },
+    {
+      "eval": "window.__pad=false;1"
+    },
+    {
+      "wait": 150
+    },
+    {
+      "expectVisible": ".btn--play"
+    },
+    {
+      "eval": "document.querySelector('.btn--play').classList.contains('is-nudged')",
+      "equals": true
+    },
+    {
+      "shot": "pad-cue"
+    },
+    {
+      "wait": 1000
+    },
+    {
+      "eval": "window.__pad=true;1"
+    },
+    {
+      "wait": 120
+    },
+    {
+      "eval": "window.__pad=false;1"
+    },
+    {
+      "wait": 200
+    },
+    {
+      "expectVisible": ".btn--play"
+    },
+    {
+      "key": "Enter"
+    },
+    {
+      "waitFor": ".btn--tile"
+    },
+    {
+      "eval": "(async()=>{const c=new AudioContext();await new Promise(r=>setTimeout(r,100));return [navigator.userActivation.hasBeenActive,c.state]})()",
+      "equals": [
+        true,
+        "running"
+      ]
+    },
+    {
+      "eval": "window.__pad=true;1"
+    },
+    {
+      "wait": 120
+    },
+    {
+      "eval": "window.__pad=false;1"
+    },
+    {
+      "waitFor": ".btn--level"
+    }
+  ]
+}

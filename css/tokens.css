@@ -1,0 +1,112 @@
+/* Design tokens: the single source of colour, type, spacing, radii, shadows, focus and motion.
+   Every other stylesheet uses these custom properties and nothing else (no ad-hoc values).
+   Sizes scale with the screen: --unit is 1% of the shorter side, so the TV (1080 high), a tablet held upright
+   (820 wide) and a laptop (768 high) all keep the same proportions. */
+:root {
+  color-scheme: light;
+  --unit: 1vmin;
+
+  /* palette: warm, calm, high contrast; ink on cream is ~12:1 */
+  --c-bg: #fff5e1;
+  --c-bg-deep: #ffe6bf;
+  --c-surface: #ffffff;
+  --c-surface-soft: #fff9ee;
+  --c-ink: #3b2f2c;
+  --c-ink-soft: #7b6a60;
+  --c-line: #ebd8b7;
+  --c-scrim: rgb(59 47 44 / 0.5);
+
+  --c-primary: #e8531a;
+  --c-primary-deep: #bf3f10;
+  --c-on-primary: #ffffff;
+  --c-focus: #3a34c9;           /* the one focus colour, used everywhere */
+  --c-focus-glow: rgb(58 52 201 / 0.32);
+  --c-right: #2fa66b;
+  --c-right-glow: rgb(47 166 107 / 0.35);
+
+  --c-sun: #ffc83a;
+  --c-sun-deep: #e59a00;
+
+  /* game accents (a tile / header colour and its soft background) */
+  --c-sky: #4aa3e6;
+  --c-sky-soft: #dff1ff;
+  --c-grass: #3cae6c;
+  --c-grass-soft: #e0f6e8;
+  --c-rose: #e8637a;
+  --c-rose-soft: #ffe4e9;
+  --c-plum: #8e55c9;
+  --c-plum-soft: #f0e4fc;
+
+  /* things that are colours in games */
+  --c-red: #e5484d;
+  --c-blue: #3e7bfa;
+  --c-green: #2fa66b;
+  --c-yellow: #f7c21b;
+  --c-orange: #f7821b;
+  --c-purple: #8e4ec6;
+
+  /* type: system fonts only */
+  --font: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fs-small: max(14px, calc(var(--unit) * 2));
+  --fs-body: max(16px, calc(var(--unit) * 2.6));
+  --fs-title: max(20px, calc(var(--unit) * 3.6));
+  --fw-body: 600;
+  --fw-strong: 800;
+
+  /* spacing scale */
+  --space-1: calc(var(--unit) * 0.6);
+  --space-2: calc(var(--unit) * 1.2);
+  --space-3: calc(var(--unit) * 2);
+  --space-4: calc(var(--unit) * 3);
+  --space-5: calc(var(--unit) * 4.5);
+  --space-6: calc(var(--unit) * 7);
+
+  /* radii */
+  --r-s: calc(var(--unit) * 1.4);
+  --r-m: calc(var(--unit) * 2.6);
+  --r-l: calc(var(--unit) * 4);
+  --r-pill: 999px;
+
+  /* sizes of the big things (every choice is far above 12% of the screen height) */
+  --size-icon-btn: max(56px, calc(var(--unit) * 11));
+  --size-tile: calc(var(--unit) * 40);
+  --size-level: min(calc(var(--unit) * 30), calc((100vw - var(--space-5) * 4) / 3));
+  --size-play: calc(var(--unit) * 28);
+  --size-dialog-btn: calc(var(--unit) * 26);
+
+  /* shadows (warm, soft) */
+  --shadow-1: 0 calc(var(--unit) * 0.2) calc(var(--unit) * 0.6) rgb(90 55 20 / 0.12);
+  --shadow-2: 0 calc(var(--unit) * 0.5) calc(var(--unit) * 1.6) rgb(90 55 20 / 0.14),
+              0 calc(var(--unit) * 0.15) calc(var(--unit) * 0.4) rgb(90 55 20 / 0.1);
+  --shadow-3: 0 calc(var(--unit) * 1.2) calc(var(--unit) * 3.2) rgb(90 55 20 / 0.2),
+              0 calc(var(--unit) * 0.3) calc(var(--unit) * 0.8) rgb(90 55 20 / 0.12);
+
+  /* focus ring: white gap, thick indigo ring, soft glow; readable from a sofa */
+  --ring-gap: max(3px, calc(var(--unit) * 0.5));
+  --ring-width: max(5px, calc(var(--unit) * 0.9));
+  --focus-ring: 0 0 0 var(--ring-gap) var(--c-surface),
+                0 0 0 calc(var(--ring-gap) + var(--ring-width)) var(--c-focus),
+                0 0 calc(var(--unit) * 3) calc(var(--ring-gap) + var(--ring-width) + var(--unit) * 0.6) var(--c-focus-glow);
+  --focus-scale: 1.06;
+  --press-scale: 0.96;
+
+  /* motion: short, eased, calm */
+  --dur-fast: 140ms;
+  --dur-base: 260ms;
+  --dur-slow: 480ms;
+  --dur-drift: 6s;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-soft: cubic-bezier(0.45, 0, 0.35, 1);
+  --ease-pop: cubic-bezier(0.34, 1.4, 0.5, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+    --dur-slow: 1ms;
+    --dur-drift: 1ms;
+    --focus-scale: 1;
+    --press-scale: 1;
+  }
+}
