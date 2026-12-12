@@ -1,0 +1,5 @@
+.DS_Store
+*.aiff
+*.wav.tmp
+node_modules/
+.claude/settings.local.json
