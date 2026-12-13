@@ -29,6 +29,7 @@
 //     { "shot": "home" },                  // screenshot + automatic layout checks (no page overflow)
 //     { "tapEval": "<js returning a selector>" },  // also clickEval: tap/click an element chosen at run time
 //     { "keyUntil": "ArrowRight", "until": "<js boolean>", "max": 8 },  // press until true
+//     { "tapUntil": "<js returning a selector>", "until": "<js boolean>", "max": 8 },  // tap until true; also clickUntil
 //     { "offline": true }, { "reload": true }  // emulate no network; reload the page (service worker test)
 //     { "repeat": 4, "steps": [ ... ] }    // nested steps, run n times
 //   ]
@@ -231,6 +232,18 @@ async function runSize(port, baseUrl, scn, sizeName, outDir) {
       const sel = await evaluate(cdp, s.tapEval || s.clickEval);
       if (!sel) throw new Error(`no selector from ${s.tapEval || s.clickEval}`);
       return step('tapEval' in s ? { tap: sel, after: s.after } : { click: sel, after: s.after }, label);
+    }
+    if ('tapUntil' in s || 'clickUntil' in s) {
+      // tap/click the element the expression picks, until "until" is true (e.g. every hidden bone found)
+      const expr = s.tapUntil || s.clickUntil;
+      for (let n = 0; n <= (s.max ?? 8); n++) {
+        if (await evaluate(cdp, s.until)) return `${'tapUntil' in s ? 'tapUntil' : 'clickUntil'} (${n} presses)`;
+        const sel = await evaluate(cdp, expr);
+        if (!sel) throw new Error(`no selector from ${expr}`);
+        await step('tapUntil' in s ? { tap: sel } : { click: sel }, label);
+        await sleep(s.after ?? 300);
+      }
+      throw new Error(`tapUntil: never true: ${s.until}`);
     }
     if ('keyUntil' in s) {
       // press a key until the expression is true (e.g. focus reached a target); fails after max presses

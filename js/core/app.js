@@ -18,6 +18,7 @@ import { preload, collectUrls } from './loader.js';
 import { burst } from './ui.js';
 import * as screens from './screens.js';
 import '../games/demo.js';
+import '../games/dino.js';
 
 const MIN_LOADING_MS = 500;
 

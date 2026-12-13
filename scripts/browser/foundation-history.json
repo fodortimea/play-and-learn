@@ -1,69 +1,70 @@
 {
-  "name": "foundation-history",
-  "path": "index.html",
-  "sizes": [
-    "desktop"
-  ],
-  "steps": [
-    {
-      "eval": "window.__len0=history.length;1"
-    },
-    {
-      "key": "Enter"
-    },
-    {
-      "waitFor": ".btn--tile"
-    },
-    {
-      "key": "Enter"
-    },
-    {
-      "waitFor": ".btn--level"
-    },
-    {
-      "eval": "[history.length-window.__len0, !!history.state]",
-      "equals": [
-        1,
-        true
-      ]
-    },
-    {
-      "eval": "history.back();new Promise(r=>setTimeout(()=>r([history.length-window.__len0, history.state, document.querySelectorAll('.btn--tile').length]),700))",
-      "equals": [
-        1,
-        null,
-        1
-      ]
-    },
-    {
-      "key": "Enter"
-    },
-    {
-      "waitFor": ".btn--level"
-    },
-    {
-      "click": ".screen__corner"
-    },
-    {
-      "waitFor": ".btn--tile"
-    },
-    {
-      "eval": "[history.length-window.__len0, !!history.state]",
-      "equals": [
-        1,
-        true
-      ]
-    },
-    {
-      "eval": "history.back();new Promise(r=>setTimeout(()=>r([history.length-window.__len0, history.state, document.querySelectorAll('.btn--tile').length]),700))",
-      "equals": [
-        1,
-        null,
-        1
-      ]
-    },
-    {
-      "eval": "window.__x=1;1"
-    }
-  ]
+ "name": "foundation-history",
+ "path": "index.html",
+ "sizes": [
+  "desktop"
+ ],
+ "steps": [
+  {
+   "eval": "window.__len0=history.length;1"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".btn--tile"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".btn--level"
+  },
+  {
+   "eval": "[history.length-window.__len0, !!history.state]",
+   "equals": [
+    1,
+    true
+   ]
+  },
+  {
+   "eval": "history.back();new Promise(r=>setTimeout(()=>r([history.length-window.__len0, history.state, document.querySelectorAll('.btn--tile').length]),700))",
+   "equals": [
+    1,
+    null,
+    2
+   ]
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".btn--level"
+  },
+  {
+   "click": ".screen__corner"
+  },
+  {
+   "waitFor": ".btn--tile"
+  },
+  {
+   "eval": "[history.length-window.__len0, !!history.state]",
+   "equals": [
+    1,
+    true
+   ]
+  },
+  {
+   "eval": "history.back();new Promise(r=>setTimeout(()=>r([history.length-window.__len0, history.state, document.querySelectorAll('.btn--tile').length]),700))",
+   "equals": [
+    1,
+    null,
+    2
+   ]
+  },
+  {
+   "eval": "window.__x=1;1"
+  }
+ ],
+ "note": "Home shows one tile per game (demo + dino since M1); update the count when a game is added."
 }

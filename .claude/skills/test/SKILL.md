@@ -70,7 +70,7 @@ Read the full diff as a reviewer, not a summariser. Check it against the brief, 
 - **Scope:** nothing beyond the brief: no speculative abstractions, drive-by refactors or reformatting.
 - **Correctness:** edge cases (first and last round, every level, rapid repeated presses, pressing during transitions, resizing), timers and listeners cleaned up when leaving a game, no double actions from key + click.
 - **Platform:** relative paths, lowercase names, nothing that needs `file://` or a remote URL, service-worker cache version bumped if served files changed.
-- **Bug pass:** then run the built-in `/code-review` (medium) on the same diff, and triage each finding as real or not, with a reason.
+- **Bug pass:** then run the built-in `/code-review` (medium) on the same diff, and triage each finding as real or not, with a reason. **Any change to `sw.js` always gets this pass**, even in `task` scope: headless runs can't see Safari media Range requests, HTTP-cache staleness on a version bump, the shared `github.io` origin or mid-session update mixing (M0 found all four only by review).
 
 Every review finding is either fixed (re-dispatched, max 2 retries) or written into the ledger as accepted with a reason.
 

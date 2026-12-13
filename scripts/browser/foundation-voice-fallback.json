@@ -1,39 +1,40 @@
 {
-  "name": "foundation-voice-fallback",
-  "path": "index.html",
-  "sizes": [
-    "desktop"
-  ],
-  "allowFailedRequests": [
-    "core.choose-game.m4a"
-  ],
-  "steps": [
-    {
-      "eval": "(() => { window.__srcs = []; window.__speaks = []; const p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__srcs.push(String(this.src).split('/').pop()); const m = String(this.src).match(/demo\\.find\\.([a-z]+)/); if (m) window.__find = m[1]; return p.apply(this, arguments); }; if (window.speechSynthesis) { const s = speechSynthesis.speak.bind(speechSynthesis); speechSynthesis.speak = (u) => { window.__speaks.push(u.text); return s(u); }; } return true; })()",
-      "equals": true
-    },
-    {
-      "key": "Enter"
-    },
-    {
-      "waitFor": ".screen--home"
-    },
-    {
-      "wait": 4500
-    },
-    {
-      "eval": "window.__srcs.join(' ')",
-      "truthy": true
-    },
-    {
-      "eval": "window.__speaks.join(' | ')"
-    },
-    {
-      "eval": "'speechSynthesis' in window && window.__speaks.some(t => t.length > 0)",
-      "equals": true
-    },
-    {
-      "expectVisible": ".btn--tile"
-    }
-  ]
+ "name": "foundation-voice-fallback",
+ "path": "index.html",
+ "sizes": [
+  "desktop"
+ ],
+ "allowFailedRequests": [
+  "core.choose-game.m4a"
+ ],
+ "steps": [
+  {
+   "eval": "(() => { window.__srcs = []; window.__speaks = []; const p = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__srcs.push(String(this.src).split('/').pop()); const m = String(this.src).match(/demo\\.find\\.([a-z]+)/); if (m) window.__find = m[1]; return p.apply(this, arguments); }; if (window.speechSynthesis) { const s = speechSynthesis.speak.bind(speechSynthesis); speechSynthesis.speak = (u) => { window.__speaks.push(u.text); return s(u); }; } return true; })()",
+   "equals": true
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".screen--home"
+  },
+  {
+   "wait": 4500
+  },
+  {
+   "eval": "window.__srcs.join(' ')",
+   "truthy": true
+  },
+  {
+   "eval": "window.__speaks.join(' | ')"
+  },
+  {
+   "eval": "'speechSynthesis' in window && window.__speaks.some(t => t.length > 0)",
+   "equals": true
+  },
+  {
+   "expectVisible": ".btn--tile"
+  }
+ ],
+ "note": "Run with --root <copy of the repo without assets/voice/hu/core.choose-game.m4a> so the hu-HU speech fallback is exercised."
 }

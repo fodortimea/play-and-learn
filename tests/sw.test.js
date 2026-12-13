@@ -34,7 +34,15 @@ test('every file needed offline is precached', () => {
     ...walk('css'), ...walk('js'), ...walk('lang'),
     ...walk('assets'),
   ];
-  for (const f of needed) assert.ok(list.includes(f), `not in sw.js PRECACHE: ${f}`);
+  // assets/<game>/source/ and assets/<game>/previews/ are never loaded by the game, so never precached.
+  const skipped = (f) => /^assets\/[^/]+\/(source|previews)\//.test(f);
+  for (const f of needed.filter((f) => !skipped(f))) assert.ok(list.includes(f), `not in sw.js PRECACHE: ${f}`);
+});
+
+test('precache holds no reference sources or preview sheets', () => {
+  for (const p of list) {
+    assert.ok(!/^assets\/[^/]+\/(source|previews)\//.test(p), `must not be precached: ${p}`);
+  }
 });
 
 test('precache paths are relative and unique', () => {

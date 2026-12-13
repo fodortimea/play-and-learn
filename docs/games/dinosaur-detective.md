@@ -29,7 +29,7 @@ A game is **3 rounds** at ⭐ and ⭐⭐ (3 creatures) and **one mixed round** a
 | | ⭐ easy | ⭐⭐ medium | ⭐⭐⭐ tricky |
 |---|---|---|---|
 | Mode | A | A | B (mixed) |
-| Creatures | the 7 ⭐ creatures (§4.1) | ⭐ + ⭐⭐ (14) | all 20; the 2–3 in a round are picked to look clearly different at first |
+| Creatures | the 6 ⭐ creatures (§4.1) | ⭐ + ⭐⭐ (13) | all 19; the 2–3 in a round are picked to look clearly different at first |
 | Dig field | 4 × 3 tiles | 5 × 3 tiles | 6 × 4 tiles, 2 rocks |
 | Pieces per creature | 3 large (head, body with legs, tail; wings/flippers where needed) | 5 | 4–5 each |
 | Finding | a bone tip peeks out of every tile that hides one | half peek out | none peek |
@@ -55,14 +55,14 @@ Layout: landscape TV first; field/board about 70% of the height, tray a row of b
 
 ## 4. Art
 
-### 4.1 The 20 creatures (proposed; the user approves the list)
+### 4.1 The creatures (20 proposed; 19 after Triceratops was dropped 2026-12-13)
 
-Seven at ⭐, seven at ⭐⭐ and six at ⭐⭐⭐, ordered so the easy level has the most iconic shapes. One is **from Romania** (Hațeg, Transylvania), with another Romanian one in reserve. "Reference" is the free modern skeletal the skeleton-artist traces (diagram first, else a side-on museum mount photo); every license is re-checked on the file page in D-T0/D-T2.
+Six at ⭐ (Triceratops dropped 2026-12-13), seven at ⭐⭐ and six at ⭐⭐⭐, ordered so the easy level has the most iconic shapes. One is **from Romania** (Hațeg, Transylvania), with another Romanian one in reserve. "Reference" is the free modern skeletal the skeleton-artist traces (diagram first, else a side-on museum mount photo); every license is re-checked on the file page in D-T0/D-T2.
 
 | # | Level | Creature (Hungarian name) | Not a dinosaur? | Skeleton must show | Skeleton reference (Wikimedia Commons) | License |
 |---|---|---|---|---|---|---|
 | 1 | ⭐ | *Tyrannosaurus rex* (T-rex) | | huge skull, big teeth, **two fingers**, tail level | Tyrannosaurus Sue skeletal reconstruction (Scott Hartman) | CC BY 4.0 |
-| 2 | ⭐ | *Triceratops* | | **three horns**, solid frill, beak | Mounted Triceratops Skeleton (Vanadium Erbium, photo) | CC BY 4.0 |
+| 2 | ⭐ | ~~*Triceratops*~~ **dropped 2026-12-13 (user)**: no skeletal diagram under an allowed license; tracing mount photos gave a shapeless result | | | | |
 | 3 | ⭐ | *Stegosaurus* | | **two alternating plate rows**, **four tail spikes**, small head | Stegosaurus stenops mounted skeleton ("Sophie", Maidment et al.) | CC BY 4.0 |
 | 4 | ⭐ | *Brachiosaurus* | | long raised neck, **front legs longer than back** | Brachiosaurus Composite Skeletal (Slate Weasel) | CC BY 4.0 |
 | 5 | ⭐ | *Pteranodon* | flying reptile | toothless beak, **head crest**, wings on one long finger | Pteranodon skeletal (Witton et al.) | CC BY 2.5 |
@@ -117,11 +117,11 @@ Facts stick to well-established science; uncertain things are phrased "a tudóso
 
 | File | Contents | Tested |
 |---|---|---|
-| `js/games/dino-data.js` | 20 creatures: id, level, pieces per level (id, slot, hint key), mode-B features (size class, horns, sail, wings, flippers, tusks), asset paths, text keys | via logic tests |
+| `js/games/dino-data.js` | 19 creatures: id, level, pieces per level (id, slot, hint key), mode-B features (size class, horns, sail, wings, flippers, tusks), asset paths, text keys | via logic tests |
 | `js/games/dino-logic.js` | Pure: `pickCreatures(level, rng)`, `pickMixedSet(level, rng)` (creatures that differ enough), `makeDigSite(level, creatures, rng)`, `wiggleCandidate`, `initialOrientation`, `canPlace(piece, slot, orientation)`, `mixedHint(piece, wrongCreature)` | `tests/games/dino.test.js` |
 | `js/games/dino.js` | Rendering and flow, core API only | headless scenario + live check |
 | `css/games/dino.css` | Uses `css/tokens.css` values only | headless screenshots |
-| `assets/dino/` | `source/<id>/` (references + `SOURCE.md`, not loaded), `<id>-skeleton.svg`, `<id>-life.svg` or `.webp`, `photos/<id>.webp`, `dirt.svg`, props, `previews/` (not loaded) | invariants |
+| `assets/dino/` | `source/<id>/` (references + `source.md`, not loaded), `<id>-skeleton.svg`, `<id>-life.svg` or `.webp`, `photos/<id>.webp`, `dirt.svg`, props, `previews/` (not loaded) | invariants |
 | `scripts/browser/dino-*.json` | headless scenarios, **written by the coordinator** (ADR-15) | — |
 
 ## 7. Tasks (milestone `game/1-dinosaur-detective`)
@@ -133,7 +133,7 @@ Facts stick to well-established science; uncertain things are phrased "a tudóso
 | D-U0 | **Style approval** (skeleton, dirt, life look, photo) | user | — | D-T0 | 2 |
 | D-T2a/b/c | Remaining 19 skeletons + life looks in 3 batches (⭐, ⭐⭐, ⭐⭐⭐), each with anatomy tables and previews | skeleton-artist | same as D-T0 | D-U0 | 3 (one batch at a time: shared files) |
 | D-T3 | Hungarian lines + voice clips | implementer | `lang/hu.json`, `assets/voice/` | M0 done | 3 |
-| D-U1 | **Accuracy and wording review** of all 20 | user | — | D-T2c, D-T3 | 4 |
+| D-U1 | **Accuracy and wording review** of all 19 | user | — | D-T2c, D-T3 | 4 |
 | D-T4 | Game: modes A and B, all levels | implementer | `js/games/dino.js`, `js/games/dino-data.js`, `css/games/dino.css` | D-T1, D-U1 | 5 |
 | D-T5 | Offline cache + optional sounds | implementer | `sw.js`, `assets/dino/sounds/`, `CREDITS.md` | D-T4 | 6 |
 | D-U2 | **Kid test** on the TV | user | — | D-T5 | 7 |
@@ -147,7 +147,7 @@ Stop-if: a license is unclear or differs from this plan; a "must show" feature c
 
 ## 8. Accept (in addition to the general list in `docs/PLAN.md` §3)
 
-1. All 20 creatures appear at their levels; each skeleton shows its "must show" features, confirmed by the user (D-U1).
+1. All 19 creatures appear at their levels; each skeleton shows its "must show" features, confirmed by the user (D-U1).
 2. Mode A (dig, clean, assemble, how it looked) and mode B (mixed sorting) work with controller, keyboard and touch; a wrong placement always gives a hint and a retry.
 3. Every creature's "how it looked" shows its life appearance, name and facts as reviewed; museum photos where available.
 4. Headless scenarios pass for every level and mode, with screenshots at TV, tablet and desktop sizes reviewed against the UI quality bar, no open defects.

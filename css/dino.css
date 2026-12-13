@@ -1,0 +1,316 @@
+/* Dinosaur Detective (js/games/dino.js). Tokens only: sizes are multiples of --unit, colours are mixes of token colours.
+   Layout uses container query units (cqw / cqh) of .dino__main, so boards and fields fit the free space exactly. */
+
+/* the hidden host that holds the inlined skeleton art and the dirt filters */
+#dino-art { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+
+.dino-loading { display: flex; gap: var(--space-3); }
+.dino-loading span {
+  width: calc(var(--unit) * 4);
+  height: calc(var(--unit) * 4);
+  border-radius: var(--r-pill);
+  background: var(--c-primary);
+  animation: bounce 1.2s var(--ease-soft) infinite;
+}
+.dino-loading span:nth-child(2) { background: var(--c-sun); animation-delay: 0.15s; }
+.dino-loading span:nth-child(3) { background: var(--c-sky); animation-delay: 0.3s; }
+
+.dino {
+  --th: calc(var(--unit) * 12.5);       /* height of a tray tile */
+  --sand: color-mix(in srgb, var(--c-bg-deep) 75%, var(--c-line));
+  --sand-dark: color-mix(in srgb, var(--c-line) 70%, var(--c-ink-soft));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.dino[data-phase="clean"] { --th: calc(var(--unit) * 24); justify-content: center; gap: 0; }
+.dino[data-phase="clean"] .dino__main { display: none; }
+.dino[data-many="yes"][data-phase="clean"] { --th: calc(var(--unit) * 15); }
+
+.dino__main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  container-type: size;
+}
+
+/* ---------- tray ---------- */
+.dino__tray {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  max-width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--r-l);
+  background: color-mix(in srgb, var(--c-surface) 72%, transparent);
+  box-shadow: var(--shadow-1);
+}
+.dino__pieces {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+.dino__ctl { display: flex; gap: var(--space-2); flex: none; }
+
+.dino-bay {
+  width: var(--th);
+  height: var(--th);
+  border-radius: var(--r-m);
+  border: calc(var(--unit) * 0.5) dashed var(--c-line);
+}
+
+.btn.dino-tile {
+  position: relative;
+  width: calc(var(--th) * var(--tw, 1));
+  height: var(--th);
+  border-radius: var(--r-m);
+  background: var(--c-surface);
+  transition: transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out),
+              width var(--dur-slow) var(--ease-out), height var(--dur-slow) var(--ease-out), opacity var(--dur-base) var(--ease-soft);
+}
+.dino-tile.is-arriving { visibility: hidden; }
+.dino-tile.is-clean { box-shadow: 0 0 0 var(--ring-gap) var(--c-surface), 0 0 0 calc(var(--ring-gap) + var(--ring-width) * 0.6) var(--c-right), var(--shadow-2); }
+.dino-tile.is-held {
+  transform: translateY(calc(var(--unit) * -1.2)) scale(var(--focus-scale));
+  box-shadow: 0 0 0 var(--ring-gap) var(--c-surface), 0 0 0 calc(var(--ring-gap) + var(--ring-width)) var(--c-sun-deep), var(--shadow-3);
+}
+body:not(.using-pointer) .btn.dino-tile.is-held.is-focused {
+  box-shadow: var(--focus-ring), 0 0 0 calc(var(--ring-gap) + var(--ring-width) * 2.4) var(--c-sun-deep), var(--shadow-3);
+}
+.dino-tile.is-leaving { opacity: 0; transform: scale(0.6); pointer-events: none; }
+.dino-tile.is-bounce { animation: dino-bounce 520ms var(--ease-soft) both; }
+.dino-tile.is-nudge { animation: dino-nudge 600ms var(--ease-soft) both; }
+
+.dino-fig {
+  display: block;
+  width: calc(var(--th) * var(--fw, 0.88));
+  height: calc(var(--th) * var(--fh, 0.88));
+  transform: rotate(var(--rot, 0deg)) scaleX(var(--flip, 1));
+  transition: transform var(--dur-slow) var(--ease-out), width var(--dur-slow) var(--ease-out), height var(--dur-slow) var(--ease-out);
+  pointer-events: none;
+}
+.dino-fig svg { width: 100%; height: 100%; }
+
+.dino-tile__brush {
+  position: absolute;
+  right: calc(var(--unit) * 0.6);
+  bottom: calc(var(--unit) * 0.4);
+  width: calc(var(--th) * 0.36);
+  height: calc(var(--th) * 0.36);
+  opacity: 0;
+  pointer-events: none;
+}
+.dino[data-phase="clean"] .dino-tile:not(.is-clean) .dino-tile__brush { opacity: 0.9; animation: dino-sweep 2.4s var(--ease-soft) infinite alternate; }
+.dino-tile.is-brushing .dino-tile__brush { animation: dino-stroke 420ms var(--ease-soft) both; opacity: 1; }
+.dino-tile.is-brushing .dino-fig { animation: dino-shake 420ms var(--ease-soft) both; }
+
+/* ---------- dig ---------- */
+.dino-field {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), 1fr);
+  grid-template-rows: repeat(var(--rows), 1fr);
+  gap: var(--space-2);
+  width: min(100cqw, calc(100cqh * var(--cols) / var(--rows)));
+  aspect-ratio: var(--cols) / var(--rows);
+  padding: var(--space-2);
+  border-radius: var(--r-l);
+  background: var(--sand-dark);
+  box-shadow: var(--shadow-2);
+}
+
+.btn.dino-dig {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  border-radius: var(--r-m);
+  background-color: var(--sand);
+  background-image:
+    radial-gradient(circle at 22% 30%, var(--c-line) 0 calc(var(--unit) * 0.45), transparent calc(var(--unit) * 0.5)),
+    radial-gradient(circle at 70% 66%, var(--c-line) 0 calc(var(--unit) * 0.6), transparent calc(var(--unit) * 0.65)),
+    radial-gradient(circle at 82% 22%, var(--c-line) 0 calc(var(--unit) * 0.35), transparent calc(var(--unit) * 0.4)),
+    radial-gradient(circle at 34% 80%, var(--c-line) 0 calc(var(--unit) * 0.4), transparent calc(var(--unit) * 0.45));
+  --btn-shadow: var(--shadow-1);
+  overflow: hidden;
+}
+.dino-dig.is-open {
+  background-color: var(--sand-dark);
+  background-image: none;
+  --btn-shadow: inset 0 calc(var(--unit) * 0.6) calc(var(--unit) * 1.4) color-mix(in srgb, var(--c-ink) 28%, transparent);
+  cursor: default;
+}
+body.using-pointer .btn.dino-dig.is-open:hover { transform: none; }
+.dino-dig.is-wiggle { animation: dino-wiggle 1.4s var(--ease-soft) 2; }
+
+.dino-dig__inner { position: absolute; inset: 0; pointer-events: none; }
+.dino-dig__tip {
+  position: absolute;
+  width: 46%;
+  height: 46%;
+  transform: translate(-50%, -50%);
+  color: var(--c-surface-soft);
+  filter: drop-shadow(0 calc(var(--unit) * 0.4) calc(var(--unit) * 0.5) color-mix(in srgb, var(--c-ink) 35%, transparent));
+}
+.dino-dig__tip svg { fill: currentColor; stroke: var(--c-ink-soft); stroke-width: 4; stroke-linejoin: round; }
+.dino-dig__rock { position: absolute; inset: 12%; color: var(--c-ink-soft); transition: transform var(--dur-slow) var(--ease-out), opacity var(--dur-slow) var(--ease-soft); }
+.dino-dig__rock svg { fill: currentColor; }
+.dino-dig.is-open .dino-dig__rock { transform: translate(18%, 14%) rotate(14deg) scale(0.8); opacity: 0.25; }
+.dino-dig.is-open .dino-dig__tip { opacity: 0; transition: opacity var(--dur-base) var(--ease-soft); }
+
+.dino-dig__piece {
+  position: absolute;
+  inset: 16%;
+  display: block;
+  animation: dino-pop var(--dur-slow) var(--ease-pop) both;
+}
+.dino-dig__piece svg { width: 100%; height: 100%; }
+
+.dino-fly { position: fixed; z-index: 5; margin: 0; pointer-events: none; display: block; }
+.dino-fly svg { width: 100%; height: 100%; }
+
+/* ---------- boards ---------- */
+.dino-boards {
+  --n: 1;
+  --gap: var(--space-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap);
+  width: 100%;
+  height: 100%;
+  --avail: calc((100cqw - var(--gap) * (var(--n) - 1)) / var(--n));
+  --cap-h: 100cqh;
+}
+.dino-boards[data-count="2"] { --n: 2; }
+.dino-boards[data-count="3"] { --n: 3; }
+@media (orientation: portrait) {
+  .dino-boards { flex-direction: column; --avail: 100cqw; --cap-h: calc((100cqh - var(--gap) * (var(--n) - 1)) / var(--n)); }
+}
+
+.dino-board {
+  width: min(var(--avail), calc((var(--cap-h) - var(--space-4) * 2) * var(--ar) + var(--space-4) * 2));
+  padding: var(--space-4);
+  border-radius: var(--r-l);
+  background: color-mix(in srgb, var(--c-bg-deep) 80%, var(--c-line));
+  box-shadow: var(--shadow-2), inset 0 0 0 calc(var(--unit) * 0.3) var(--c-line);
+}
+.dino-board__plane { position: relative; width: 100%; aspect-ratio: var(--ar); }
+.dino-board__plane > svg { position: absolute; inset: 0; }
+
+.btn.dino-slot {
+  position: absolute;
+  display: block;
+  border-radius: var(--r-s);
+  background: transparent;
+  --btn-shadow: none;
+  z-index: var(--z, 2);
+  transition: transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+}
+body:not(.using-pointer) .btn.dino-slot.is-focused { z-index: 30; }
+.dino-slot__shadow, .dino-slot__piece { pointer-events: none; }
+body.using-pointer .btn.dino-slot:hover { transform: none; }
+.dino-slot__shadow, .dino-slot__piece { position: absolute; inset: 0; display: block; }
+.dino-slot__shadow svg, .dino-slot__piece svg { width: 100%; height: 100%; }
+.dino-slot__shadow { opacity: 0; filter: brightness(0) invert(1) blur(calc(var(--unit) * 0.5)) drop-shadow(0 0 calc(var(--unit) * 1.4) var(--c-sun-deep)); transition: opacity var(--dur-base) var(--ease-soft); }
+.dino-slot__piece { opacity: 0; }
+.dino-board[data-held="yes"] .dino-slot:not(.is-filled) .dino-slot__shadow { opacity: 0.45; animation: dino-glow 2.4s var(--ease-soft) infinite alternate; }
+.dino-slot.is-filled .dino-slot__piece { opacity: 1; animation: dino-pop var(--dur-slow) var(--ease-pop) both; }
+.dino-slot.is-filled .dino-slot__shadow { opacity: 0; animation: none; }
+.dino-slot.is-hint { box-shadow: 0 0 0 calc(var(--ring-width) * 0.6) var(--c-sun-deep), 0 0 calc(var(--unit) * 2.5) var(--c-sun); }
+.dino-slot.is-hint .dino-slot__shadow { opacity: 0.9; }
+
+/* portrait: one centred block (field or single board, then the tray), as large as the width allows */
+@media (orientation: portrait) {
+  .dino { justify-content: center; }
+  .dino__main[style*="--main-ar"] { flex: 0 1 auto; aspect-ratio: var(--main-ar); max-height: 100%; }
+}
+
+/* ---------- turn / flip ---------- */
+.btn.dino-ctl {
+  width: calc(var(--unit) * 12);
+  height: calc(var(--unit) * 12);
+  padding: calc(var(--unit) * 2.6);
+  border-radius: var(--r-pill);
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+}
+.dino-ctl svg { width: 100%; height: 100%; }
+
+/* ---------- reveal ---------- */
+.dino-reveal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  width: 100%;
+  height: 100%;
+}
+.dino-reveal__art {
+  position: relative;
+  width: min(92cqw, calc((100cqh - var(--unit) * 27) * var(--ar)));
+  aspect-ratio: var(--ar);
+}
+.dino-reveal__art > svg, .dino-reveal__life { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dino-reveal__art > svg { transition: filter calc(var(--dur-slow) * 2) var(--ease-soft), opacity calc(var(--dur-slow) * 3) var(--ease-soft); }
+.dino-reveal__art.is-glow > svg { filter: drop-shadow(0 0 calc(var(--unit) * 1.6) var(--c-sun)); }
+.dino-reveal__art.is-life > svg { filter: none; opacity: 0.15; }
+.dino-reveal__life { object-fit: contain; opacity: 0; transition: opacity calc(var(--dur-slow) * 3) var(--ease-soft); }
+.dino-reveal__art.is-life .dino-reveal__life { opacity: 1; }
+.dino-reveal__photo { animation: dino-pop var(--dur-slow) var(--ease-out) both; }
+.dino-reveal__photo img {
+  display: block;
+  max-width: 92cqw;
+  max-height: calc(100cqh - var(--unit) * 27);
+  border-radius: var(--r-l);
+  box-shadow: var(--shadow-3);
+  background: var(--c-surface);
+}
+.dino-reveal__name { font-size: var(--fs-title); font-weight: var(--fw-strong); text-align: center; min-height: calc(var(--fs-title) * 1.25); }
+.dino-reveal__name:empty { display: none; }
+.btn.dino-next {
+  width: calc(var(--unit) * 12);
+  height: calc(var(--unit) * 12);
+  padding: calc(var(--unit) * 2.8);
+  border-radius: var(--r-pill);
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+}
+.dino-next svg { width: 100%; height: 100%; }
+
+/* ---------- motion ---------- */
+@keyframes dino-pop { from { opacity: 0; transform: scale(0.7); } to { opacity: 1; transform: none; } }
+@keyframes dino-glow { from { opacity: 0.25; } to { opacity: 0.6; } }
+@keyframes dino-wiggle { 0%, 100% { rotate: 0deg; } 25% { rotate: -3deg; } 75% { rotate: 3deg; } }
+@keyframes dino-bounce {
+  0%, 100% { translate: 0 0; }
+  30% { translate: 0 calc(var(--unit) * -1.6); }
+  60% { translate: 0 calc(var(--unit) * 0.4); }
+}
+@keyframes dino-nudge { 0%, 100% { scale: 1; } 40% { scale: 1.06; } }
+@keyframes dino-stroke {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(calc(var(--unit) * -4), calc(var(--unit) * -1)) rotate(-14deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+@keyframes dino-sweep { from { transform: translateX(0); } to { transform: translateX(calc(var(--unit) * -1.2)); } }
+@keyframes dino-shake {
+  0%, 100% { translate: 0 0; }
+  30% { translate: calc(var(--unit) * -0.5) 0; }
+  70% { translate: calc(var(--unit) * 0.5) 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dino-loading span, .dino-dig.is-wiggle, .dino-tile.is-bounce, .dino-tile.is-nudge, .dino-tile.is-brushing .dino-fig,
+  .dino[data-phase="clean"] .dino-tile__brush, .dino-slot__shadow, .dino-dig__piece { animation: none !important; }
+}

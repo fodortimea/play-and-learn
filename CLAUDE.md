@@ -17,7 +17,7 @@ This repo runs under **ALGOL** (Agent Layered Governance & Observation Loop), th
 
 | Role | Who | Does | Never |
 |---|---|---|---|
-| Human owner | the user | approves each milestone plan and its decision envelope; runs the kid test; merges and pushes (release) | — |
+| Human owner | the user | approves each milestone plan and its decision envelope; runs the kid test; pushes (release) | — |
 | Coordinator | main session | plans, briefs, re-runs evidence, reviews the code **and plays the game in a headless browser** (ADR-15), keeps the ledger, commits verified tasks | writes product code (`index.html`, `css/`, `js/`, `lang/`, `assets/`, `tools/`, `tests/`, `sw.js`, `manifest.webmanifest`, `package.json`, `CREDITS.md`) |
 | Implementer | `implementer` subagent | builds one scoped task within its owned files | edits outside its owned files; approves its own work |
 | Investigator | `bug-investigator` subagent | diagnoses, read-only | changes any file |
@@ -30,7 +30,7 @@ This repo runs under **ALGOL** (Agent Layered Governance & Observation Loop), th
 4. **Inside one task:** brief (scope, owned files, stop-if) → build → self-check report → **the coordinator re-runs the evidence** (never trusts the claim) → review the diff against the invariants → commit. A failure is re-dispatched, at most **2 retries**. If it still fails, escalate to the user and never lower the bar.
 5. **Record.** Update the ledger at **every state change**, not at the end: to do → dispatched → review → done, or stuck. A fresh session reads it, checks it against the code, and resumes.
 6. **Kid test.** The user plays it with the children on the real TV and reports back. Findings become tasks in the same milestone, not "later".
-7. **Release.** Work happens on a branch per milestone (`game/<n>-<name>`). The coordinator commits each verified task with its task ID in the message. `/milestone` must PASS, and then **the user reviews, merges and pushes**. GitHub Pages publishes `main`. Agents never merge, push, create repositories, change Pages settings or open PRs.
+7. **Release.** Work happens on a branch per milestone (`game/<n>-<name>`). The coordinator commits each verified task with its task ID in the message. `/milestone` must PASS (or the user asks for a preview release), and then **the coordinator merges the branch into local `main` (squash) and commits it; the user reviews and pushes** (user decision 2026-12-13). GitHub Pages publishes `main`. Agents never push, create repositories, change Pages settings or open PRs; subagents never use git.
 
 ### Guardrails (hooks, `.claude/hooks/`, wired in `.claude/settings.json`)
 
@@ -38,16 +38,17 @@ This repo runs under **ALGOL** (Agent Layered Governance & Observation Loop), th
 |---|---|---|
 | SessionStart | `session-start.sh` | Orients from durable state (branch, ledger open tasks); warns if the session isn't recorded or there are product changes on `main` |
 | PreToolUse (Edit/Write) | `guard-edit.sh` | **The coordinator can't edit product code. Implementers can edit only `dispatched` ledger Owns.** The investigator is read-only. Nobody edits `.env*` |
-| PreToolUse (Bash) | `guard-bash.sh` | No push/PR/merge/`--no-verify`, no GitHub repository, Pages or release changes. Destructive git asks first. Subagents can't use git or write coordinator files by shell. The investigator can't write into the repo. The coordinator is asked before obvious shell writes into product files. No commits on `main` after bootstrap |
+| PreToolUse (Bash) | `guard-bash.sh` | No push/PR/`--no-verify`, no GitHub repository, Pages or release changes. Destructive git asks first. Only the coordinator merges (release, locally). Subagents can't use git or write coordinator files by shell. The investigator can't write into the repo. The coordinator is asked before obvious shell writes into product files. On `main` only the release commit (a merge or squash in progress) |
 | PreToolUse (Agent) | `snapshot-coord.sh` | Fingerprints coordinator territory (harness, ledger, docs, scripts, `CLAUDE.md` files) when the coordinator spawns a subagent; the coordinator's own edits refresh it file by file |
 | PostToolUse (Edit/Write) | `post-edit.sh` | Syntax check (`node --check` for JS, `jq` for JSON) plus `scripts/check-invariants.sh --file`. Violations are fed back immediately |
 | Stop | `stop-gate.sh` | `scripts/check.sh` (syntax, JSON, unit tests, invariant sweep) must be green before "done" (blocks once). Reminds if the ledger is stale |
 | SubagentStop (implementer) | `subagent-stop.sh` | Owned-files audit, **coordinator-territory audit against the snapshot** (any route, Bash included), plus syntax check, before an implementer may report |
 
-Paths are normalised (`.`, `..`, `//`) before any ownership decision. The self-test is `bash .claude/hooks/test-hooks.sh`. Run it after any hook change. Hooks are guardrails, not proof: the release gate is `/test milestone` plus `/milestone` plus the kid test plus the user's merge.
+Paths are normalised (`.`, `..`, `//`) before any ownership decision. The self-test is `bash .claude/hooks/test-hooks.sh`. Run it after any hook change. Hooks are guardrails, not proof: the release gate is `/test milestone` plus `/milestone` plus the kid test plus the user's push.
 
 **Known limitations (by design, caught by review instead):**
 - **The coordinator can still write product code through the shell** by routes regexes can't see (interpreters, scripts, unusual redirects). `guard-bash.sh` asks on the obvious ones; `/test` stage 0 (every changed product file must belong to a task) is the backstop.
+- **While a subagent is dispatched, the coordinator edits coordinator files (ledger, docs, scripts, harness) with Edit/Write, not the shell.** The coordinator-territory baseline refreshes only on Edit/Write; a shell edit would be reported as the subagent's change at its stop audit (fails safe, but noisy). Learned in M0.
 - **Guards read the whole command text.** A command that merely *mentions* a forbidden flag or path (e.g. a script whose text contains it) is refused too. Put such text in a file and run the file.
 - **Changes to the harness itself can weaken it.** Any diff to `scripts/`, `.claude/hooks/`, `.claude/settings.json` or the invariants in this file is listed in the ledger's decisions log and shown to the user at the gate (`/milestone` step 5) for sign-off. Never weaken a check to get to green.
 - **The assurance half needs the launcher.** Until `claude_harness` is sourced in the shell profile (H-5) and the repo is registered (H-4), only the delivery half of ALGOL runs here.
@@ -118,7 +119,7 @@ A screen is not done because it works; it is done when it also looks deliberate 
 
 ## Hard rules (from the harness)
 
-- **Agents never open or merge PRs, never push, and never run deploy-like actions** (including `gh repo create`, Pages settings and releases). Only the coordinator commits, and only verified ledger tasks on a milestone branch, never on `main`. The user merges and pushes.
+- **Agents never open or merge PRs, never push, and never run deploy-like actions** (including `gh repo create`, Pages settings and releases). Only the coordinator commits: verified ledger tasks on a milestone branch, and on `main` only the release merge (squash) of a verified branch. The user pushes.
 - **Never weaken a check, test or acceptance criterion to get to green.** If a gate is red, either the contract or the code is wrong, and the user decides which.
 - **Third-party skills and MCP servers are dependencies.** Audit before adopting. Never connect unvetted ones that get credential or filesystem access.
 

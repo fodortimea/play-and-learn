@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # PreToolUse guard for Bash — ALGOL hard rules + role separation.
-#   everyone      : no push / PR / merge / --no-verify / GitHub repo, Pages or release changes;
-#                   destructive git asks first; no commits on main after bootstrap
-#   subagents     : the coordinator owns git (no commit/add/branch/checkout/reset/stash/rebase)
+#   everyone      : no push / PR / --no-verify / GitHub repo, Pages or release changes;
+#                   destructive git asks first; on main only release commits (a merge or squash in progress)
+#   coordinator   : may checkout, merge and commit the release locally (user decision 2026-12-13); push stays the user's
+#   subagents     : the coordinator owns git (no commit/add/branch/checkout/merge/reset/stash/rebase)
 #   investigator  : no file-writing commands inside the repo (scratch goes to $TMPDIR)
 . "$(dirname "$0")/lib.sh"
 
@@ -21,7 +22,6 @@ has "${SEP}${GIT}[[:space:]]+push\\b" && deny "Agents never push (ALGOL hard rul
 has "${SEP}gh[[:space:]]+pr[[:space:]]+(create|merge|ready)\\b" && deny "Agents never open or merge PRs (ALGOL hard rule)."
 has "${SEP}gh[[:space:]]+(repo[[:space:]]+(create|delete|edit|rename|archive)|release[[:space:]]+create)\\b" && deny "Creating or changing GitHub repositories and releases is the user's release step (ALGOL)."
 has "${SEP}gh[[:space:]]+api\\b.*pages" && deny "GitHub Pages settings are the user's release step (ALGOL)."
-has "${SEP}${GIT}[[:space:]]+merge\\b" && deny "Merging is the user's release decision (ALGOL)."
 has "--no-verify" && deny "Never bypass the pre-commit scan (--no-verify)."
 has "${SEP}(npm|pnpm|yarn)[[:space:]]+publish\\b" && deny "No publish/deploy-like actions."
 has "${SEP}git[[:space:]]+(reset[[:space:]]+--hard|clean[[:space:]]+-[a-zA-Z]*f|checkout[[:space:]]+--[[:space:]]+\\.|restore[[:space:]]+(--staged[[:space:]]+)?\\.)" \
@@ -50,7 +50,7 @@ fi
 if [ -n "$AGENT_ID" ]; then
     # implementers (and everyone else) never change coordinator territory by shell either (review item 2)
     writes_to "$COORD_RE" && deny "ALGOL: shell writes to coordinator territory (.claude/, scripts/, docs/, CLAUDE.md, .git/, README, .gitignore) are not allowed for subagents. Report the change you need instead."
-    if has "${SEP}git[[:space:]]+(commit|add|branch|checkout|switch|reset|stash|rebase|cherry-pick|revert|tag|am|apply|mv|rm)\\b"; then
+    if has "${SEP}git[[:space:]]+(commit|add|branch|checkout|switch|merge|reset|stash|rebase|cherry-pick|revert|tag|am|apply|mv|rm)\\b"; then
         deny "The coordinator owns git; subagents never commit, stage or change branches. Report your changes instead."
     fi
     if [ "$AGENT_TYPE" = "bug-investigator" ]; then
@@ -71,8 +71,11 @@ fi
 if has "${SEP}${GIT}[[:space:]]+commit\\b"; then
     BRANCH="$(git -C "$ROOT" symbolic-ref --short HEAD 2>/dev/null || echo '')"
     if [ "$BRANCH" = "main" ] || [ "$BRANCH" = "master" ]; then
-        if git -C "$ROOT" rev-parse --verify -q HEAD >/dev/null 2>&1; then
-            deny "No commits on $BRANCH after bootstrap: commit verified tasks on the milestone branch (game/<n>-<name>); the user merges."
+        GITDIR="$(git -C "$ROOT" rev-parse --absolute-git-dir 2>/dev/null)"
+        if [ -f "$GITDIR/MERGE_HEAD" ] || [ -f "$GITDIR/SQUASH_MSG" ]; then
+            :   # release commit: finishing a merge or squash of a verified milestone branch (user decision 2026-12-13)
+        elif git -C "$ROOT" rev-parse --verify -q HEAD >/dev/null 2>&1; then
+            deny "No commits on $BRANCH after bootstrap: commit verified tasks on the milestone branch (game/<n>-<name>); on main only the release merge/squash commit."
         else
             ask "Bootstrap commit on $BRANCH (docs/harness only) — the user's explicit go-ahead is required. Proceed?"
         fi

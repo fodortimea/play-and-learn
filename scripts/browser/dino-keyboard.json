@@ -1,0 +1,438 @@
+{
+ "name": "dino-keyboard",
+ "path": "index.html",
+ "sizes": [
+  "tv",
+  "tablet",
+  "desktop"
+ ],
+ "steps": [
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".screen--home"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "keyUntil": "ArrowRight",
+   "until": "document.activeElement.dataset.game==='dino'",
+   "max": 4
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".screen--levels"
+  },
+  {
+   "wait": 1000
+  },
+  {
+   "eval": "(()=>{let a=2;Math.random=()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};return true})()",
+   "equals": true
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".dino[data-phase='dig']",
+   "timeout": 15000
+  },
+  {
+   "wait": 900
+  },
+  {
+   "eval": "document.querySelectorAll('.dino-dig').length",
+   "equals": 12
+  },
+  {
+   "expectFocused": ".dino-dig"
+  },
+  {
+   "shot": "r1-dig"
+  },
+  {
+   "keyUntil": "Enter",
+   "until": "(document.querySelector('.dino')||{dataset:{}}).dataset.phase!=='dig'",
+   "max": 30,
+   "after": 800
+  },
+  {
+   "waitFor": ".dino[data-phase='clean']",
+   "timeout": 8000
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "r1-clean"
+  },
+  {
+   "keyUntil": "Enter",
+   "until": "document.querySelectorAll('.dino-tile[aria-disabled]').length===3",
+   "max": 15,
+   "after": 450
+  },
+  {
+   "waitFor": ".dino[data-phase='assemble']",
+   "timeout": 8000
+  },
+  {
+   "wait": 2000
+  },
+  {
+   "shot": "r1-assemble"
+  },
+  {
+   "eval": "document.querySelectorAll('.dino-tile[aria-disabled]').length",
+   "equals": 0
+  },
+  {
+   "repeat": 3,
+   "steps": [
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 400
+    },
+    {
+     "keyUntil": "ArrowRight",
+     "until": "document.activeElement.classList.contains('dino-slot') && document.querySelector('.dino-tile.is-held') && document.activeElement.dataset.piece===document.querySelector('.dino-tile.is-held').dataset.piece",
+     "max": 6,
+     "after": 250
+    },
+    {
+     "shot": "r1-aim"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 900
+    },
+    {
+     "eval": "document.activeElement.classList.contains('dino-tile') || !!document.querySelector('.dino-reveal')",
+     "equals": true
+    }
+   ]
+  },
+  {
+   "waitFor": ".dino-reveal",
+   "timeout": 12000
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "r1-reveal-skeleton"
+  },
+  {
+   "waitFor": ".dino-reveal__art.is-life",
+   "timeout": 12000
+  },
+  {
+   "wait": 2500
+  },
+  {
+   "shot": "r1-reveal-life"
+  },
+  {
+   "expectFocused": ".dino-next"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".dino-reveal__photo img",
+   "timeout": 8000
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "document.querySelector('.dino-reveal__photo img').getAttribute('src')",
+   "equals": "assets/dino/photos/trex.webp"
+  },
+  {
+   "shot": "r1-photo"
+  },
+  {
+   "expectFocused": ".dino-next"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".dino[data-phase='dig']",
+   "timeout": 15000
+  },
+  {
+   "wait": 900
+  },
+  {
+   "eval": "document.querySelectorAll('.dino-dig').length",
+   "equals": 12
+  },
+  {
+   "expectFocused": ".dino-dig"
+  },
+  {
+   "shot": "r2-dig"
+  },
+  {
+   "keyUntil": "Enter",
+   "until": "(document.querySelector('.dino')||{dataset:{}}).dataset.phase!=='dig'",
+   "max": 30,
+   "after": 800
+  },
+  {
+   "waitFor": ".dino[data-phase='clean']",
+   "timeout": 8000
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "r2-clean"
+  },
+  {
+   "keyUntil": "Enter",
+   "until": "document.querySelectorAll('.dino-tile[aria-disabled]').length===3",
+   "max": 15,
+   "after": 450
+  },
+  {
+   "waitFor": ".dino[data-phase='assemble']",
+   "timeout": 8000
+  },
+  {
+   "wait": 2000
+  },
+  {
+   "shot": "r2-assemble"
+  },
+  {
+   "eval": "document.querySelectorAll('.dino-tile[aria-disabled]').length",
+   "equals": 0
+  },
+  {
+   "repeat": 3,
+   "steps": [
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 400
+    },
+    {
+     "keyUntil": "ArrowRight",
+     "until": "document.activeElement.classList.contains('dino-slot') && document.querySelector('.dino-tile.is-held') && document.activeElement.dataset.piece===document.querySelector('.dino-tile.is-held').dataset.piece",
+     "max": 6,
+     "after": 250
+    },
+    {
+     "shot": "r2-aim"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 900
+    },
+    {
+     "eval": "document.activeElement.classList.contains('dino-tile') || !!document.querySelector('.dino-reveal')",
+     "equals": true
+    }
+   ]
+  },
+  {
+   "waitFor": ".dino-reveal",
+   "timeout": 12000
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "r2-reveal-skeleton"
+  },
+  {
+   "waitFor": ".dino-reveal__art.is-life",
+   "timeout": 12000
+  },
+  {
+   "wait": 2500
+  },
+  {
+   "shot": "r2-reveal-life"
+  },
+  {
+   "expectFocused": ".dino-next"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".dino-reveal__photo img",
+   "timeout": 8000
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "document.querySelector('.dino-reveal__photo img').getAttribute('src')",
+   "equals": "assets/dino/photos/brachiosaurus.webp"
+  },
+  {
+   "shot": "r2-photo"
+  },
+  {
+   "expectFocused": ".dino-next"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".dino[data-phase='dig']",
+   "timeout": 15000
+  },
+  {
+   "wait": 900
+  },
+  {
+   "eval": "document.querySelectorAll('.dino-dig').length",
+   "equals": 12
+  },
+  {
+   "expectFocused": ".dino-dig"
+  },
+  {
+   "shot": "r3-dig"
+  },
+  {
+   "keyUntil": "Enter",
+   "until": "(document.querySelector('.dino')||{dataset:{}}).dataset.phase!=='dig'",
+   "max": 30,
+   "after": 800
+  },
+  {
+   "waitFor": ".dino[data-phase='clean']",
+   "timeout": 8000
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "r3-clean"
+  },
+  {
+   "keyUntil": "Enter",
+   "until": "document.querySelectorAll('.dino-tile[aria-disabled]').length===3",
+   "max": 15,
+   "after": 450
+  },
+  {
+   "waitFor": ".dino[data-phase='assemble']",
+   "timeout": 8000
+  },
+  {
+   "wait": 2000
+  },
+  {
+   "shot": "r3-assemble"
+  },
+  {
+   "eval": "document.querySelectorAll('.dino-tile[aria-disabled]').length",
+   "equals": 0
+  },
+  {
+   "repeat": 3,
+   "steps": [
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 400
+    },
+    {
+     "keyUntil": "ArrowRight",
+     "until": "document.activeElement.classList.contains('dino-slot') && document.querySelector('.dino-tile.is-held') && document.activeElement.dataset.piece===document.querySelector('.dino-tile.is-held').dataset.piece",
+     "max": 6,
+     "after": 250
+    },
+    {
+     "shot": "r3-aim"
+    },
+    {
+     "key": "Enter"
+    },
+    {
+     "wait": 900
+    },
+    {
+     "eval": "document.activeElement.classList.contains('dino-tile') || !!document.querySelector('.dino-reveal')",
+     "equals": true
+    }
+   ]
+  },
+  {
+   "waitFor": ".dino-reveal",
+   "timeout": 12000
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "shot": "r3-reveal-skeleton"
+  },
+  {
+   "waitFor": ".dino-reveal__art.is-life",
+   "timeout": 12000
+  },
+  {
+   "wait": 2500
+  },
+  {
+   "shot": "r3-reveal-life"
+  },
+  {
+   "expectFocused": ".dino-next"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".dino-reveal__photo img",
+   "timeout": 8000
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "eval": "document.querySelector('.dino-reveal__photo img').getAttribute('src')",
+   "equals": "assets/dino/photos/pteranodon.webp"
+  },
+  {
+   "shot": "r3-photo"
+  },
+  {
+   "expectFocused": ".dino-next"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".screen--celebration",
+   "timeout": 25000
+  },
+  {
+   "wait": 800
+  },
+  {
+   "shot": "celebration"
+  }
+ ]
+}

@@ -15,9 +15,19 @@ C="$(bash scripts/check.sh 2>&1)" || FAIL="$(printf '%s' "$C" | tail -30)"
 # ledger freshness: product files changed but ledger untouched
 STALE=""
 if git rev-parse --git-dir >/dev/null 2>&1; then
-    CHANGED="$(product_changes | head -1)"
-    LEDGER_CHANGED="$(git status --porcelain -- .claude/docs/ledger.md 2>/dev/null)"
-    [ -n "$CHANGED" ] && [ -z "$LEDGER_CHANGED" ] && STALE="Product files changed but .claude/docs/ledger.md was not updated — ALGOL updates the ledger at every state change."
+    # stale = some changed product file is newer than the ledger (a ledger update that was already
+    # committed still counts: its mtime is what matters, not whether it is uncommitted)
+    while IFS= read -r line; do
+        [ -n "$line" ] || continue
+        p="${line:3}"; p="${p#\"}"; p="${p%\"}"; case "$p" in *" -> "*) p="${p##* -> }" ;; esac
+        [ -e "$p" ] || continue
+        if [ -z "$(find .claude/docs/ledger.md -newer "$p" 2>/dev/null)" ]; then
+            STALE="Product files changed after the last ledger update ($p) — ALGOL updates the ledger at every state change."
+            break
+        fi
+    done <<EOF
+$(product_changes)
+EOF
 fi
 
 if [ -n "$FAIL" ]; then

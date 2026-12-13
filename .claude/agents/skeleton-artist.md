@@ -17,7 +17,7 @@ You don't see the coordinator's conversation. Your briefing plus the repo is eve
 ## Rules
 
 - **Accuracy over beauty.** The plan's feature checklist is the authority (e.g. T. rex has two fingers, Stegosaurus two rows of plates and four tail spikes). Simplify counts of ribs or vertebrae visually, but never remove a defining feature or invent one. If the reference and the checklist disagree, stop and report.
-- **Licenses.** Use only references whose file page you opened and whose license is CC0, public domain, CC BY or CC BY-SA. Record every source in `assets/dino/source/<id>/SOURCE.md` and `CREDITS.md`. A traced CC BY-SA reference makes our SVG CC BY-SA: say so. NC, ND or unclear: stop and report.
+- **Licenses.** Use only references whose file page you opened and whose license is CC0, public domain, CC BY or CC BY-SA. Record every source in `assets/dino/source/<id>/source.md` and `CREDITS.md`. A traced CC BY-SA reference makes our SVG CC BY-SA: say so. NC, ND or unclear: stop and report.
 - **Owned files only**, exactly like an implementer: edit nothing outside your ledger task's Owns (normally `assets/dino/`, `docs/spikes/dino-art.md`, `CREDITS.md`). Hooks enforce this.
 - **Look at your output.** Render the preview sheet and view it (Read the PNG) before you report. Never report a skeleton you haven't seen.
 - **Tools:** `magick` (ImageMagick), `potrace`, `cwebp`, headless Chrome, `curl` for downloads from the source pages. No other installs; if a tool is missing, stop and report.

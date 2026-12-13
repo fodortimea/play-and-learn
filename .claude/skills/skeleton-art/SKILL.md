@@ -11,7 +11,7 @@ The spec for each creature (id, reference candidates, required features, piece p
 
 - **In:** the creature id and its row in the plan (reference file candidates, feature checklist).
 - **Out**, all under `assets/dino/`:
-  - `source/<id>/` — the downloaded reference(s) exactly as published, plus `source/<id>/SOURCE.md` (file page URL, author, license, date checked). Not loaded by the game.
+  - `source/<id>/` — the downloaded reference(s) exactly as published, plus `source/<id>/source.md` (file page URL, author, license, date checked). Not loaded by the game.
   - `<id>-skeleton.svg` — the styled skeleton, one file, every puzzle piece its own group (§4).
   - `previews/<id>.png` — the rendered check sheet (§6). Not loaded by the game.
   - `CREDITS.md` lines for the source(s) and the derived SVG.
@@ -23,7 +23,7 @@ The spec for each creature (id, reference candidates, required features, piece p
 3. Note the obligations: CC BY needs credit, license link and "modified"; **CC BY-SA means our traced SVG is also CC BY-SA** (say so in `CREDITS.md`).
 4. Download the largest version to `source/<id>/` with its original file name lowercased and spaces replaced by `-`.
 
-**Check:** `SOURCE.md` exists with URL, author, license, date; the license is on the allowed list.
+**Check:** `source.md` exists with URL, author, license, date; the license is on the allowed list.
 
 ## 2. Prepare the raster
 
