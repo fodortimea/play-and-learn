@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # PreToolUse guard for Bash — ALGOL hard rules + role separation.
-#   everyone      : no push / PR / --no-verify / GitHub repo, Pages or release changes;
-#                   destructive git asks first; on main only release commits (a merge or squash in progress)
-#   coordinator   : may checkout, merge and commit the release locally (user decision 2026-12-13); push stays the user's
-#   subagents     : the coordinator owns git (no commit/add/branch/checkout/merge/reset/stash/rebase)
+#   everyone      : no --no-verify; destructive git and deleting the GitHub repo ask first;
+#                   on main only release commits (a merge or squash in progress)
+#   coordinator   : may merge, commit the release, push and deploy (user decision 2026-12-14: hobby project, no push/deploy rule)
+#   subagents     : the coordinator owns git (no commit/add/branch/checkout/merge/push/reset/stash/rebase)
 #   investigator  : no file-writing commands inside the repo (scratch goes to $TMPDIR)
 . "$(dirname "$0")/lib.sh"
 
@@ -18,12 +18,8 @@ SEP='(^|[;&|(]|&&|\|\||\$\()[[:space:]]*'
 GIT="git([[:space:]]+-[cC][[:space:]]+[^[:space:]]+)*"
 
 # --- hard rules, every actor ---------------------------------------------------
-has "${SEP}${GIT}[[:space:]]+push\\b" && deny "Agents never push (ALGOL hard rule). The user owns release: merge, push, GitHub Pages."
-has "${SEP}gh[[:space:]]+pr[[:space:]]+(create|merge|ready)\\b" && deny "Agents never open or merge PRs (ALGOL hard rule)."
-has "${SEP}gh[[:space:]]+(repo[[:space:]]+(create|delete|edit|rename|archive)|release[[:space:]]+create)\\b" && deny "Creating or changing GitHub repositories and releases is the user's release step (ALGOL)."
-has "${SEP}gh[[:space:]]+api\\b.*pages" && deny "GitHub Pages settings are the user's release step (ALGOL)."
+has "${SEP}gh[[:space:]]+repo[[:space:]]+(delete|archive)\\b" && ask "Deleting or archiving the GitHub repository cannot be undone easily. Confirm?"
 has "--no-verify" && deny "Never bypass the pre-commit scan (--no-verify)."
-has "${SEP}(npm|pnpm|yarn)[[:space:]]+publish\\b" && deny "No publish/deploy-like actions."
 has "${SEP}git[[:space:]]+(reset[[:space:]]+--hard|clean[[:space:]]+-[a-zA-Z]*f|checkout[[:space:]]+--[[:space:]]+\\.|restore[[:space:]]+(--staged[[:space:]]+)?\\.)" \
     && ask "Destructive git command — this can discard work. Confirm?"
 
@@ -50,7 +46,7 @@ fi
 if [ -n "$AGENT_ID" ]; then
     # implementers (and everyone else) never change coordinator territory by shell either (review item 2)
     writes_to "$COORD_RE" && deny "ALGOL: shell writes to coordinator territory (.claude/, scripts/, docs/, CLAUDE.md, .git/, README, .gitignore) are not allowed for subagents. Report the change you need instead."
-    if has "${SEP}git[[:space:]]+(commit|add|branch|checkout|switch|merge|reset|stash|rebase|cherry-pick|revert|tag|am|apply|mv|rm)\\b"; then
+    if has "${SEP}git[[:space:]]+(commit|add|branch|checkout|switch|merge|push|reset|stash|rebase|cherry-pick|revert|tag|am|apply|mv|rm)\\b"; then
         deny "The coordinator owns git; subagents never commit, stage or change branches. Report your changes instead."
     fi
     if [ "$AGENT_TYPE" = "bug-investigator" ]; then

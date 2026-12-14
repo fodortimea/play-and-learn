@@ -10,7 +10,7 @@ The "why" behind play-and-learn. If a `CLAUDE.md` and an ADR disagree, the ADR w
 ## ADR-2: Static hosting on GitHub Pages, public repository
 **Decision.** Public repository `fodortimea/play-and-learn`; Pages publishes branch `main`, root folder, at `https://fodortimea.github.io/play-and-learn/`. **Decided by the user.**
 **Why.** Free, HTTPS (needed for the Gamepad API and service workers), no server to run.
-**Consequence.** The site lives under a sub-path, so all paths are relative (invariant 2). Pages is case-sensitive, so file names are lowercase (invariant 3). A `.nojekyll` file disables Jekyll processing. Public means no personal data of the children (invariant 12) and only properly licensed assets (ADR-9). Release (merge + push) is the user's step; agents never push.
+**Consequence.** The site lives under a sub-path, so all paths are relative (invariant 2). Pages is case-sensitive, so file names are lowercase (invariant 3). A `.nojekyll` file disables Jekyll processing. Public means no personal data of the children (invariant 12) and only properly licensed assets (ADR-9). Release (merge + push) happens when the user says so; the coordinator does it (amended 2026-12-14: hobby project, no push/deploy rule); subagents never use git.
 
 ## ADR-3: One page for the whole app
 **Decision.** A single `index.html`. Screens (start, home, level, game, celebration) are swapped in JavaScript. The browser back button and Android back gesture return to the home screen.
