@@ -105,9 +105,9 @@ export const drawnCreatures = () => CREATURES.filter(isDrawn);
 export const creatureById = (id) => CREATURES.find((c) => c.id === id) || null;
 
 // The 3 level settings (one table, tune after the kid test). Level 3 is mode B: creatures mixed in one field.
-// peek = share of piece tiles with a bone tip showing; turned = [min, max] pieces that arrive turned; tolerant = orientation ignored.
+// wiggleAfter = empty tiles in a row before a hiding bone tile wiggles; turned = [min, max] pieces that arrive turned; tolerant = orientation ignored.
 export const LEVELS = [
-  { level: 1, mode: 'A', rounds: 3, batches: [1], cols: 4, rows: 3, rocks: 0, pieceSet: 'l1', peek: 1, brushes: 2, turned: [0, 0], mirror: false, tolerant: true },
-  { level: 2, mode: 'A', rounds: 3, batches: [1, 2], cols: 5, rows: 3, rocks: 0, pieceSet: 'l2', peek: 0.5, brushes: 3, turned: [1, 2], mirror: false, tolerant: false },
-  { level: 3, mode: 'B', rounds: 1, batches: [1, 2, 3], mixedCount: 2, cols: 6, rows: 4, rocks: 2, pieceSet: 'l2', peek: 0, brushes: 3, turned: [2, 3], mirror: true, tolerant: false },
+  { level: 1, mode: 'A', rounds: 3, batches: [1], cols: 4, rows: 3, rocks: 0, pieceSet: 'l1', wiggleAfter: 2, brushes: 2, turned: [0, 0], mirror: false, tolerant: true },
+  { level: 2, mode: 'A', rounds: 3, batches: [1, 2], cols: 5, rows: 3, rocks: 0, pieceSet: 'l2', wiggleAfter: 3, brushes: 3, turned: [1, 2], mirror: false, tolerant: false },
+  { level: 3, mode: 'B', rounds: 1, batches: [1, 2, 3], mixedCount: 2, cols: 6, rows: 4, rocks: 2, pieceSet: 'l2', wiggleAfter: 3, brushes: 3, turned: [2, 3], mirror: true, tolerant: false },
 ];

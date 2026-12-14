@@ -66,3 +66,39 @@ test('parseRange handles bytes=a-b, a-, -n and out of range', () => {
   assert.equal(parseRange('bytes=-', 1000), null);
   assert.equal(parseRange('items=0-1', 1000), null);
 });
+
+test('update.js: the page reloads for a new version only on the untouched title screen', async () => {
+  const { isUntouchedStart, shouldApply } = await import('../js/core/update.js');
+  assert.equal(isUntouchedStart({ screen: 'start', touched: false }), true);
+  for (const screen of ['home', 'levels', 'loading', 'game', 'celebration']) {
+    assert.equal(isUntouchedStart({ screen, touched: false }), false, screen);
+    assert.equal(shouldApply({ screen, touched: false, updateReady: true }), false, screen);
+  }
+  assert.equal(shouldApply({ screen: 'start', touched: true, updateReady: true }), false);
+  assert.equal(shouldApply({ screen: 'start', touched: false, updateReady: true }), true);
+  assert.equal(shouldApply({ screen: 'start', touched: false, updateReady: false }), false);
+});
+
+test('sw.js shouldSkip: install skips for a silent visible page; a request needs every page safe', () => {
+  const body = src.match(/DECIDE-START\n([\s\S]*?)\/\/ DECIDE-END/)[1];
+  const shouldSkip = new Function(`${body}; return shouldSkip;`)();
+  const v3 = (safe, visible = true) => ({ visible, answer: { aware: true, safe } });
+  const old = { visible: true, answer: null };
+  const frozen = { visible: false, answer: null };
+  assert.equal(shouldSkip([], 'install'), false);
+  assert.equal(shouldSkip([v3(false)], 'install'), false);
+  assert.equal(shouldSkip([v3(true), old], 'install'), true);
+  assert.equal(shouldSkip([v3(false), frozen], 'install'), false, 'a hidden silent tab is no proof');
+  assert.equal(shouldSkip([v3(true)], 'request'), true);
+  assert.equal(shouldSkip([v3(true), v3(false, false)], 'request'), false, 'one page mid-game blocks');
+  assert.equal(shouldSkip([v3(true), old], 'request'), false, 'a visible old page blocks');
+  assert.equal(shouldSkip([v3(true), frozen], 'request'), true);
+});
+
+test('sw.js: skips waiting only on request or for pages that cannot ask; never claims; only in-scope pages', () => {
+  assert.ok(/'skip-waiting'/.test(src), 'handles the skip-waiting message');
+  assert.ok(/type: 'ping'/.test(src), 'pings open pages');
+  assert.ok(/registration\.scope/.test(src), 'filters clients to this scope');
+  assert.ok(!/clients\.claim\(/.test(src), 'no clients.claim');
+  assert.equal((src.match(/self\.skipWaiting\(\)/g) || []).length, 2, 'skipWaiting only in the message handler and the old-page path');
+});

@@ -17,6 +17,7 @@ import { padMayChoose } from './gate.js';
 import { preload, collectUrls } from './loader.js';
 import { burst } from './ui.js';
 import * as screens from './screens.js';
+import * as update from './update.js';
 import '../games/demo.js';
 import '../games/dino.js';
 
@@ -45,6 +46,7 @@ function show(name, el) {
   root.replaceChildren(el);
   focus.setRoot(el);
   focus.focusFirst();
+  update.screenChanged();
 }
 
 function endSession() {
@@ -246,3 +248,4 @@ input.setHandler(handleAction);
 input.onFirstGesture(() => audio.unlock());
 input.start();
 showStart();
+update.start(() => state.name);

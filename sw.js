@@ -9,12 +9,29 @@
 // so a forgotten or misspelled file fails the checks instead of breaking a device.
 // Paths are relative to this file, so it works under /play-and-learn/.
 //
-// UPDATES: there is no skipWaiting/clients.claim on purpose. A new version installs in
-// the background and takes over on the next full launch (after all windows close), so a
-// running game never mixes old JS with new clips or lang. The very first visit is not
-// controlled until a reload; that is fine, offline use starts after one online visit.
+// UPDATES: a new worker installs in the background and then WAITS. A plain reload never
+// activates a waiting worker while any window of the site is open (the reloaded page is
+// controlled by the old worker again), and tablets keep tabs alive for days. So:
+//  - Pages from v3 on (js/core/update.js) answer a "ping" from the worker with their state. A page
+//    asks the waiting worker to take over ("skip-waiting" message) and reloads once, only while it
+//    shows the title screen and nothing was touched yet: that is a child opening the app, and a
+//    reload there costs nothing (a reload after a press would also lose the browser's user
+//    activation, which the controller gate needs). Otherwise the update waits for the next launch.
+//    The worker re-checks every in-scope page before it skips waiting, so a takeover never lands
+//    on a page that is mid-game.
+//  - Pages from before v3 (the first release) have no such code and can never ask. If any
+//    visible page of this app fails to answer the ping (2 s), this worker calls skipWaiting right after install,
+//    so one ordinary reload shows the new version. Trade-off: such an old page that is
+//    mid-game then gets later requests (clips, images) from the new cache, which is served
+//    cache-first and falls back to the network. It already holds its JS in memory and the
+//    files it needs are unchanged or only added, so it keeps working; this happens once.
+//  - No claiming of open pages: the first visit is not controlled until a reload (offline use
+//    starts after one online visit), and pages never switch worker without skipWaiting.
+//    Chrome may delay the takeover while the old worker is busy with a media request (seen in
+//    headless tests: usually under a second, once about 30 s); the page then reloads by itself.
+//  - Old caches (only play-and-learn-*) are deleted on activate.
 
-const VERSION = 'v2';
+const VERSION = 'v3';
 const PREFIX = 'play-and-learn-'; // the Pages origin is shared with other projects
 const CACHE = PREFIX + VERSION;
 
@@ -195,6 +212,7 @@ const PRECACHE = [
   'js/core/session.js',
   'js/core/storage.js',
   'js/core/ui.js',
+  'js/core/update.js',
   'js/core/voice.js',
   'js/games/demo.js',
   'js/games/dino-data.js',
@@ -203,13 +221,48 @@ const PRECACHE = [
   'lang/hu.json',
 ];
 
+// Asks every open window of THIS app (not other projects on the same origin) for its state.
+// A page answers {aware:true, safe:bool}; safe = on the title screen, nothing touched yet (update.js).
+// Only a visible window that stays silent counts as proof of an old page: a hidden tab can be frozen.
+function askPages(ms = 2000) {
+  return self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((all) => {
+    const mine = all.filter((c) => c.url.startsWith(self.registration.scope));
+    return Promise.all(mine.map((c) => new Promise((resolve) => {
+      const ch = new MessageChannel();
+      const done = (answer) => { clearTimeout(timer); resolve({ visible: c.visibilityState === 'visible', answer }); };
+      const timer = setTimeout(() => done(null), ms);
+      ch.port1.onmessage = (e) => done(e.data || null);
+      try { c.postMessage({ type: 'ping' }, [ch.port2]); } catch (err) { done(null); }
+    })));
+  });
+}
+
+// Pure decision (tested in tests/sw.test.js). results: [{visible, answer}], answer null = silent.
+// 'install': take over at once only when a visible page cannot ask (the first release has no update code).
+// 'request': a page asked; take over only when every page that answered is safe and no visible page is silent.
+// DECIDE-START
+function shouldSkip(results, mode) {
+  const oldPage = results.some((r) => r.visible && !(r.answer && r.answer.aware));
+  if (mode === 'install') return oldPage;
+  return !oldPage && results.every((r) => !r.answer || r.answer.safe === true);
+}
+// DECIDE-END
+
 self.addEventListener('install', (event) => {
   // cache: 'reload' skips the HTTP cache (GitHub Pages sends max-age=600), so a new
   // version never stores stale copies.
   event.waitUntil(
-    caches.open(CACHE).then((cache) =>
-      cache.addAll(PRECACHE.map((u) => new Request(u, { cache: 'reload' }))))
+    caches.open(CACHE)
+      .then((cache) => cache.addAll(PRECACHE.map((u) => new Request(u, { cache: 'reload' }))))
+      .then(() => askPages())
+      .then((results) => { if (shouldSkip(results, 'install')) return self.skipWaiting(); })
   );
+});
+
+self.addEventListener('message', (event) => {
+  if (!event.data || event.data.type !== 'skip-waiting') return;
+  // Re-check now: the asking page may have been left behind by another tab or a late takeover.
+  event.waitUntil(askPages().then((results) => { if (shouldSkip(results, 'request')) return self.skipWaiting(); }));
 });
 
 self.addEventListener('activate', (event) => {

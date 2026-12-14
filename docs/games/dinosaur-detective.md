@@ -32,11 +32,11 @@ A game is **3 rounds** at ⭐ and ⭐⭐ (3 creatures) and **one mixed round** a
 | Creatures | the 6 ⭐ creatures (§4.1) | ⭐ + ⭐⭐ (13) | all 19; the 2–3 in a round are picked to look clearly different at first |
 | Dig field | 4 × 3 tiles | 5 × 3 tiles | 6 × 4 tiles, 2 rocks |
 | Pieces per creature | 3 large (head, body with legs, tail; wings/flippers where needed) | 5 | 4–5 each |
-| Finding | a bone tip peeks out of every tile that hides one | half peek out | none peek |
+| Finding | no bone tips peek out (changed 2026-12-14 by the user: "much too easy"); wiggle hint after 2 empty tiles | none peek; wiggle after 3 | none peek; wiggle after 3 |
 | Cleaning | 2 brushes per bone | 3 | 3 |
 | Turning | none | 1–2 pieces arrive turned; a "turn" button rotates 90° | 2–3 pieces turned or mirrored |
 
-Never tedious: an empty tile clears in one press, and after 3 empty tiles in a row a hiding tile gently wiggles (all levels). No timers, no wrong-answer counting.
+Never tedious: an empty tile clears in one press, and after a few empty tiles in a row (2 at ⭐, 3 at ⭐⭐ and ⭐⭐⭐) a hiding tile gently wiggles (all levels). No timers, no wrong-answer counting.
 
 ## 3. Screens and controls
 

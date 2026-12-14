@@ -153,19 +153,9 @@ body.using-pointer .btn.dino-dig.is-open:hover { transform: none; }
 .dino-dig.is-wiggle { animation: dino-wiggle 1.4s var(--ease-soft) 2; }
 
 .dino-dig__inner { position: absolute; inset: 0; pointer-events: none; }
-.dino-dig__tip {
-  position: absolute;
-  width: 46%;
-  height: 46%;
-  transform: translate(-50%, -50%);
-  color: var(--c-surface-soft);
-  filter: drop-shadow(0 calc(var(--unit) * 0.4) calc(var(--unit) * 0.5) color-mix(in srgb, var(--c-ink) 35%, transparent));
-}
-.dino-dig__tip svg { fill: currentColor; stroke: var(--c-ink-soft); stroke-width: 4; stroke-linejoin: round; }
 .dino-dig__rock { position: absolute; inset: 12%; color: var(--c-ink-soft); transition: transform var(--dur-slow) var(--ease-out), opacity var(--dur-slow) var(--ease-soft); }
 .dino-dig__rock svg { fill: currentColor; }
 .dino-dig.is-open .dino-dig__rock { transform: translate(18%, 14%) rotate(14deg) scale(0.8); opacity: 0.25; }
-.dino-dig.is-open .dino-dig__tip { opacity: 0; transition: opacity var(--dur-base) var(--ease-soft); }
 
 .dino-dig__piece {
   position: absolute;

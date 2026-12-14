@@ -59,9 +59,9 @@ export function piecesFor(creature, pieceSet) {
 }
 
 // Hidden piece spots on a normalised (0..1) field of cols x rows tiles: one piece per tile, rocks on piece-free tiles,
-// jitter inside the tile so centres stay at least opts.minGap apart; `peek` share of the pieces shows a bone tip.
+// jitter inside the tile so centres stay at least opts.minGap apart.
 export function makeDigSite(pieces, rng, opts = {}) {
-  const { cols, rows, rocks = 0, peek = 0 } = opts;
+  const { cols, rows, rocks = 0 } = opts;
   const cw = 1 / cols;
   const ch = 1 / rows;
   const minCell = Math.min(cw, ch);
@@ -73,20 +73,18 @@ export function makeDigSite(pieces, rng, opts = {}) {
   for (let row = 0; row < rows; row++) for (let col = 0; col < cols; col++) tiles.push({ col, row });
   const order = shuffled(tiles, rng);
   const rockTiles = order.slice(0, rocks);
-  const peekCount = Math.round(pieces.length * peek);
-  const peekSet = new Set(shuffled(pieces.map((_, i) => i), rng).slice(0, peekCount));
   const placed = pieces.map((piece, i) => {
     const { col, row } = order[rocks + i];
     const x = (col + 0.5 + (rng() - 0.5) * jitter) * cw;
     const y = (row + 0.5 + (rng() - 0.5) * jitter) * ch;
-    return { piece, col, row, x, y, peek: peekSet.has(i) };
+    return { piece, col, row, x, y };
   });
   return { cols, rows, pieces: placed, rocks: rockTiles };
 }
 
-// After 3 empty tiles in a row: a still-hidden tile that holds a piece, to wiggle gently; otherwise null.
-export function wiggleCandidate(site, opened, emptyStreak, rng) {
-  if (emptyStreak < 3) return null;
+// After `after` empty tiles in a row (the level's wiggleAfter): a still-hidden tile that holds a piece, to wiggle gently; otherwise null.
+export function wiggleCandidate(site, opened, emptyStreak, rng, after = 3) {
+  if (emptyStreak < after) return null;
   const done = new Set(opened.map((t) => `${t.col},${t.row}`));
   const hiding = site.pieces.filter((p) => !done.has(`${p.col},${p.row}`));
   return hiding.length ? hiding[randInt(rng, hiding.length)] : null;

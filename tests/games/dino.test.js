@@ -102,13 +102,13 @@ test('piecesFor: unique keys across a mixed dig', () => {
   assert.equal(piecesFor(a, 'l1').length, 3);
 });
 
-test('makeDigSite: no overlaps, inside the field, peek and rocks per level', () => {
+test('makeDigSite: no overlaps, inside the field, rocks per level', () => {
   for (const cfg of LEVELS) {
     for (let seed = 1; seed <= SEEDS; seed++) {
       const creatures = cfg.mode === 'B' ? pickMixedSet(seeded(seed), cfg.mixedCount, [], CREATURES) : [creatureById('trex')];
       const pieces = creatures.flatMap((c) => piecesFor(c, cfg.pieceSet));
       const minGap = 0.5 / Math.max(cfg.cols, cfg.rows) * 0.9;
-      const site = makeDigSite(pieces, seeded(seed), { cols: cfg.cols, rows: cfg.rows, rocks: cfg.rocks, peek: cfg.peek, minGap });
+      const site = makeDigSite(pieces, seeded(seed), { cols: cfg.cols, rows: cfg.rows, rocks: cfg.rocks, minGap });
       assert.equal(site.pieces.length, pieces.length);
       assert.equal(site.rocks.length, cfg.rocks);
       const tiles = [...site.pieces, ...site.rocks].map((t) => `${t.col},${t.row}`);
@@ -121,7 +121,7 @@ test('makeDigSite: no overlaps, inside the field, peek and rocks per level', () 
         const d = Math.hypot(site.pieces[i].x - site.pieces[j].x, site.pieces[i].y - site.pieces[j].y);
         assert.ok(d >= minGap, `gap ${d} < ${minGap}`);
       }
-      assert.equal(site.pieces.filter((p) => p.peek).length, Math.round(pieces.length * cfg.peek));
+      assert.ok(site.pieces.every((p) => !('peek' in p)), 'no bone tip is marked');
     }
   }
 });
@@ -134,15 +134,24 @@ test('makeDigSite: default gap holds and bad input is rejected', () => {
   assert.throws(() => makeDigSite(pieces, seeded(5), { cols: 5, rows: 3, minGap: 1 }));
 });
 
-test('wiggleCandidate: only after 3 empty tiles, only a hiding piece tile', () => {
+test('no level shows bone tips', () => {
+  for (const cfg of LEVELS) assert.ok(!('peek' in cfg), `level ${cfg.level} has no peek setting`);
+});
+
+test('wiggleCandidate: threshold comes from the level, hint is always a hidden bone tile', () => {
+  const [l1, l2, l3] = [1, 2, 3].map((n) => LEVELS.find((c) => c.level === n));
+  assert.equal(l1.wiggleAfter, 2);
+  assert.equal(l2.wiggleAfter, 3);
+  assert.equal(l3.wiggleAfter, 3);
   const pieces = piecesFor(creatureById('trex'), 'l1');
-  const site = makeDigSite(pieces, seeded(2), { cols: 4, rows: 3, peek: 1 });
-  assert.equal(wiggleCandidate(site, [], 2, seeded(1)), null);
-  const hit = wiggleCandidate(site, [], 3, seeded(1));
-  assert.ok(site.pieces.includes(hit));
+  const site = makeDigSite(pieces, seeded(2), { cols: 4, rows: 3 });
+  assert.equal(wiggleCandidate(site, [], 1, seeded(1), l1.wiggleAfter), null);
+  assert.ok(site.pieces.includes(wiggleCandidate(site, [], 2, seeded(1), l1.wiggleAfter)));
+  assert.equal(wiggleCandidate(site, [], 2, seeded(1), l2.wiggleAfter), null);
+  assert.ok(site.pieces.includes(wiggleCandidate(site, [], 3, seeded(1), l2.wiggleAfter)));
   const opened = site.pieces.slice(0, 2).map((p) => ({ col: p.col, row: p.row }));
-  for (let seed = 1; seed <= 50; seed++) assert.equal(wiggleCandidate(site, opened, 5, seeded(seed)), site.pieces[2]);
-  assert.equal(wiggleCandidate(site, site.pieces, 9, seeded(1)), null);
+  for (let seed = 1; seed <= 50; seed++) assert.equal(wiggleCandidate(site, opened, 5, seeded(seed), 2), site.pieces[2]);
+  assert.equal(wiggleCandidate(site, site.pieces, 9, seeded(1), 2), null);
 });
 
 test('hintSlot finds the right slot or null', () => {
@@ -299,7 +308,7 @@ test('mode B dig and board work end to end with two drawn creatures', () => {
   for (let seed = 1; seed <= 100; seed++) {
     const plan = planSession(3, seeded(seed), [], two);
     const pieces = plan.sets[0].flatMap((c) => piecesFor(c, LEVELS[2].pieceSet));
-    const site = makeDigSite(pieces, seeded(seed), { cols: 6, rows: 4, rocks: 2, peek: 0 });
+    const site = makeDigSite(pieces, seeded(seed), { cols: 6, rows: 4, rocks: 2 });
     assert.equal(site.pieces.length, 10);
     const slots = pieces.map((p) => ({ creatureId: p.creatureId, id: p.id }));
     for (const p of pieces) {

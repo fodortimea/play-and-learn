@@ -117,7 +117,9 @@ async function launchChrome() {
   const profile = mkdtempSync(join(tmpdir(), 'pal-chrome-'));
   const proc = spawn(CHROME, [
     '--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run', '--no-default-browser-check',
-    '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--mute-audio', 'about:blank',
+    // --disable-audio-output: a fake audio sink, so media clocks run and clips end even when headless Chrome
+    // finds no usable output device (seen 2026-12-14 with Chrome 158.0.8127.109: clips stayed at 0 s forever).
+    '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--mute-audio', '--disable-audio-output', 'about:blank',
   ], { stdio: ['ignore', 'ignore', 'pipe'] });
   const portFile = join(profile, 'DevToolsActivePort');
   const end = Date.now() + 15000;

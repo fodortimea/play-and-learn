@@ -3,7 +3,7 @@
    One round = one creature (mode A) or one mixed dig of 2-3 creatures (mode B, when two distinguishable creatures
    have art; until then level 3 plays mode A at the level-3 settings, see planSession).
    Phases of a round, all on one .dino element:
-     dig       sand tiles; bone tips peek per level; every press clears a tile; found pieces fly to the tray
+     dig       sand tiles; no tips show, the sand hides every bone; every press clears a tile; found pieces fly to the tray
      clean     the tray is enlarged; each press on a piece is one brush stroke through the dirt stages
      assemble  museum board(s) with the piece shadows; 1st press picks a piece, 2nd press places it;
                turn / flip buttons at the tray; wrong places never fail: gentle sound, spoken hint, piece stays in the tray
@@ -53,7 +53,6 @@ const ICONS = {
   flip: `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M42 24 V76 H12 Z" fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M58 24 V76 H88 Z" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><path d="M50 14 V86" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/></svg>`,
   brush: `<svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(38 50 50)"><rect x="44" y="4" width="12" height="46" rx="6" fill="var(--c-ink)"/><rect x="36" y="48" width="28" height="12" rx="4" fill="var(--c-ink-soft)"/><path d="M35 60 H65 L62 88 Q50 95 38 88 Z" fill="var(--c-sun-deep)"/></g></svg>`,
   bone: `<svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(-38 50 50)" fill="currentColor"><rect x="22" y="41" width="56" height="18" rx="6"/><circle cx="21" cy="39" r="12"/><circle cx="21" cy="61" r="12"/><circle cx="79" cy="39" r="12"/><circle cx="79" cy="61" r="12"/></g></svg>`,
-  tip: `<svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(-32 50 50)"><rect x="2" y="38" width="64" height="24" rx="12"/><circle cx="70" cy="34" r="18"/><circle cx="70" cy="66" r="18"/></g></svg>`,
   rock: `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 78 Q8 50 30 34 Q46 20 66 30 Q92 42 88 78 Q50 90 12 78 Z"/></svg>`,
 };
 const iconEl = (name) => html(ICONS[name]);
@@ -290,7 +289,7 @@ function start(ctx) {
         svg: null,
       };
     });
-    const site = makeDigSite(pieces, rng, { cols: cfg.cols, rows: cfg.rows, rocks: cfg.rocks, peek: cfg.peek });
+    const site = makeDigSite(pieces, rng, { cols: cfg.cols, rows: cfg.rows, rocks: cfg.rocks });
 
     const root = h('div', { class: 'dino', dataset: { phase: 'dig', many: items.length > 6 ? 'yes' : 'no' } });
     const main = h('div', { class: 'dino__main' });
@@ -311,12 +310,6 @@ function start(ctx) {
         const rock = site.rocks.some((r) => r.col === col && r.row === row);
         const info = { col, row, item: placed >= 0 ? items[placed] : null, spot: placed >= 0 ? site.pieces[placed] : null, rock, open: false };
         const inner = h('span', { class: 'dino-dig__inner' });
-        if (info.spot && info.spot.peek) {
-          const fx = (info.spot.x * cfg.cols) % 1;
-          const fy = (info.spot.y * cfg.rows) % 1;
-          const tip = h('span', { class: 'dino-dig__tip', style: `left:${(fx * 60 + 20).toFixed(1)}%;top:${(fy * 60 + 20).toFixed(1)}%` }, iconEl('tip'));
-          inner.append(tip);
-        }
         if (rock) inner.append(h('span', { class: 'dino-dig__rock' }, iconEl('rock')));
         info.el = h('button', {
           class: 'btn dino-dig',
@@ -376,7 +369,7 @@ function start(ctx) {
         ctx.sfx('tap');
         emptyStreak += 1;
         ctx.say('dino.empty');
-        const hint = wiggleCandidate(site, opened, emptyStreak, rng);
+        const hint = wiggleCandidate(site, opened, emptyStreak, rng, cfg.wiggleAfter);
         if (hint) {
           wiggling = tiles.get(`${hint.col},${hint.row}`);
           if (wiggling) {
