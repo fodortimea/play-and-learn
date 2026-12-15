@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: an empty deep plate seen from a little above (pale blue, a sky-blue band on the rim).
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as
+       milk-plate-milk.svg, -drops.svg and -swirl.svg (crossfade). Pour / drop target: the middle of the plate (400, 440).
+       No ids. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="250" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M150 470 Q172 544 262 552 H538 Q628 544 650 470 Z" fill="#c4e2f7"/>
+    <ellipse cx="400" cy="430" rx="300" ry="96" fill="#dff1ff"/>
+    <ellipse cx="400" cy="432" rx="270" ry="84" fill="none" stroke="#4aa3e6" stroke-width="6"/>
+    <ellipse cx="400" cy="438" rx="236" ry="70" fill="#c4e2f7" stroke-width="6"/>
+    <path d="M170 404 Q196 372 248 358" stroke="#ffffff" stroke-width="10" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "melt": the melt water is poured on the flower and it perks up, smiling. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #reveal-move: the flower (stem, leaves, head; a happy sway,
+       pivot at the pot 560 456). #reveal-drops: the falling water drops (may slide down and fade).
+       #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-melt-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-melt-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- the flower -->
+    <g id="reveal-move">
+      <path d="M560 460 V250" fill="none" stroke-width="32"/>
+      <path d="M560 460 V250" fill="none" stroke="#3cae6c" stroke-width="16"/>
+      <path d="M554 400 C520 366 470 364 446 380 C470 414 520 420 554 400 Z" fill="#3cae6c"/>
+      <path d="M566 350 C600 316 650 314 674 330 C650 364 600 370 566 350 Z" fill="#3cae6c"/>
+      <g fill="#ffc83a">
+        <circle cx="560" cy="160" r="42"/><circle cx="626" cy="196" r="42"/><circle cx="626" cy="268" r="42"/>
+        <circle cx="560" cy="304" r="42"/><circle cx="494" cy="268" r="42"/><circle cx="494" cy="196" r="42"/>
+      </g>
+      <circle cx="560" cy="232" r="56" fill="#f7821b"/>
+      <g fill="none" stroke-width="7">
+        <path d="M528 226 Q538 212 548 226 M572 226 Q582 212 592 226"/>
+        <path d="M542 248 Q560 264 578 248"/>
+      </g>
+      <path d="M470 186 Q474 164 494 154" fill="none" stroke="#ffffff" stroke-width="10"/>
+    </g>
+    <!-- pot -->
+    <ellipse cx="560" cy="644" rx="110" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M476 480 H644 L626 598 Q622 616 604 616 H516 Q498 616 494 598 Z" fill="#e8637a"/>
+    <rect x="458" y="450" width="204" height="40" rx="18" fill="#e8637a"/>
+    <path d="M500 520 L512 590" fill="none" stroke="#ffffff" stroke-width="10"/>
+
+    <!-- the glass, tipped, pouring water -->
+    <g transform="translate(820 280) rotate(-110)">
+      <path d="M-54 -72 H54 L44 60 Q42 76 26 76 H-26 Q-42 76 -44 60 Z" fill="#eef8fd"/>
+      <path d="M-30 -48 L-24 40" fill="none" stroke="#ffffff" stroke-width="12"/>
+    </g>
+    <g id="reveal-drops" fill="#c4e2f7">
+      <path d="M720 300 Q738 324 736 336 Q734 350 720 350 Q706 350 704 336 Q702 324 720 300 Z"/>
+      <path d="M690 370 Q706 392 704 402 Q702 414 690 414 Q678 414 676 402 Q674 392 690 370 Z"/>
+      <path d="M664 430 Q678 450 676 458 Q674 468 664 468 Q654 468 652 458 Q650 450 664 430 Z"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M360 200 Q365 224 388 230 Q365 236 360 260 Q355 236 332 230 Q355 224 360 200 Z"/>
+    <path d="M760 130 Q764 148 782 152 Q764 156 760 174 Q756 156 738 152 Q756 148 760 130 Z"/>
+    <path d="M380 420 Q383 434 396 437 Q383 440 380 454 Q377 440 364 437 Q377 434 380 420 Z"/>
+  </g>
+</svg>

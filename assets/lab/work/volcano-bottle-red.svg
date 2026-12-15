@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the play volcano with red colour poured in (the bottle neck shows red liquid). Original art for
+       play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as volcano-bottle.svg.
+       #work-liquid: the red liquid in the neck (code may set fill; may rise from translateY 60 to 0).
+       Clip ids work-volcano-bottle-red-clip, work-volcano-bottle-red-neck-clip. -->
+  <defs>
+    <clipPath id="work-volcano-bottle-red-clip"><path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z"/></clipPath>
+    <clipPath id="work-volcano-bottle-red-neck-clip"><path d="M354 142 H446 V250 H354 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="260" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M354 142 H446 V250 H354 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-volcano-bottle-red-neck-clip)" stroke="none">
+      <g id="work-liquid" fill="#e5484d">
+        <rect x="340" y="176" width="120" height="90"/>
+        <rect x="340" y="176" width="120" height="14" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <path d="M354 142 H446 V250 H354 Z" fill="none"/>
+    <path d="M370 166 V226" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" fill="#e7ac70"/>
+    <g clip-path="url(#work-volcano-bottle-red-clip)"><path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" transform="translate(-18 -10)" fill="#f0c08a" stroke="none"/></g>
+    <path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" fill="none"/>
+    <path d="M272 420 Q294 410 316 420 M476 352 Q498 342 520 352 M400 470 Q422 460 444 470" stroke="#d49660" stroke-width="6" fill="none"/>
+    <path d="M300 300 Q308 278 324 266" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <ellipse cx="226" cy="536" rx="38" ry="22" fill="#3cae6c"/>
+    <ellipse cx="586" cy="540" rx="30" ry="18" fill="#3cae6c"/>
+    <rect x="340" y="128" width="120" height="26" rx="13" fill="#ffffff"/>
+  </g>
+</svg>

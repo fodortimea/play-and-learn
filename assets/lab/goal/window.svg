@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "window": a misty window with a heart drawn in the mist, a few water drops. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-heart: the drawn heart (clear glass line; may be drawn in with a
+       stroke-dash animation or fade in). Clip id goal-window-clip. -->
+  <defs>
+    <clipPath id="goal-window-clip"><rect x="114" y="44" width="172" height="212" rx="22"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="88" y="18" width="224" height="264" rx="40" fill="#f0c08a"/>
+    <rect x="114" y="44" width="172" height="212" rx="22" fill="#eef8fd"/>
+    <rect x="114" y="44" width="172" height="212" rx="22" fill="#ffffff" opacity="0.75" stroke="none"/>
+    <g id="goal-heart" clip-path="url(#goal-window-clip)">
+      <path d="M200 187 C194 183 150 158 150 134 C150 116 169 108 184 113 C192 116 197 121 200 127 C203 121 208 116 216 113 C231 108 250 116 250 134 C250 158 206 183 200 187 Z" fill="none" stroke="#c4e2f7" stroke-width="14"/>
+    </g>
+    <g fill="#c4e2f7" stroke-width="5">
+      <path d="M146 210 Q156 224 155 230 Q154 240 146 240 Q138 240 137 230 Q136 224 146 210 Z"/>
+      <path d="M256 196 Q266 210 265 216 Q264 226 256 226 Q248 226 247 216 Q246 210 256 196 Z"/>
+      <path d="M244 64 Q254 78 253 84 Q252 94 244 94 Q236 94 235 84 Q234 78 244 64 Z"/>
+    </g>
+    <rect x="114" y="44" width="172" height="212" rx="22" fill="none"/>
+    <path d="M104 64 Q108 50 120 46" stroke="#ffffff" stroke-width="8" fill="none"/>
+  </g>
+</svg>

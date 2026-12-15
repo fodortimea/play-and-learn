@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a wide glass of lemonade with a lemon slice on the rim and a heap of sugar on the bottom.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       #work-sugar: the sugar heap. Dissolve = fade it out (and shrink: scale around its base centre 400 548);
+       fast for warm water (~1 s), slow and only part of the way for cold water (e.g. to opacity 0.6, scale 0.8).
+       #work-liquid: the lemonade (light yellow, surface top y 330); may rise (translateY up to -50) as water is poured.
+       Clip id work-lemonade-glass-clip. -->
+  <defs>
+    <clipPath id="work-lemonade-glass-clip"><path d="M252 240 H548 L534 516 Q532 556 494 556 H306 Q268 556 266 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="150" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M252 240 H548 L534 516 Q532 556 494 556 H306 Q268 556 266 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-lemonade-glass-clip)" stroke="none">
+      <g id="work-liquid" fill="#fbe38a">
+        <rect x="240" y="330" width="320" height="240"/>
+        <rect x="240" y="330" width="320" height="16" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <g id="work-sugar" stroke-width="6">
+      <path d="M324 550 Q330 500 400 494 Q470 500 476 550 Z" fill="#ffffff"/>
+      <g fill="#e6ecf4" stroke="none">
+        <circle cx="372" cy="520" r="5"/><circle cx="404" cy="510" r="5"/><circle cx="430" cy="530" r="5"/><circle cx="388" cy="538" r="4"/>
+      </g>
+    </g>
+    <path d="M252 240 H548 L534 516 Q532 556 494 556 H306 Q268 556 266 516 Z" fill="none"/>
+    <rect x="242" y="228" width="316" height="24" rx="12" fill="#ffffff"/>
+    <path d="M280 276 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="282" cy="500" r="8" fill="#ffffff" stroke="none"/>
+    <!-- lemon slice on the rim -->
+    <g transform="translate(540 214)">
+      <circle r="50" fill="#f7c21b"/>
+      <circle r="36" fill="#fbe38a" stroke="none"/>
+      <path d="M0 -32 V32 M-28 -16 L28 16 M-28 16 L28 -16" stroke="#f7c21b" stroke-width="6" fill="none"/>
+      <circle r="8" fill="#fbe38a" stroke="none"/>
+    </g>
+  </g>
+</svg>

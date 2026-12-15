@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Raisins: a small wooden bowl heaped with wrinkly brown raisins. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. No ids. Clip id item-raisins-clip. -->
+  <defs>
+    <clipPath id="item-raisins-clip"><path d="M100 244 H300 Q298 330 236 344 H164 Q102 330 100 244 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="100" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <g fill="#8a5a3c" stroke-width="6">
+      <ellipse cx="186" cy="178" rx="26" ry="19" transform="rotate(-14 186 178)"/>
+      <ellipse cx="228" cy="184" rx="26" ry="19" transform="rotate(18 228 184)"/>
+      <ellipse cx="158" cy="210" rx="26" ry="19" transform="rotate(10 158 210)"/>
+      <ellipse cx="204" cy="212" rx="26" ry="19" transform="rotate(-8 204 212)"/>
+      <ellipse cx="248" cy="214" rx="26" ry="19" transform="rotate(20 248 214)"/>
+      <ellipse cx="134" cy="238" rx="26" ry="19" transform="rotate(-10 134 238)"/>
+      <ellipse cx="180" cy="240" rx="26" ry="19" transform="rotate(12 180 240)"/>
+      <ellipse cx="226" cy="240" rx="26" ry="19" transform="rotate(-16 226 240)"/>
+      <ellipse cx="268" cy="240" rx="26" ry="19" transform="rotate(8 268 240)"/>
+    </g>
+    <g fill="none" stroke="#6f4630" stroke-width="5">
+      <path d="M176 180 Q186 186 196 176"/><path d="M218 186 Q228 180 238 188"/><path d="M148 212 Q158 206 168 214"/>
+      <path d="M194 214 Q204 220 214 210"/><path d="M238 216 Q248 210 258 218"/>
+    </g>
+    <g fill="#ffffff" stroke="none"><circle cx="176" cy="170" r="4"/><circle cx="196" cy="204" r="4"/><circle cx="240" cy="206" r="4"/></g>
+    <rect x="150" y="334" width="100" height="26" rx="13" fill="#f0c08a"/>
+    <path d="M100 244 H300 Q298 330 236 344 H164 Q102 330 100 244 Z" fill="#e7ac70"/>
+    <g clip-path="url(#item-raisins-clip)"><path d="M100 244 H300 Q298 330 236 344 H164 Q102 330 100 244 Z" transform="translate(-14 -10)" fill="#f0c08a" stroke="none"/></g>
+    <path d="M100 244 H300 Q298 330 236 344 H164 Q102 330 100 244 Z" fill="none"/>
+    <rect x="92" y="234" width="216" height="24" rx="12" fill="#f0c08a"/>
+    <path d="M128 276 Q134 302 150 316" stroke="#ffffff" stroke-width="10" fill="none"/>
+  </g>
+</svg>

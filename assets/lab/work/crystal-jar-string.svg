@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a string hangs from a pencil laid across the jar into the salty water, and white salt crystals grow on it
+       (crystals step 3). Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       Same geometry as crystal-jar.svg. #work-liquid (may sink a little: translateY 0 to 40 as the water dries).
+       #work-pencil, #work-string: the pencil and the string (may lower in from translateY -60).
+       #work-crystals: the crystals (grow from scale 0 to 1 around the string's middle (400, 400), slowly; then twinkle).
+       Clip id work-crystal-jar-string-clip. -->
+  <defs>
+    <clipPath id="work-crystal-jar-string-clip"><path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="160" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-crystal-jar-string-clip)" stroke="none">
+      <g id="work-liquid" fill="#c4e2f7"><rect x="260" y="290" width="280" height="280"/><rect x="260" y="290" width="280" height="16" fill="#ffffff" opacity="0.3"/></g>
+    </g>
+    <g id="work-string">
+      <path d="M400 190 V478" stroke-width="16" fill="none"/>
+      <path d="M400 190 V478" stroke="#fff1dc" stroke-width="6" fill="none"/>
+    </g>
+    <g id="work-crystals" fill="#ffffff" stroke-width="5">
+      <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(386 324)"/>
+      <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(418 362) scale(1.2) rotate(20)"/>
+      <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(384 406) scale(1.3) rotate(-14)"/>
+      <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(416 444) scale(1.1) rotate(30)"/>
+      <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(398 480) scale(1.4)"/>
+      <g fill="none" stroke="#c4e2f7" stroke-width="5"><path d="M380 316 L386 330 M412 356 L420 372 M378 400 L384 414 M396 474 L398 490"/></g>
+      <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(340 536) scale(1.1) rotate(-20)"/>
+      <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(462 538) rotate(16)"/>
+      <path d="M470 300 Q474 316 490 320 Q474 324 470 340 Q466 324 450 320 Q466 316 470 300 Z" fill="#ffc83a"/>
+    </g>
+    <path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z" fill="none"/>
+    <rect x="256" y="196" width="288" height="28" rx="14" fill="#ffffff"/>
+    <path d="M298 250 V500" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <g id="work-pencil">
+      <path d="M560 168 L612 183 L560 198 Z" fill="#fff1dc"/>
+      <path d="M596 178 L612 183 L596 188 Z" fill="#3b2f2c" stroke-width="5"/>
+      <rect x="216" y="168" width="350" height="30" rx="12" fill="#f7c21b"/>
+      <rect x="200" y="168" width="40" height="30" rx="12" fill="#e8637a"/>
+      <path d="M260 176 H330" stroke="#ffffff" stroke-width="6" fill="none"/>
+    </g>
+  </g>
+</svg>

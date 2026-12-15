@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Small freezer with a snow cap (cold place). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md, same look as the spike's freezer). Stands on y 360.
+       #freezer-door: the upper door with its handle and snowflake (could open). -->
+  <defs>
+    <clipPath id="item-freezer-clip"><path d="M120 330 V180 A80 80 0 0 1 280 180 V330 Q280 360 250 360 H150 Q120 360 120 330 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="100" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M120 330 V180 A80 80 0 0 1 280 180 V330 Q280 360 250 360 H150 Q120 360 120 330 Z" fill="#c4e2f7" stroke="none"/>
+    <g clip-path="url(#item-freezer-clip)" stroke="none">
+      <path d="M120 330 V180 A80 80 0 0 1 280 180 V330 Q280 360 250 360 H150 Q120 360 120 330 Z" transform="translate(-12 -6)" fill="#dff1ff"/>
+    </g>
+    <path d="M120 330 V180 A80 80 0 0 1 280 180 V330 Q280 360 250 360 H150 Q120 360 120 330 Z" fill="none"/>
+    <path d="M120 262 H280" fill="none"/>
+    <!-- snow cap -->
+    <path d="M122 152 A82 82 0 0 1 278 152 C282 170 262 176 254 164 C248 184 220 186 214 168 C206 184 182 184 178 168 C170 182 146 182 142 166 C130 172 118 166 122 152 Z" fill="#ffffff"/>
+    <path d="M152 128 Q164 110 188 104" fill="none" stroke="#dff1ff" stroke-width="10"/>
+    <g id="freezer-door">
+      <rect x="248" y="194" width="18" height="54" rx="9" fill="#4aa3e6"/>
+      <g fill="none" stroke="#4aa3e6" stroke-width="10">
+        <path d="M188 196 V250 M165 209 L211 237 M165 237 L211 209"/>
+        <path d="M179 200 L188 209 L197 200 M179 246 L188 237 L197 246"/>
+      </g>
+    </g>
+    <rect x="248" y="276" width="18" height="60" rx="9" fill="#4aa3e6"/>
+  </g>
+</svg>

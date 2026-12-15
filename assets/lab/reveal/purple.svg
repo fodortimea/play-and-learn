@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "purple": a bunch of purple grapes hangs from a wooden vine beam. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #reveal-move: the bunch (a gentle swing; pivot 600 168).
+       #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-purple-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-purple-clip)">
+      <rect width="1200" height="800" fill="#dff1ff" stroke="none"/>
+      <path d="M-10 640 Q300 616 620 630 Q920 644 1210 620 V810 H-10 Z" fill="#e0f6e8"/>
+      <!-- beam with leaves -->
+      <rect x="-40" y="120" width="1280" height="48" rx="24" fill="#f0c08a"/>
+      <path d="M-40 156 H1240" fill="none" stroke="#e7ac70" stroke-width="10"/>
+      <rect x="-40" y="120" width="1280" height="48" rx="24" fill="none"/>
+      <g fill="#3cae6c">
+        <path d="M170 160 C150 210 180 250 214 258 C226 220 210 180 170 160 Z"/>
+        <path d="M300 160 C330 204 316 238 286 250 C268 214 276 182 300 160 Z"/>
+        <path d="M900 160 C880 206 904 244 936 252 C950 216 936 180 900 160 Z"/>
+        <path d="M1040 160 C1070 200 1058 236 1028 248 C1010 212 1018 182 1040 160 Z"/>
+      </g>
+    </g>
+
+    <g id="reveal-move">
+      <path d="M600 168 V262" fill="none" stroke-width="30"/>
+      <path d="M600 168 V262" fill="none" stroke="#3cae6c" stroke-width="14"/>
+      <path d="M614 214 C646 168 716 168 744 194 C720 244 656 250 614 214 Z" fill="#3cae6c"/>
+      <path d="M630 214 Q676 200 720 198" fill="none" stroke-width="5"/>
+      <g fill="#8e4ec6">
+        <circle cx="480" cy="312" r="50"/><circle cx="560" cy="304" r="50"/><circle cx="640" cy="304" r="50"/><circle cx="720" cy="312" r="50"/>
+        <circle cx="520" cy="386" r="50"/><circle cx="600" cy="382" r="50"/><circle cx="680" cy="386" r="50"/>
+        <circle cx="560" cy="460" r="50"/><circle cx="640" cy="460" r="50"/>
+        <circle cx="600" cy="534" r="50"/>
+      </g>
+      <g fill="none" stroke="#ffffff" stroke-width="10">
+        <path d="M452 304 Q456 288 470 282"/><path d="M532 296 Q536 280 550 274"/><path d="M612 296 Q616 280 630 274"/><path d="M692 304 Q696 288 710 282"/>
+        <path d="M492 378 Q496 362 510 356"/><path d="M572 374 Q576 358 590 352"/><path d="M652 378 Q656 362 670 356"/>
+        <path d="M532 452 Q536 436 550 430"/><path d="M612 452 Q616 436 630 430"/>
+        <path d="M572 526 Q576 510 590 504"/>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M380 330 Q385 354 408 360 Q385 366 380 390 Q375 366 352 360 Q375 354 380 330 Z"/>
+    <path d="M830 300 Q834 318 852 322 Q834 326 830 344 Q826 326 808 322 Q826 318 830 300 Z"/>
+    <path d="M800 480 Q803 494 816 497 Q803 500 800 514 Q797 500 784 497 Q797 494 800 480 Z"/>
+  </g>
+</svg>

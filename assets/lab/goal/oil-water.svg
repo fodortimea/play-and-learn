@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "oil-water": a golden oil drop, arrow, a glass of water with a yellow oil layer floating on top.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). #goal-layer: the oil layer (may fade in or
+       slide down onto the water). Clip id goal-oil-water-clip. -->
+  <defs>
+    <clipPath id="goal-oil-water-clip"><path d="M234 34 H366 L356 254 Q354 280 328 280 H272 Q246 280 244 254 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M86 96 Q130 154 128 182 Q126 224 86 224 Q46 224 44 182 Q42 154 86 96 Z" fill="#f7c21b"/>
+    <path d="M62 178 Q62 160 74 148" stroke="#ffffff" stroke-width="9" fill="none"/>
+
+    <path d="M160 170 H198 M178 150 L200 170 L178 190" fill="none" stroke-width="10"/>
+
+    <path d="M234 34 H366 L356 254 Q354 280 328 280 H272 Q246 280 244 254 Z" fill="#eef8fd"/>
+    <g clip-path="url(#goal-oil-water-clip)" stroke="none">
+      <rect x="220" y="150" width="160" height="140" fill="#c4e2f7"/>
+      <rect x="220" y="150" width="160" height="12" fill="#ffffff" opacity="0.3"/>
+      <g id="goal-layer">
+        <rect x="220" y="100" width="160" height="50" fill="#f7c21b"/>
+        <rect x="220" y="100" width="160" height="12" fill="#ffffff" opacity="0.3"/>
+        <path d="M220 150 H380" stroke="#e59a00" stroke-width="6"/>
+      </g>
+    </g>
+    <path d="M234 34 H366 L356 254 Q354 280 328 280 H272 Q246 280 244 254 Z" fill="none"/>
+    <rect x="226" y="24" width="148" height="20" rx="10" fill="#ffffff"/>
+    <path d="M260 64 V230" stroke="#ffffff" stroke-width="12" fill="none"/>
+  </g>
+</svg>

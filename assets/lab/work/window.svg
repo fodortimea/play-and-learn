@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a little window pane in a wooden frame on two feet, clear glass, with a steam cloud drifting up to it
+       from below (the kettle's steam from step 1). Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Stands on y 560. Same geometry as window-misty.svg (mist: crossfade to it).
+       #window-glass: the clear pane. #work-steam: the steam cloud (rise slowly towards the glass and fade).
+       Clip id work-window-clip. -->
+  <defs>
+    <clipPath id="work-window-clip"><rect x="232" y="104" width="336" height="336" rx="28"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="190" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- feet -->
+    <rect x="252" y="452" width="32" height="80" rx="12" fill="#e7ac70"/>
+    <rect x="516" y="452" width="32" height="80" rx="12" fill="#e7ac70"/>
+    <rect x="214" y="520" width="108" height="36" rx="18" fill="#f0c08a"/>
+    <rect x="478" y="520" width="108" height="36" rx="18" fill="#f0c08a"/>
+    <!-- frame -->
+    <rect x="194" y="66" width="412" height="412" rx="52" fill="#f0c08a"/>
+    <path d="M220 110 Q226 92 244 86" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <g id="window-glass">
+      <rect x="232" y="104" width="336" height="336" rx="28" fill="#eef8fd"/>
+      <g clip-path="url(#work-window-clip)" fill="none" stroke="#ffffff">
+        <path d="M262 186 L340 118" stroke-width="18"/><path d="M270 236 L392 128" stroke-width="10"/>
+      </g>
+    </g>
+    <rect x="232" y="104" width="336" height="336" rx="28" fill="none"/>
+    <g id="work-steam" stroke-width="11">
+      <g transform="translate(300 340) scale(0.72)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/><path d="M44 104 Q50 84 70 78" fill="none" stroke="#e6ecf4" stroke-width="14"/></g>
+    </g>
+  </g>
+</svg>

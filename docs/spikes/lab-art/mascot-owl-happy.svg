@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Owl with lab goggles, delighted (reveal). Original art for play-and-learn. Style: docs/spikes/lab-art/style.md -->
+  <defs>
+    <clipPath id="owl-body-clip"><ellipse cx="200" cy="234" rx="128" ry="138"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ear tufts (behind the body) -->
+    <ellipse cx="122" cy="118" rx="20" ry="38" transform="rotate(-34 122 118)" fill="#d9935f"/>
+    <ellipse cx="278" cy="118" rx="20" ry="38" transform="rotate(34 278 118)" fill="#d9935f"/>
+
+    <!-- static wing (viewer's left) -->
+    <g id="mascot-arm-left">
+      <ellipse cx="74" cy="222" rx="26" ry="54" transform="rotate(-42 74 222)" fill="#c27b48"/>
+    </g>
+
+    <!-- body with one soft shade tone -->
+    <ellipse cx="200" cy="234" rx="128" ry="138" fill="#d9935f" stroke="none"/>
+    <g clip-path="url(#owl-body-clip)" stroke="none">
+      <ellipse cx="252" cy="270" rx="128" ry="138" fill="#c27b48"/>
+      <ellipse cx="190" cy="230" rx="128" ry="138" fill="#d9935f"/>
+      <!-- belly -->
+      <ellipse cx="200" cy="312" rx="84" ry="70" fill="#ffe6bf"/>
+      <g fill="none" stroke="#f0c98f" stroke-width="6">
+        <path d="M168 300 q10 10 20 0"/><path d="M212 300 q10 10 20 0"/><path d="M190 326 q10 10 20 0"/>
+      </g>
+    </g>
+    <!-- goggle strap (clipped to the head), then the body outline over it -->
+    <g clip-path="url(#owl-body-clip)">
+      <rect x="40" y="121" width="320" height="22" fill="#4aa3e6" stroke-width="6"/>
+    </g>
+    <ellipse cx="200" cy="234" rx="128" ry="138" fill="none"/>
+
+    <!-- goggles, pushed up on the forehead -->
+    <g id="mascot-goggles">
+      <path d="M190 132 h20" stroke-width="12"/>
+      <circle cx="160" cy="132" r="30" fill="#4aa3e6"/>
+      <circle cx="240" cy="132" r="30" fill="#4aa3e6"/>
+      <circle cx="160" cy="132" r="18" fill="#dff1ff" stroke-width="6"/>
+      <circle cx="240" cy="132" r="18" fill="#dff1ff" stroke-width="6"/>
+      <path d="M152 126 q4 -6 10 -6 M232 126 q4 -6 10 -6" stroke="#ffffff" stroke-width="5" fill="none"/>
+    </g>
+
+    <!-- face discs: wide stroke underneath, fill on top, so the two circles share one outline -->
+    <g stroke-width="16">
+      <circle cx="154" cy="214" r="52" fill="#ffe6bf"/>
+      <circle cx="246" cy="214" r="52" fill="#ffe6bf"/>
+    </g>
+    <g stroke="none" fill="#ffe6bf">
+      <circle cx="154" cy="214" r="52"/>
+      <circle cx="246" cy="214" r="52"/>
+    </g>
+
+    <!-- cheeks -->
+    <g stroke="none" fill="#ffb3c0">
+      <ellipse cx="128" cy="240" rx="17" ry="10"/>
+      <ellipse cx="272" cy="240" rx="17" ry="10"/>
+    </g>
+
+    <!-- eyes (blink: scale these groups on Y around their centre) -->
+    <g id="mascot-eye-left" fill="none" stroke-width="8">
+      <path d="M139 220 Q158 196 177 220"/>
+    </g>
+    <g id="mascot-eye-right" fill="none" stroke-width="8">
+      <path d="M223 220 Q242 196 261 220"/>
+    </g>
+
+    <!-- beak -->
+    <g id="mascot-mouth" stroke-width="6">
+      <path d="M188 262 Q200 286 212 262 Z" fill="#e8637a"/>
+      <path d="M183 244 Q200 234 217 244 Q212 260 200 264 Q188 260 183 244 Z" fill="#ffc83a"/>
+    </g>
+
+    <!-- feet -->
+    <g fill="#ffc83a" stroke-width="6">
+      <path d="M140 372 q0 -14 18 -14 q18 0 18 14 q-18 8 -36 0 Z"/>
+      <path d="M224 372 q0 -14 18 -14 q18 0 18 14 q-18 8 -36 0 Z"/>
+    </g>
+
+    <!-- raised wing (viewer's right), asking; pivot at the shoulder 300 250 -->
+    <g id="mascot-arm-right">
+      <ellipse cx="326" cy="222" rx="26" ry="54" transform="rotate(42 326 222)" fill="#c27b48"/>
+    </g>
+  </g>
+  <!-- sparkles: soft four-point stars, may twinkle slowly (no flashing) -->
+  <g id="mascot-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M44 96 Q48 112 62 116 Q48 120 44 136 Q40 120 26 116 Q40 112 44 96 Z"/>
+    <path d="M356 70 Q359 82 370 85 Q359 88 356 100 Q353 88 342 85 Q353 82 356 70 Z"/>
+    <path d="M352 318 Q355 328 364 331 Q355 334 352 344 Q349 334 340 331 Q349 328 352 318 Z"/>
+  </g>
+</svg>

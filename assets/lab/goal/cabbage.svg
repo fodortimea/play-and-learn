@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "cabbage": a red cabbage, arrow, a pink glass and a green-blue glass. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-glass-1 (pink), #goal-glass-2 (green-blue): may hop in one after the
+       other. Clip ids goal-cabbage-clip, goal-cabbage-glass-clip-1, goal-cabbage-glass-clip-2. -->
+  <defs>
+    <clipPath id="goal-cabbage-clip"><ellipse cx="84" cy="186" rx="64" ry="58"/></clipPath>
+    <clipPath id="goal-cabbage-glass-clip-1"><path d="M214 100 H296 L290 256 Q289 280 268 280 H242 Q221 280 220 256 Z"/></clipPath>
+    <clipPath id="goal-cabbage-glass-clip-2"><path d="M312 100 H394 L388 256 Q387 280 366 280 H340 Q319 280 318 256 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="84" cy="186" rx="64" ry="58" fill="#7a3fb0"/>
+    <ellipse cx="76" cy="178" rx="64" ry="58" fill="#8e4ec6" stroke="none" clip-path="url(#goal-cabbage-clip)"/>
+    <path d="M84 234 V198 M84 220 Q70 210 60 198 M84 220 Q98 210 108 198" stroke="#f0e4fc" stroke-width="5" fill="none"/>
+    <path d="M84 242 Q38 230 34 178 M84 242 Q130 230 134 178 M52 160 Q84 140 116 160" stroke-width="6" fill="none"/>
+    <ellipse cx="84" cy="186" rx="64" ry="58" fill="none"/>
+    <path d="M38 166 Q44 150 60 142" stroke="#ffffff" stroke-width="8" fill="none"/>
+
+    <path d="M160 186 H192 M174 168 L194 186 L174 204" fill="none" stroke-width="10"/>
+
+    <g transform="translate(-14 0)">
+    <g id="goal-glass-1">
+      <path d="M214 100 H296 L290 256 Q289 280 268 280 H242 Q221 280 220 256 Z" fill="#eef8fd"/>
+      <g clip-path="url(#goal-cabbage-glass-clip-1)" stroke="none"><rect x="204" y="150" width="100" height="140" fill="#f7a1c0"/><rect x="204" y="150" width="100" height="12" fill="#ffffff" opacity="0.3"/></g>
+      <path d="M214 100 H296 L290 256 Q289 280 268 280 H242 Q221 280 220 256 Z" fill="none"/>
+      <rect x="206" y="90" width="98" height="20" rx="10" fill="#ffffff"/>
+      <path d="M232 128 V240" stroke="#ffffff" stroke-width="10" fill="none"/>
+    </g>
+    <g id="goal-glass-2">
+      <path d="M312 100 H394 L388 256 Q387 280 366 280 H340 Q319 280 318 256 Z" fill="#eef8fd"/>
+      <g clip-path="url(#goal-cabbage-glass-clip-2)" stroke="none"><rect x="302" y="150" width="100" height="140" fill="#2fa69a"/><rect x="302" y="150" width="100" height="12" fill="#ffffff" opacity="0.3"/></g>
+      <path d="M312 100 H394 L388 256 Q387 280 366 280 H340 Q319 280 318 256 Z" fill="none"/>
+      <rect x="304" y="90" width="98" height="20" rx="10" fill="#ffffff"/>
+      <path d="M330 128 V240" stroke="#ffffff" stroke-width="10" fill="none"/>
+    </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Dish soap: a squeeze bottle with a waist, green soap inside, a white flip cap, soap bubbles over the nozzle.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360.
+       #soap-bubbles: the bubbles over the nozzle (may rise and fade). Clip id item-dish-soap-clip. -->
+  <defs>
+    <clipPath id="item-dish-soap-clip"><path d="M154 150 H246 Q272 150 272 178 V214 Q256 240 272 268 V330 Q272 360 242 360 H158 Q128 360 128 330 V268 Q144 240 128 214 V178 Q128 150 154 150 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="86" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M154 150 H246 Q272 150 272 178 V214 Q256 240 272 268 V330 Q272 360 242 360 H158 Q128 360 128 330 V268 Q144 240 128 214 V178 Q128 150 154 150 Z" fill="#eef8fd"/>
+    <g clip-path="url(#item-dish-soap-clip)" stroke="none">
+      <rect x="110" y="180" width="180" height="190" fill="#3cae6c"/>
+      <rect x="110" y="180" width="180" height="14" fill="#ffffff" opacity="0.3"/>
+      <g fill="#ffffff" opacity="0.75"><circle cx="196" cy="300" r="6"/><circle cx="228" cy="252" r="5"/><circle cx="180" cy="232" r="4"/><circle cx="236" cy="326" r="5"/></g>
+    </g>
+    <path d="M154 150 H246 Q272 150 272 178 V214 Q256 240 272 268 V330 Q272 360 242 360 H158 Q128 360 128 330 V268 Q144 240 128 214 V178 Q128 150 154 150 Z" fill="none"/>
+    <rect x="186" y="96" width="28" height="30" rx="10" fill="#ffffff"/>
+    <rect x="166" y="118" width="68" height="40" rx="14" fill="#ffffff"/>
+    <path d="M150 196 V206 M150 284 V324" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <g id="soap-bubbles" fill="#ffffff" stroke-width="5">
+      <circle cx="236" cy="78" r="16"/><circle cx="262" cy="46" r="11"/><circle cx="212" cy="50" r="9"/>
+    </g>
+    <path d="M228 74 Q230 68 236 66" stroke="#dff1ff" stroke-width="5" fill="none"/>
+  </g>
+</svg>

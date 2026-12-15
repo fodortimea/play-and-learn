@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Round blob-robot with a glass belly, neutral / asking. Original art for play-and-learn. Style: docs/spikes/lab-art/style.md -->
+  <defs>
+    <clipPath id="robot-head-clip"><rect x="98" y="66" width="204" height="152" rx="72"/></clipPath>
+    <clipPath id="robot-body-clip"><ellipse cx="200" cy="294" rx="98" ry="80"/></clipPath>
+    <clipPath id="robot-belly-clip"><circle cx="200" cy="298" r="44"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- antenna (may wobble; pivot at its base 200 66) -->
+    <g id="mascot-antenna">
+      <path d="M200 66 V40" fill="none"/>
+      <circle cx="200" cy="32" r="14" fill="#ffc83a"/>
+    </g>
+
+    <!-- static arm (viewer's left): outline stroke, then shell stroke -->
+    <g id="mascot-arm-left" fill="none">
+      <path d="M118 292 Q92 304 88 336" stroke-width="34"/>
+      <path d="M118 292 Q92 304 88 336" stroke="#cfe6f7" stroke-width="18"/>
+      <circle cx="88" cy="342" r="17" fill="#cfe6f7"/>
+    </g>
+
+    <!-- feet -->
+    <g fill="#4aa3e6">
+      <ellipse cx="160" cy="378" rx="28" ry="14"/>
+      <ellipse cx="240" cy="378" rx="28" ry="14"/>
+    </g>
+
+    <!-- body with one soft shade tone -->
+    <ellipse cx="200" cy="294" rx="98" ry="80" fill="#a9d1ef" stroke="none"/>
+    <g clip-path="url(#robot-body-clip)" stroke="none">
+      <ellipse cx="186" cy="284" rx="98" ry="80" fill="#cfe6f7"/>
+    </g>
+    <ellipse cx="200" cy="294" rx="98" ry="80" fill="none"/>
+
+    <!-- glass belly: bezel, glass, liquid (code sets the fill on #robot-belly-liquid), bubbles, glint -->
+    <circle cx="200" cy="298" r="56" fill="#4aa3e6"/>
+    <circle cx="200" cy="298" r="44" fill="#eef8fd" stroke-width="6"/>
+    <g clip-path="url(#robot-belly-clip)" stroke="none">
+      <g id="robot-belly-liquid" fill="#2fa66b">
+        <path d="M150 300 Q175 288 200 300 Q225 312 250 300 V350 H150 Z"/>
+      </g>
+      <path d="M150 300 Q175 288 200 300 Q225 312 250 300 V308 Q225 320 200 308 Q175 296 150 308 Z" fill="#ffffff" opacity="0.3"/>
+      <g id="robot-belly-bubbles" fill="#ffffff" opacity="0.75">
+        <circle cx="184" cy="326" r="6"/>
+        <circle cx="214" cy="316" r="4"/>
+        <circle cx="206" cy="334" r="3"/>
+      </g>
+    </g>
+    <circle cx="200" cy="298" r="44" fill="none" stroke-width="6"/>
+    <path d="M174 282 Q180 266 196 262" fill="none" stroke="#ffffff" stroke-width="6"/>
+
+    <!-- ear bolts (behind the head) -->
+    <circle cx="96" cy="142" r="17" fill="#4aa3e6"/>
+    <circle cx="304" cy="142" r="17" fill="#4aa3e6"/>
+
+    <!-- head with one soft shade tone -->
+    <rect x="98" y="66" width="204" height="152" rx="72" fill="#a9d1ef" stroke="none"/>
+    <g clip-path="url(#robot-head-clip)" stroke="none">
+      <rect x="86" y="58" width="204" height="152" rx="72" fill="#cfe6f7"/>
+    </g>
+    <rect x="98" y="66" width="204" height="152" rx="72" fill="none"/>
+    <!-- face plate -->
+    <rect x="122" y="88" width="156" height="108" rx="50" fill="#fff9ee" stroke-width="6"/>
+
+    <!-- cheeks -->
+    <g stroke="none" fill="#ffb3c0">
+      <ellipse cx="144" cy="170" rx="14" ry="8"/>
+      <ellipse cx="256" cy="170" rx="14" ry="8"/>
+    </g>
+
+    <!-- eyes (blink: scale these groups on Y around their centre) -->
+    <g id="mascot-eye-left" stroke="none">
+      <ellipse cx="164" cy="138" rx="21" ry="25" fill="#3b2f2c"/>
+      <circle cx="157" cy="129" r="8" fill="#ffffff"/>
+      <circle cx="171" cy="147" r="3.5" fill="#ffffff"/>
+    </g>
+    <g id="mascot-eye-right" stroke="none">
+      <ellipse cx="236" cy="138" rx="21" ry="25" fill="#3b2f2c"/>
+      <circle cx="229" cy="129" r="8" fill="#ffffff"/>
+      <circle cx="243" cy="147" r="3.5" fill="#ffffff"/>
+    </g>
+
+    <!-- mouth -->
+    <g id="mascot-mouth">
+      <path d="M188 170 Q200 180 212 170" fill="none" stroke-width="6"/>
+    </g>
+
+    <!-- raised arm (viewer's right), asking; pivot at the shoulder 282 288 -->
+    <g id="mascot-arm-right" fill="none">
+      <path d="M282 288 Q318 280 330 240" stroke-width="34"/>
+      <path d="M282 288 Q318 280 330 240" stroke="#cfe6f7" stroke-width="18"/>
+      <circle cx="332" cy="232" r="17" fill="#cfe6f7"/>
+    </g>
+  </g>
+</svg>

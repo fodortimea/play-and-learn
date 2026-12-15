@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: an empty tall glass for the dancing raisins. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same glass as glass.svg; same geometry as
+       raisin-glass-fizzy.svg, -raisins.svg and -up.svg (crossfade). Pour target (400, 138). No ids. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="120" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="#eef8fd"/>
+    <rect x="280" y="138" width="240" height="24" rx="12" fill="#ffffff"/>
+    <path d="M318 186 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="320" cy="500" r="8" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

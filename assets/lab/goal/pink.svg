@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "pink": a white piglet, arrow, the pink goal drop. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-fill: the white head, ears and snout. #goal-drop: the goal colour. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(112 170)">
+      <g id="goal-fill" fill="#ffffff">
+        <path d="M-66 -26 Q-90 -96 -24 -62 Z"/>
+        <path d="M66 -26 Q90 -96 24 -62 Z"/>
+        <ellipse cx="0" cy="0" rx="82" ry="68"/>
+        <ellipse cx="0" cy="20" rx="36" ry="25"/>
+      </g>
+      <g stroke="none" fill="#3b2f2c">
+        <ellipse cx="-12" cy="20" rx="6" ry="9"/><ellipse cx="12" cy="20" rx="6" ry="9"/>
+        <ellipse cx="-36" cy="-18" rx="11" ry="13"/><ellipse cx="36" cy="-18" rx="11" ry="13"/>
+      </g>
+      <g stroke="none" fill="#ffffff">
+        <circle cx="-40" cy="-23" r="4.5"/><circle cx="32" cy="-23" r="4.5"/>
+      </g>
+      <path d="M-14 54 Q0 62 14 54" fill="none" stroke-width="6"/>
+    </g>
+    <path d="M224 160 H270 M250 140 L272 160 L250 180" fill="none" stroke-width="10"/>
+    <g id="goal-drop" transform="translate(338 168)">
+      <path d="M0 -62 Q42 -10 40 16 Q36 52 0 52 Q-36 52 -40 16 Q-42 -10 0 -62 Z" fill="#f7a1c0"/>
+      <path d="M-20 4 Q-20 -12 -8 -26" fill="none" stroke="#ffffff" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

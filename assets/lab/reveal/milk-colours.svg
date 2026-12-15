@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "milk-colours": the plate of milk on the bench with the red, yellow and blue colours swirled into a flower;
+       the colour drops and the dish soap beside it. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Same plate as work/milk-plate-swirl.svg, at (200, 60).
+       #reveal-move: the colour flower, inside a group flattened to the plate (translate 600 502, scale 1 0.3): turn it
+       slowly around its own centre (transform-box fill-box, origin center). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-milk-colours-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-milk-colours-soap-clip"><path d="M154 150 H246 Q272 150 272 178 V214 Q256 240 272 268 V330 Q272 360 242 360 H158 Q128 360 128 330 V268 Q144 240 128 214 V178 Q128 150 154 150 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-milk-colours-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- colour drops -->
+    <g transform="translate(-30 260)">
+      <ellipse cx="200" cy="364" rx="112" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <rect x="96" y="256" width="60" height="104" rx="22" fill="#e5484d"/>
+      <path d="M114 246 V218 Q114 198 126 198 Q138 198 138 218 V246 Z" fill="#e5484d"/>
+      <rect x="106" y="238" width="40" height="24" rx="9" fill="#ffffff"/>
+      <rect x="170" y="236" width="60" height="124" rx="22" fill="#f7c21b"/>
+      <path d="M188 226 V198 Q188 178 200 178 Q212 178 212 198 V226 Z" fill="#f7c21b"/>
+      <rect x="180" y="218" width="40" height="24" rx="9" fill="#ffffff"/>
+      <rect x="244" y="256" width="60" height="104" rx="22" fill="#3e7bfa"/>
+      <path d="M262 246 V218 Q262 198 274 198 Q286 198 286 218 V246 Z" fill="#3e7bfa"/>
+      <rect x="254" y="238" width="40" height="24" rx="9" fill="#ffffff"/>
+      <path d="M112 280 V340 M186 260 V340 M260 280 V340" stroke="#ffffff" stroke-width="8" fill="none"/>
+    </g>
+    <!-- dish soap -->
+    <g transform="translate(830 260)">
+      <ellipse cx="200" cy="364" rx="86" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M154 150 H246 Q272 150 272 178 V214 Q256 240 272 268 V330 Q272 360 242 360 H158 Q128 360 128 330 V268 Q144 240 128 214 V178 Q128 150 154 150 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-milk-colours-soap-clip)" stroke="none"><rect x="110" y="180" width="180" height="190" fill="#3cae6c"/><rect x="110" y="180" width="180" height="14" fill="#ffffff" opacity="0.3"/></g>
+      <path d="M154 150 H246 Q272 150 272 178 V214 Q256 240 272 268 V330 Q272 360 242 360 H158 Q128 360 128 330 V268 Q144 240 128 214 V178 Q128 150 154 150 Z" fill="none"/>
+      <rect x="186" y="96" width="28" height="30" rx="10" fill="#ffffff"/>
+      <rect x="166" y="118" width="68" height="40" rx="14" fill="#ffffff"/>
+      <path d="M150 284 V324" stroke="#ffffff" stroke-width="12" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="250" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M150 470 Q172 544 262 552 H538 Q628 544 650 470 Z" fill="#c4e2f7"/>
+      <ellipse cx="400" cy="430" rx="300" ry="96" fill="#dff1ff"/>
+      <ellipse cx="400" cy="432" rx="270" ry="84" fill="none" stroke="#4aa3e6" stroke-width="6"/>
+      <ellipse cx="400" cy="438" rx="236" ry="70" fill="#c4e2f7" stroke-width="6"/>
+      <ellipse cx="400" cy="442" rx="226" ry="62" fill="#ffffff" stroke="none"/>
+      <g transform="translate(400 442) scale(1 0.3)" stroke="none">
+        <g id="reveal-move">
+          <path d="M0 0 C50 -96 160 -90 196 -20 C160 50 70 60 0 0 Z" fill="#e5484d"/>
+          <path d="M0 0 C50 -96 160 -90 196 -20 C160 50 70 60 0 0 Z" fill="#f7c21b" transform="rotate(60)"/>
+          <path d="M0 0 C50 -96 160 -90 196 -20 C160 50 70 60 0 0 Z" fill="#3e7bfa" transform="rotate(120)"/>
+          <path d="M0 0 C50 -96 160 -90 196 -20 C160 50 70 60 0 0 Z" fill="#e5484d" transform="rotate(180)"/>
+          <path d="M0 0 C50 -96 160 -90 196 -20 C160 50 70 60 0 0 Z" fill="#f7c21b" transform="rotate(240)"/>
+          <path d="M0 0 C50 -96 160 -90 196 -20 C160 50 70 60 0 0 Z" fill="#3e7bfa" transform="rotate(300)"/>
+        </g>
+        <circle r="46" fill="#ffffff"/>
+      </g>
+      <path d="M170 404 Q196 372 248 358" stroke="#ffffff" stroke-width="10" fill="none"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M440 250 Q445 274 468 280 Q445 286 440 310 Q435 286 412 280 Q435 274 440 250 Z"/>
+    <path d="M780 220 Q784 238 802 242 Q784 246 780 264 Q776 246 758 242 Q776 238 780 220 Z"/>
+    <path d="M620 160 Q623 174 636 177 Q623 180 620 194 Q617 180 604 177 Q617 174 620 160 Z"/>
+  </g>
+</svg>

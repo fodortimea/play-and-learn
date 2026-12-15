@@ -1,0 +1,260 @@
+/* Magic Laboratory (js/games/lab.js). Tokens from tokens.css; colours from the approved art palette (docs/spikes/lab-art/style.md).
+
+   Layout: everything sits in one "frame", the scene the art was drawn for, scaled by --u (one scene unit in px):
+     landscape  1920 x 1080  (the lab-room picture is the background; TV 1920x1080 and desktop 1366x768 are exactly 16:9)
+     portrait   1080 x 1640  (tablet held upright: kitten and order on top, work area in the middle, choices at the bottom;
+                              the room is painted by the screen gradient)
+   The few plain numbers below are scene coordinates of that frame (they match the art contract in docs/spikes/lab-art/batch-1.md). */
+
+.screen--lab {
+  /* style.md palette (the lab room) */
+  --lab-wall: #fdebd0;
+  --lab-wall-low: #f9e2c0;
+  --lab-rail: #f0cf9f;
+  --lab-floor: #f3d6ab;
+  --lab-wood: #f0c08a;
+
+  --vh: 100vh;
+  /* landscape frame */
+  --fw: 1920;
+  --fh: 1080;
+  --u: min(calc(100vw / var(--fw)), calc(var(--vh) / var(--fh)));
+  --off: calc((var(--vh) - var(--u) * var(--fh)) / 2);
+
+  --bubble-x: 1096; --bubble-y: 52; --bs: 1;
+  --kitten-x: 1500; --kitten-y: 440; --ks: 1;
+  --work-x: 80; --work-y: 262; --ws: 1;
+  --bench-x: 1120; --bench-bottom: 238;
+  --reveal-x: 80; --reveal-y: 292; --rs: 0.8;
+  --grown-x: 1090; --grown-y: 470;
+  --next-x: 1170; --next-y: 790; --next-size: 200;
+
+  background: linear-gradient(to bottom,
+    var(--lab-wall) calc(var(--off) + var(--u) * 600), var(--lab-rail) calc(var(--off) + var(--u) * 600),
+    var(--lab-rail) calc(var(--off) + var(--u) * 608), var(--lab-wall-low) calc(var(--off) + var(--u) * 608),
+    var(--lab-wall-low) calc(var(--off) + var(--u) * 990), var(--lab-floor) calc(var(--off) + var(--u) * 990));
+}
+@supports (height: 100dvh) {
+  .screen--lab { --vh: 100dvh; }
+}
+
+@media (max-aspect-ratio: 11/10) {
+  .screen--lab {
+    --fw: 1080;
+    --fh: 1640;
+    --bubble-x: 300; --bubble-y: 160; --bs: 0.8;
+    --kitten-x: 623; --kitten-y: 470; --ks: 0.8;
+    --work-x: 70; --work-y: 556; --ws: 0.9;
+    --bench-x: 540; --bench-bottom: 150;
+    --reveal-x: 60; --reveal-y: 820; --rs: 0.8;
+    --grown-x: 40; --grown-y: 530;
+    --next-x: 460; --next-y: 1470; --next-size: 160;
+    background: linear-gradient(to bottom,
+      var(--lab-wall) calc(var(--off) + var(--u) * 440), var(--lab-wall-low) calc(var(--off) + var(--u) * 440),
+      var(--lab-wall-low) calc(var(--off) + var(--u) * 780), var(--c-ink) calc(var(--off) + var(--u) * 780),
+      var(--c-ink) calc(var(--off) + var(--u) * 788), var(--lab-wood) calc(var(--off) + var(--u) * 788));
+  }
+}
+
+.screen--lab .stage { animation: none; }
+.screen--lab .topbar { position: relative; z-index: 3; }
+
+.lab {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  animation: lab-in var(--dur-slow) var(--ease-out) both;
+}
+@keyframes lab-in { from { opacity: 0; } to { opacity: 1; } }
+
+.lab__frame {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(var(--u) * var(--fw));
+  height: calc(var(--u) * var(--fh));
+  transform: translate(-50%, -50%);
+  background: url("../assets/lab/scene/lab-room.svg") center / 100% 100% no-repeat;
+}
+@media (max-aspect-ratio: 11/10) {
+  .lab__frame { background: none; }
+}
+
+/* ---------- the order: bubble and kitten ---------- */
+.lab__bubble {
+  position: absolute;
+  left: calc(var(--u) * var(--bubble-x));
+  top: calc(var(--u) * var(--bubble-y));
+  width: calc(var(--u) * 456 * var(--bs));
+  height: calc(var(--u) * 416 * var(--bs));
+}
+.lab__bubble-shape { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.lab__goal {
+  position: absolute;
+  left: calc(var(--u) * 24 * var(--bs));
+  top: calc(var(--u) * 28 * var(--bs));
+  width: calc(var(--u) * 400 * var(--bs));
+  height: calc(var(--u) * 300 * var(--bs));
+}
+.lab__kitten {
+  position: absolute;
+  left: calc(var(--u) * var(--kitten-x));
+  top: calc(var(--u) * var(--kitten-y));
+  width: calc(var(--u) * 400 * var(--ks));
+  height: calc(var(--u) * 400 * var(--ks));
+  animation: lab-bob var(--dur-drift) var(--ease-soft) infinite alternate;
+}
+.lab__kitten.is-happy { animation: lab-pop var(--dur-slow) var(--ease-pop) 1, lab-bob var(--dur-drift) var(--ease-soft) var(--dur-slow) infinite alternate; }
+@keyframes lab-bob { from { transform: translateY(0); } to { transform: translateY(calc(var(--u) * -6)); } }
+@keyframes lab-pop { from { transform: scale(.94); } to { transform: scale(1); } }
+
+/* ---------- the work area ---------- */
+.lab__work {
+  --wu: calc(var(--u) * var(--ws));
+  position: absolute;
+  left: calc(var(--u) * var(--work-x));
+  top: calc(var(--u) * var(--work-y));
+  width: calc(var(--wu) * 800);
+  height: calc(var(--wu) * 600);
+  transition: opacity var(--dur-slow) var(--ease-soft), visibility 0s;
+}
+.lab__vessel, .lab__overlay, .lab__props { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; }
+.lab__vessel, .lab__overlay { display: block; }
+.lab__vessel-fallback {
+  left: 20%; top: 22%; width: 60%; height: 66%;
+  background: var(--c-surface-soft);
+  border: calc(var(--wu) * 8) solid var(--c-ink);
+  border-radius: var(--r-l);
+}
+.lab__props { pointer-events: none; transition: opacity var(--dur-base) var(--ease-soft); }
+.lab__props.is-fading { opacity: 0; }
+.lab-prop { position: absolute; display: block; pointer-events: none; }
+.lab-fallback.lab-prop { background: var(--c-surface); border: calc(var(--wu) * 6) solid var(--c-ink-soft); border-radius: var(--r-m); }
+
+.lab[data-phase="reveal"] .lab__work { opacity: 0; visibility: hidden; transition: opacity var(--dur-slow) var(--ease-soft), visibility 0s var(--dur-slow); }
+
+/* ---------- the bench ---------- */
+.lab__bench {
+  position: absolute;
+  left: calc(var(--u) * var(--bench-x));
+  bottom: calc(var(--u) * var(--bench-bottom));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: calc(var(--u) * 20 * var(--k, 1));
+  transition: opacity var(--dur-slow) var(--ease-soft), visibility 0s;
+}
+.lab__bench[data-hidden="yes"] {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--dur-base) var(--ease-soft), visibility 0s var(--dur-base);
+}
+
+/* a choice is the item standing on the bench; the button is a transparent frame around it, the core draws the focus ring */
+.lab-choice {
+  --btn-shadow: none;
+  flex: none;
+  width: calc(var(--u) * 240 * var(--k, 1));
+  height: calc(var(--u) * 300 * var(--k, 1));
+  background: transparent;
+  border-radius: var(--r-l);
+  transition: transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out),
+              opacity var(--dur-slow) var(--ease-soft), filter var(--dur-slow) var(--ease-soft);
+}
+body.using-pointer .lab-choice:hover { --btn-shadow: none; }
+/* while an item is out doing its job its empty slot shows no focus ring; focus moves to a free item afterwards */
+.lab[data-busy] .lab-choice.is-focused { box-shadow: none; transform: none; }
+.lab-choice.is-used, .lab-choice.is-away { opacity: 0.35; filter: saturate(0.5); }
+.lab-choice[aria-disabled="true"] { cursor: default; }
+.lab-choice__art {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--u) * -20 * var(--k, 1));
+  width: calc(var(--u) * 400 * var(--k, 1));
+  height: calc(var(--u) * 400 * var(--k, 1));
+  margin-left: calc(var(--u) * -200 * var(--k, 1));
+  pointer-events: none;
+}
+.lab-choice__art > svg, .lab-choice__img { display: block; width: 100%; height: 100%; }
+.lab-choice__fallback {
+  position: absolute; left: 25%; bottom: 12%; width: 50%; height: 40%;
+  background: var(--c-surface); border: calc(var(--u) * 0.8) solid var(--c-ink-soft); border-radius: var(--r-m);
+}
+.lab-choice.is-wiggle .lab-choice__art { animation: lab-wiggle 2.4s var(--ease-soft) infinite; }
+@keyframes lab-wiggle {
+  0%, 55%, 100% { transform: rotate(0); }
+  63% { transform: rotate(-3deg); }
+  72% { transform: rotate(3deg); }
+  81% { transform: rotate(-2deg); }
+  90% { transform: rotate(1deg); }
+}
+.lab-choice.is-nudged .lab-choice__art { animation: lab-nudge var(--dur-slow) var(--ease-soft) 1; }
+@keyframes lab-nudge { 40% { transform: translateX(calc(var(--u) * -6)); } 70% { transform: translateX(calc(var(--u) * 5)); } }
+
+/* ---------- the reveal ---------- */
+.lab__reveal {
+  position: absolute;
+  left: calc(var(--u) * var(--reveal-x));
+  top: calc(var(--u) * var(--reveal-y));
+  width: calc(var(--u) * 1200 * var(--rs));
+  height: calc(var(--u) * 800 * var(--rs));
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(calc(var(--u) * 14)) scale(0.96);
+  transition: opacity var(--dur-slow) var(--ease-soft), transform var(--dur-slow) var(--ease-out), visibility 0s var(--dur-slow);
+}
+.lab__reveal.is-in { opacity: 1; visibility: visible; transform: none; transition: opacity var(--dur-slow) var(--ease-soft), transform var(--dur-slow) var(--ease-out), visibility 0s; }
+.lab__reveal-art { display: block; width: 100%; height: 100%; }
+.lab__reveal-fallback { display: block; width: 100%; height: 100%; background: var(--c-surface); border: calc(var(--u) * 0.8) solid var(--c-ink); border-radius: var(--r-l); }
+
+.lab__grownup {
+  position: absolute;
+  left: calc(var(--u) * var(--grown-x));
+  top: calc(var(--u) * var(--grown-y));
+  width: calc(var(--u) * 360);
+  height: calc(var(--u) * 270);
+  padding: calc(var(--u) * 12);
+  box-sizing: border-box;
+  background: var(--c-surface);
+  border: calc(var(--u) * 6) solid var(--c-ink);
+  border-radius: var(--r-l);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(calc(var(--u) * 14));
+  transition: opacity var(--dur-slow) var(--ease-soft), transform var(--dur-slow) var(--ease-out), visibility 0s var(--dur-slow);
+}
+.lab__grownup.is-in { opacity: 1; visibility: visible; transform: none; transition: opacity var(--dur-slow) var(--ease-soft), transform var(--dur-slow) var(--ease-out), visibility 0s; }
+.lab__grownup-pic { display: block; width: 100%; height: 100%; }
+
+.lab__next {
+  position: absolute;
+  left: calc(var(--u) * var(--next-x));
+  top: calc(var(--u) * var(--next-y));
+  width: calc(var(--u) * var(--next-size));
+  height: calc(var(--u) * var(--next-size));
+  border-radius: var(--r-pill);
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--dur-slow) var(--ease-soft), transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out), visibility 0s var(--dur-slow);
+}
+.lab__next.is-in { opacity: 1; visibility: visible; transition: opacity var(--dur-slow) var(--ease-soft), transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out), visibility 0s; }
+.lab__next svg { width: 52%; height: 52%; }
+
+.lab__fly { position: absolute; inset: 0; pointer-events: none; z-index: 5; }
+.lab-drop { position: absolute; display: block; }
+
+.lab-fallback { display: block; }
+.lab__kitten.lab-fallback {
+  background: var(--c-sun-deep);
+  border-radius: var(--r-pill);
+}
+.lab__goal.lab-fallback { background: var(--c-bg-deep); border-radius: var(--r-m); }
+
+@media (prefers-reduced-motion: reduce) {
+  .lab__kitten, .lab__kitten.is-happy, .lab-choice.is-wiggle .lab-choice__art, .lab-choice.is-nudged .lab-choice__art { animation: none; }
+  .lab-choice.is-wiggle { box-shadow: 0 0 0 var(--ring-width) var(--c-sun); }
+  .lab__reveal, .lab__grownup { transform: none; }
+}

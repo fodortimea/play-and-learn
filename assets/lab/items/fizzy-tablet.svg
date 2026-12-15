@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Fizzy tablets: two round white tablets standing on their edge (a score line on each), fizz bubbles rising.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360.
+       #tablet-bubbles: the bubbles above (may rise slowly and fade, loop). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="216" cy="364" rx="112" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <circle cx="190" cy="288" r="70" fill="#e6ecf4"/>
+    <circle cx="176" cy="284" r="70" fill="#ffffff"/>
+    <path d="M176 230 V338" stroke-width="6" fill="none"/>
+    <path d="M136 250 Q144 232 162 226" stroke="#e6ecf4" stroke-width="10" fill="none"/>
+    <circle cx="284" cy="318" r="42" fill="#e6ecf4"/>
+    <circle cx="274" cy="314" r="42" fill="#ffffff"/>
+    <path d="M274 284 V344" stroke-width="6" fill="none"/>
+    <g id="tablet-bubbles" fill="#dff1ff" stroke-width="5">
+      <circle cx="232" cy="176" r="14"/><circle cx="262" cy="140" r="10"/><circle cx="206" cy="128" r="8"/><circle cx="296" cy="196" r="8"/>
+    </g>
+  </g>
+</svg>

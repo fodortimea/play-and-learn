@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a frying pan with a raw egg (clear, runny white and a yellow yolk), standing on the burner.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       Same geometry as pan-fried.svg (fry: crossfade to it). #work-egg: the raw egg.
+       #work-flame (hidden): burner flames. #work-frost (hidden): snowflakes (the freezer hint: nothing happens). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- burner stand (same in every heated work file) -->
+    <ellipse cx="400" cy="564" rx="170" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="250" y="512" width="300" height="48" rx="22" fill="#e8637a"/>
+    <rect x="352" y="498" width="96" height="22" rx="11" fill="#fff9ee"/>
+    <g id="work-flame" opacity="0" stroke-width="12">
+      <g transform="translate(346 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      <g transform="translate(400 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      <g transform="translate(454 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+    </g>
+    <rect x="282" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+    <rect x="490" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+    <rect x="256" y="440" width="288" height="20" rx="10" fill="#fff9ee"/>
+
+    <!-- pan -->
+    <path d="M572 384 L716 346" stroke-width="36" fill="none"/>
+    <path d="M572 384 L716 346" stroke="#f0c08a" stroke-width="20" fill="none"/>
+    <path d="M206 392 Q210 440 290 440 H510 Q590 440 594 392 Z" fill="#aab4c0"/>
+    <ellipse cx="400" cy="390" rx="196" ry="44" fill="#c9d1da"/>
+    <ellipse cx="400" cy="390" rx="174" ry="34" fill="#aab4c0" stroke-width="6"/>
+    <!-- raw egg -->
+    <g id="work-egg" stroke-width="6">
+      <path d="M296 392 Q292 368 340 364 Q370 354 410 360 Q472 358 480 382 Q488 406 440 414 Q392 424 340 416 Q298 412 296 392 Z" fill="#eef8fd"/>
+      <path d="M318 384 Q326 374 344 372" fill="none" stroke="#ffffff" stroke-width="7"/>
+      <ellipse cx="394" cy="380" rx="36" ry="24" fill="#f7c21b"/>
+      <path d="M376 374 Q382 366 392 366" fill="none" stroke="#ffffff" stroke-width="6"/>
+    </g>
+
+    <g id="work-frost" opacity="0" fill="none" stroke="#4aa3e6" stroke-width="12">
+      <g transform="translate(190 290)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(400 250) scale(0.8)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(600 270) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+    </g>
+  </g>
+</svg>

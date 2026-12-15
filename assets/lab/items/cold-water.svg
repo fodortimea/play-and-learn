@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A glass jug of cold water: sky-blue handle, two ice cubes floating, a snowflake. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. Same jug as water.svg.
+       #jug-water: the water and ice (translateY 0 to 120 to pour). #jug-snowflake: the snowflake (slow turn or twinkle).
+       Clip id item-cold-water-clip. -->
+  <defs>
+    <clipPath id="item-cold-water-clip"><path d="M136 150 H264 L274 330 Q276 360 246 360 H154 Q124 360 126 330 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="96" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M264 188 Q302 192 302 246 Q300 296 270 300" stroke-width="32" fill="none"/>
+    <path d="M264 188 Q302 192 302 246 Q300 296 270 300" stroke="#4aa3e6" stroke-width="16" fill="none"/>
+    <path d="M136 150 H264 L274 330 Q276 360 246 360 H154 Q124 360 126 330 Z" fill="#eef8fd"/>
+    <g clip-path="url(#item-cold-water-clip)">
+      <g id="jug-water">
+        <rect x="110" y="206" width="180" height="160" fill="#c4e2f7" stroke="none"/>
+        <rect x="110" y="206" width="180" height="14" fill="#ffffff" opacity="0.3" stroke="none"/>
+        <g stroke-width="6">
+          <rect x="164" y="190" width="46" height="42" rx="12" fill="#dff1ff"/>
+          <rect x="214" y="196" width="40" height="38" rx="12" fill="#dff1ff"/>
+          <path d="M176 202 V214 M226 208 V218" stroke="#ffffff" stroke-width="7" fill="none"/>
+        </g>
+      </g>
+    </g>
+    <path d="M136 150 H264 L274 330 Q276 360 246 360 H154 Q124 360 126 330 Z" fill="none"/>
+    <path d="M150 142 Q118 136 100 120 Q128 112 154 130" fill="#ffffff"/>
+    <rect x="130" y="138" width="140" height="22" rx="11" fill="#ffffff"/>
+    <path d="M152 240 V300" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <circle cx="152" cy="326" r="7" fill="#ffffff" stroke="none"/>
+    <g id="jug-snowflake" transform="translate(276 92)" fill="none" stroke="#4aa3e6" stroke-width="11">
+      <path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a horseshoe magnet hanging from a little wooden stand. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stand on y 560.
+       Pull point: (440, 418), where the top centre of a pulled thing goes (just under the magnet's tips, whose
+       outline ends at y 414).
+       #magnet: the hanging magnet and its string; may swing gently around (440, 150). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="230" ry="14" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- stand -->
+    <rect x="196" y="126" width="40" height="410" rx="16" fill="#f0c08a"/>
+    <rect x="196" y="122" width="280" height="36" rx="18" fill="#f0c08a"/>
+    <rect x="170" y="520" width="460" height="40" rx="20" fill="#e7ac70"/>
+    <path d="M212 190 V480" stroke="#ffffff" stroke-width="10" fill="none"/>
+
+    <g id="magnet">
+      <path d="M440 150 V214" fill="none" stroke-width="6"/>
+      <!-- the U: outline stroke, then red, then the grey tips -->
+      <path d="M390 382 V300 A50 50 0 0 1 490 300 V382" fill="none" stroke-width="64"/>
+      <path d="M390 382 V300 A50 50 0 0 1 490 300 V382" fill="none" stroke="#e5484d" stroke-width="48"/>
+      <path d="M390 362 V382 M490 362 V382" fill="none" stroke="#c9d1da" stroke-width="48"/>
+      <path d="M366 346 H414 M466 346 H514" fill="none" stroke-width="6"/>
+      <path d="M380 312 Q384 274 412 258" fill="none" stroke="#ffffff" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

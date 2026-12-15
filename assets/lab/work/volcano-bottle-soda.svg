@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the play volcano with white baking soda heaped in the bottle neck. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as volcano-bottle.svg.
+       #work-soda: the white powder (may rise a little from translateY 30 to 0 as it is sprinkled in).
+       Clip ids work-volcano-bottle-soda-clip, work-volcano-bottle-soda-neck-clip. -->
+  <defs>
+    <clipPath id="work-volcano-bottle-soda-clip"><path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z"/></clipPath>
+    <clipPath id="work-volcano-bottle-soda-neck-clip"><path d="M354 142 H446 V250 H354 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="260" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M354 142 H446 V250 H354 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-volcano-bottle-soda-neck-clip)">
+      <g id="work-soda">
+        <path d="M348 262 Q358 168 400 160 Q442 168 452 262 Z" fill="#ffffff" stroke-width="6"/>
+        <g fill="#e6ecf4" stroke="none"><circle cx="388" cy="208" r="5"/><circle cx="414" cy="220" r="5"/><circle cx="398" cy="228" r="4"/></g>
+      </g>
+    </g>
+    <path d="M354 142 H446 V250 H354 Z" fill="none"/>
+    <path d="M370 156 V176" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" fill="#e7ac70"/>
+    <g clip-path="url(#work-volcano-bottle-soda-clip)"><path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" transform="translate(-18 -10)" fill="#f0c08a" stroke="none"/></g>
+    <path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" fill="none"/>
+    <path d="M272 420 Q294 410 316 420 M476 352 Q498 342 520 352 M400 470 Q422 460 444 470" stroke="#d49660" stroke-width="6" fill="none"/>
+    <path d="M300 300 Q308 278 324 266" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <ellipse cx="226" cy="536" rx="38" ry="22" fill="#3cae6c"/>
+    <ellipse cx="586" cy="540" rx="30" ry="18" fill="#3cae6c"/>
+    <rect x="340" y="128" width="120" height="26" rx="13" fill="#ffffff"/>
+  </g>
+</svg>

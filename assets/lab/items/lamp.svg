@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A warm desk lamp: rose base, metal arm, a sun-yellow shade with a white bulb, three warm rays.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360.
+       #lamp-glow: the warm rays (calm fade or scale; never flashing). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="190" cy="364" rx="96" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M170 334 L136 226 L212 150" stroke-width="26" fill="none"/>
+    <path d="M170 334 L136 226 L212 150" stroke="#c9d1da" stroke-width="10" fill="none"/>
+    <circle cx="136" cy="226" r="14" fill="#c9d1da"/>
+    <rect x="102" y="324" width="176" height="36" rx="18" fill="#e8637a"/>
+    <path d="M124 336 H156" stroke="#ffffff" stroke-width="8" fill="none"/>
+    <g transform="translate(238 176) rotate(-38)">
+      <path d="M-34 24 A34 30 0 0 0 34 24 Z" fill="#ffffff"/>
+      <path d="M-72 24 Q-72 -62 0 -62 Q72 -62 72 24 Z" fill="#ffc83a"/>
+      <path d="M-46 -12 Q-38 -38 -14 -46" stroke="#ffffff" stroke-width="10" fill="none"/>
+    </g>
+    <circle cx="212" cy="150" r="14" fill="#c9d1da"/>
+    <g id="lamp-glow" stroke="#ffc83a" stroke-width="12" fill="none">
+      <path d="M288 248 L304 274"/><path d="M314 220 L340 234"/><path d="M256 262 L262 292"/>
+    </g>
+  </g>
+</svg>

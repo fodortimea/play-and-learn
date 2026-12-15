@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "raisins": a glass of fizzy water with three raisins dancing at different heights, bubbles stuck to them.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). The glass of work/raisin-glass-up.svg at
+       half size (strokes doubled; the raisins drawn bigger so they read in the bubble). #goal-raisins: the raisins
+       (bob up and down slowly). Clip id goal-raisins-clip. -->
+  <defs>
+    <clipPath id="goal-raisins-clip"><path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 -18) scale(0.5)" stroke="#3b2f2c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#goal-raisins-clip)" stroke="none">
+      <rect x="280" y="230" width="240" height="340" fill="#c4e2f7"/><rect x="280" y="230" width="240" height="24" fill="#ffffff" opacity="0.3"/>
+      <g fill="#ffffff" opacity="0.75"><circle cx="460" cy="300" r="9"/><circle cx="350" cy="440" r="8"/><circle cx="440" cy="480" r="9"/><circle cx="360" cy="330" r="7"/></g>
+    </g>
+    <g id="goal-raisins">
+      <g fill="#8a5a3c" stroke-width="12">
+        <ellipse cx="360" cy="276" rx="38" ry="27" transform="rotate(-10 360 276)"/>
+        <ellipse cx="444" cy="390" rx="38" ry="27" transform="rotate(14 444 390)"/>
+        <ellipse cx="388" cy="508" rx="38" ry="27" transform="rotate(-6 388 508)"/>
+      </g>
+      <path d="M344 280 Q360 270 376 282 M428 390 Q444 400 460 388 M372 510 Q388 500 404 512" stroke="#6f4630" stroke-width="10" fill="none"/>
+      <g fill="#ffffff" stroke-width="8"><circle cx="330" cy="298" r="11"/><circle cx="392" cy="300" r="10"/><circle cx="476" cy="410" r="11"/></g>
+    </g>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="none"/>
+    <rect x="276" y="134" width="248" height="36" rx="18" fill="#ffffff"/>
+    <path d="M320 196 V470" stroke="#ffffff" stroke-width="24" fill="none"/>
+  </g>
+</svg>

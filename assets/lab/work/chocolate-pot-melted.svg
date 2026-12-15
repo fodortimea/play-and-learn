@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the saucepan with the chocolate melted, smooth and shiny. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as chocolate-pot.svg.
+       #work-chocolate: the melted chocolate (its swirl may turn slowly). #work-flame: the flames (calm sway; hide when off). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- burner stand (same in every heated work file) -->
+    <ellipse cx="400" cy="564" rx="170" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="250" y="512" width="300" height="48" rx="22" fill="#e8637a"/>
+    <rect x="352" y="498" width="96" height="22" rx="11" fill="#fff9ee"/>
+    <g id="work-flame" stroke-width="12">
+      <g transform="translate(346 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      <g transform="translate(400 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      <g transform="translate(454 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+    </g>
+    <rect x="282" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+    <rect x="490" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+    <rect x="256" y="440" width="288" height="20" rx="10" fill="#fff9ee"/>
+
+    <path d="M520 332 L668 300" stroke-width="36" fill="none"/>
+    <path d="M520 332 L668 300" stroke="#f0c08a" stroke-width="20" fill="none"/>
+    <ellipse cx="400" cy="336" rx="126" ry="30" fill="#c9d1da"/>
+    <g id="work-chocolate">
+      <ellipse cx="400" cy="338" rx="106" ry="21" fill="#8a5a3c" stroke-width="6"/>
+      <path d="M372 342 Q360 330 384 326 Q420 324 424 338 Q426 348 404 348" fill="none" stroke="#6f4630" stroke-width="6"/>
+      <path d="M318 336 Q326 326 346 324" fill="none" stroke="#ffffff" stroke-width="7"/>
+    </g>
+    <path d="M274 336 A126 30 0 0 0 526 336 V404 Q526 444 486 444 H314 Q274 444 274 404 Z" fill="#aab4c0"/>
+    <path d="M274 336 A126 30 0 0 0 526 336 V396 Q514 428 476 428 H306 Q274 424 274 396 Z" fill="#c9d1da" stroke="none"/>
+    <path d="M274 336 A126 30 0 0 0 526 336 V404 Q526 444 486 444 H314 Q274 444 274 404 Z" fill="none"/>
+    <path d="M298 372 V406" stroke="#ffffff" stroke-width="12" fill="none"/>
+  </g>
+</svg>

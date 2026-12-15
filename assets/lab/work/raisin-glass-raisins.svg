@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the glass of fizzy water with three raisins lying on the bottom (raisins step 2). Original art for
+       play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as raisin-glass.svg.
+       #work-liquid, #work-bubbles as in raisin-glass-fizzy.svg.
+       #work-raisins holds #work-raisin-1, -2, -3 (down here). Dance: move each up to its "up" place and back down, slowly
+       and out of step: raisin-1 translateY(-268), raisin-2 translateY(-246), raisin-3 translateY(-276) (the up positions
+       in raisin-glass-up.svg). Clip id work-raisin-glass-raisins-clip. -->
+  <defs>
+    <clipPath id="work-raisin-glass-raisins-clip"><path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="120" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-raisin-glass-raisins-clip)" stroke="none">
+      <g id="work-liquid" fill="#c4e2f7"><rect x="280" y="230" width="240" height="340"/><rect x="280" y="230" width="240" height="16" fill="#ffffff" opacity="0.3"/></g>
+      <g id="work-bubbles" fill="#ffffff" opacity="0.75">
+        <circle cx="352" cy="280" r="6"/><circle cx="430" cy="300" r="5"/><circle cx="470" cy="260" r="4"/><circle cx="380" cy="346" r="5"/>
+        <circle cx="452" cy="380" r="6"/><circle cx="348" cy="420" r="4"/><circle cx="410" cy="440" r="5"/><circle cx="466" cy="470" r="4"/>
+      </g>
+    </g>
+    <g id="work-raisins">
+      <g id="work-raisin-1"><ellipse cx="352" cy="530" rx="24" ry="17" transform="rotate(-10 352 530)" fill="#8a5a3c" stroke-width="6"/><path d="M342 532 Q352 526 362 534" stroke="#6f4630" stroke-width="5" fill="none"/></g>
+      <g id="work-raisin-2"><ellipse cx="410" cy="536" rx="24" ry="17" transform="rotate(8 410 536)" fill="#8a5a3c" stroke-width="6"/><path d="M400 536 Q410 542 420 534" stroke="#6f4630" stroke-width="5" fill="none"/></g>
+      <g id="work-raisin-3"><ellipse cx="458" cy="526" rx="24" ry="17" transform="rotate(-16 458 526)" fill="#8a5a3c" stroke-width="6"/><path d="M448 528 Q458 522 468 528" stroke="#6f4630" stroke-width="5" fill="none"/></g>
+    </g>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="none"/>
+    <rect x="280" y="138" width="240" height="24" rx="12" fill="#ffffff"/>
+    <path d="M318 186 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+  </g>
+</svg>

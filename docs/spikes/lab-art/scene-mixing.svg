@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <!-- Magic Laboratory, mixing scene: the kitten asks for an orange pumpkin. Original art for play-and-learn.
+       Style: docs/spikes/lab-art/style.md. Outline 8 px in scene units. The lower middle (jars) is kept calm for focus rings. -->
+  <defs>
+    <clipPath id="jar-clip"><rect x="-88" y="-226" width="176" height="226" rx="46"/></clipPath>
+    <clipPath id="flask-clip"><path d="M-30 -196 L-104 -40 Q-118 0 -76 0 H76 Q118 0 104 -40 L30 -196 Z"/></clipPath>
+    <clipPath id="freezer-clip"><path d="M110 960 V440 A110 110 0 0 1 330 440 V960 Q330 996 294 996 H146 Q110 996 110 960 Z"/></clipPath>
+
+    <clipPath id="scene-kitten-head-clip"><ellipse cx="200" cy="162" rx="118" ry="96"/></clipPath>
+    <clipPath id="scene-kitten-coat-clip"><path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z"/></clipPath>
+  </defs>
+
+  <!-- wall and floor -->
+  <rect id="wall" width="1920" height="1080" fill="#fdebd0"/>
+  <rect id="wall-low" y="600" width="1920" height="400" fill="#f9e2c0"/>
+  <path d="M0 600 H1920" stroke="#f0cf9f" stroke-width="8"/>
+  <rect id="floor" y="990" width="1920" height="90" fill="#f3d6ab"/>
+
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- wall shelf with a few calm things on it (decoration only) -->
+  <g id="shelf">
+    <path d="M560 352 v34 h40 M920 352 v34 h-40" fill="none" stroke-width="6"/>
+    <rect x="520" y="330" width="440" height="28" rx="14" fill="#f0c08a"/>
+    <rect x="566" y="226" width="34" height="104" rx="10" fill="#ffe4e9"/>
+    <rect x="600" y="240" width="34" height="90" rx="10" fill="#dff1ff"/>
+    <g>
+      <rect x="704" y="200" width="28" height="50" rx="8" fill="#eef8fd"/>
+      <circle cx="718" cy="288" r="44" fill="#eef8fd"/>
+      <path d="M680 300 Q718 284 756 300 Q752 332 718 332 Q684 332 680 300 Z" fill="#f0e4fc" stroke="none"/>
+      <circle cx="718" cy="288" r="44" fill="none"/>
+      <rect x="698" y="192" width="40" height="16" rx="8" fill="#ffffff"/>
+    </g>
+    <g>
+      <path d="M826 270 h80 l-8 52 a10 10 0 0 1 -10 8 h-44 a10 10 0 0 1 -10 -8 Z" fill="#e8637a"/>
+      <path d="M866 270 C850 236 826 230 818 236 C826 254 846 266 866 270 Z" fill="#3cae6c"/>
+      <path d="M866 270 C878 230 904 222 912 228 C906 250 886 264 866 270 Z" fill="#3cae6c"/>
+    </g>
+  </g>
+
+  <!-- freezer (background, left): slim, rounded top with a snow cap -->
+  <g id="freezer">
+    <ellipse cx="220" cy="998" rx="132" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M110 960 V440 A110 110 0 0 1 330 440 V960 Q330 996 294 996 H146 Q110 996 110 960 Z" fill="#c4e2f7" stroke="none"/>
+    <g clip-path="url(#freezer-clip)" stroke="none">
+      <path d="M110 960 V440 A110 110 0 0 1 330 440 V960 Q330 996 294 996 H146 Q110 996 110 960 Z" transform="translate(-14 -6)" fill="#dff1ff"/>
+    </g>
+    <path d="M110 960 V440 A110 110 0 0 1 330 440 V960 Q330 996 294 996 H146 Q110 996 110 960 Z" fill="none"/>
+    <path d="M110 640 H330" fill="none"/>
+    <!-- snow cap on the round top -->
+    <path d="M112 404 A114 114 0 0 1 328 404 C332 426 306 434 296 418 C288 444 250 446 244 424 C234 440 200 442 194 422 C184 438 150 438 144 420 C128 428 108 422 112 404 Z" fill="#ffffff"/>
+    <path d="M156 376 Q172 352 204 346" fill="none" stroke="#dff1ff" stroke-width="10"/>
+    <g id="freezer-door">
+      <rect x="290" y="520" width="20" height="96" rx="10" fill="#4aa3e6"/>
+      <g fill="none" stroke="#4aa3e6" stroke-width="12">
+        <path d="M206 510 V600 M167 532 L245 578 M167 578 L245 532"/>
+        <path d="M195 516 L206 527 L217 516 M195 594 L206 583 L217 594"/>
+      </g>
+    </g>
+    <rect x="290" y="672" width="20" height="150" rx="10" fill="#4aa3e6"/>
+  </g>
+
+  <!-- bench: top, front edge, calm cabinet front -->
+  <g id="bench">
+    <rect x="420" y="790" width="1530" height="56" rx="20" fill="#f0c08a"/>
+    <rect x="440" y="846" width="1490" height="150" fill="#e7ac70"/>
+    <path d="M440 868 H1930" stroke="#d49660" stroke-width="10" fill="none"/>
+    <path d="M440 846 V996 H1930" fill="none"/>
+    <rect x="420" y="790" width="1530" height="56" rx="20" fill="none"/>
+  </g>
+
+  <!-- burner (heat station). Flame in #burner-flame, hide it when the burner is off -->
+  <g id="burner" transform="translate(510 822)">
+    <ellipse cx="0" cy="4" rx="74" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="-64" y="-36" width="128" height="40" rx="18" fill="#e8637a"/>
+    <rect x="-18" y="-116" width="36" height="84" rx="12" fill="#fff9ee"/>
+    <rect x="-28" y="-128" width="56" height="22" rx="11" fill="#e8637a"/>
+    <g id="burner-flame">
+      <path d="M0 -224 Q34 -176 30 -158 Q26 -134 0 -134 Q-26 -134 -30 -158 Q-34 -176 0 -224 Z" fill="#f7821b"/>
+      <path d="M0 -190 Q16 -166 14 -156 Q12 -144 0 -144 Q-12 -144 -14 -156 Q-16 -166 0 -190 Z" fill="#ffc83a" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- red paint jar: a choice. Liquid fill on #jar-red-liquid -->
+  <g id="jar-red" transform="translate(720 822)">
+    <ellipse cx="0" cy="4" rx="100" ry="14" fill="#3b2f2c" opacity="0.1"/>
+    <rect x="-88" y="-226" width="176" height="226" rx="46" fill="#eef8fd"/>
+    <g clip-path="url(#jar-clip)" stroke="none">
+      <g id="jar-red-liquid" fill="#e5484d">
+        <rect x="-100" y="-150" width="200" height="160"/>
+      </g>
+      <rect x="-100" y="-150" width="200" height="16" fill="#ffffff" opacity="0.3"/>
+    </g>
+    <rect x="-88" y="-226" width="176" height="226" rx="46" fill="none"/>
+    <rect x="-70" y="-250" width="140" height="32" rx="14" fill="#ffffff"/>
+    <path d="M-62 -186 V-70" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="-62" cy="-44" r="8" fill="#ffffff" stroke="none"/>
+  </g>
+
+  <!-- yellow paint jar: a choice. Liquid fill on #jar-yellow-liquid -->
+  <g id="jar-yellow" transform="translate(960 822)">
+    <ellipse cx="0" cy="4" rx="100" ry="14" fill="#3b2f2c" opacity="0.1"/>
+    <rect x="-88" y="-226" width="176" height="226" rx="46" fill="#eef8fd"/>
+    <g clip-path="url(#jar-clip)" stroke="none">
+      <g id="jar-yellow-liquid" fill="#f7c21b">
+        <rect x="-100" y="-150" width="200" height="160"/>
+      </g>
+      <rect x="-100" y="-150" width="200" height="16" fill="#ffffff" opacity="0.3"/>
+    </g>
+    <rect x="-88" y="-226" width="176" height="226" rx="46" fill="none"/>
+    <rect x="-70" y="-250" width="140" height="32" rx="14" fill="#ffffff"/>
+    <path d="M-62 -186 V-70" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="-62" cy="-44" r="8" fill="#ffffff" stroke="none"/>
+  </g>
+
+  <!-- blue paint jar: a choice. Liquid fill on #jar-blue-liquid -->
+  <g id="jar-blue" transform="translate(1200 822)">
+    <ellipse cx="0" cy="4" rx="100" ry="14" fill="#3b2f2c" opacity="0.1"/>
+    <rect x="-88" y="-226" width="176" height="226" rx="46" fill="#eef8fd"/>
+    <g clip-path="url(#jar-clip)" stroke="none">
+      <g id="jar-blue-liquid" fill="#3e7bfa">
+        <rect x="-100" y="-150" width="200" height="160"/>
+      </g>
+      <rect x="-100" y="-150" width="200" height="16" fill="#ffffff" opacity="0.3"/>
+    </g>
+    <rect x="-88" y="-226" width="176" height="226" rx="46" fill="none"/>
+    <rect x="-70" y="-250" width="140" height="32" rx="14" fill="#ffffff"/>
+    <path d="M-62 -186 V-70" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="-62" cy="-44" r="8" fill="#ffffff" stroke="none"/>
+  </g>
+
+  <!-- empty mixing flask. #flask-liquid is present but hidden (opacity 0); code sets its fill and fades it in -->
+  <g id="flask" transform="translate(1420 822)">
+    <ellipse cx="0" cy="4" rx="118" ry="14" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M-30 -196 L-104 -40 Q-118 0 -76 0 H76 Q118 0 104 -40 L30 -196 Z" fill="#eef8fd"/>
+    <g clip-path="url(#flask-clip)" stroke="none">
+      <g id="flask-liquid" fill="#f7821b" opacity="0">
+        <rect x="-130" y="-96" width="260" height="110"/>
+      </g>
+    </g>
+    <path d="M-30 -196 L-104 -40 Q-118 0 -76 0 H76 Q118 0 104 -40 L30 -196 Z" fill="none"/>
+    <rect x="-30" y="-270" width="60" height="80" fill="#eef8fd" stroke="none"/>
+    <path d="M-30 -270 V-194 M30 -270 V-194" fill="none"/>
+    <rect x="-42" y="-290" width="84" height="26" rx="13" fill="#ffffff"/>
+    <path d="M-54 -112 L-78 -54" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <path d="M-12 -244 V-212" stroke="#ffffff" stroke-width="10" fill="none"/>
+  </g>
+
+  <!-- order card: a speech bubble from the kitten with the picture order; the short round tail points at its head -->
+  <g id="order-card" transform="translate(80 0)">
+    <path d="M1080 60 H1400 Q1460 60 1460 120 V340 Q1460 400 1400 400 H1394 C1408 412 1422 426 1430 438 C1440 454 1428 464 1412 456 C1382 442 1352 422 1328 400 H1080 Q1020 400 1020 340 V120 Q1020 60 1080 60 Z" fill="#ffffff"/>
+    <!-- plain white pumpkin; the reveal paints #order-pumpkin-fill -->
+    <g id="order-pumpkin" transform="translate(1146 240)">
+      <path d="M0 -84 Q2 -100 16 -106" fill="none" stroke="#3cae6c" stroke-width="12"/>
+      <path d="M0 -76 C-2 -94 -18 -98 -30 -94 C-24 -82 -12 -74 0 -76 Z" fill="#3cae6c" stroke-width="6"/>
+      <g id="order-pumpkin-fill" fill="#ffffff">
+        <ellipse cx="-40" cy="4" rx="46" ry="62"/>
+        <ellipse cx="40" cy="4" rx="46" ry="62"/>
+        <ellipse cx="0" cy="0" rx="44" ry="70"/>
+      </g>
+    </g>
+    <path d="M1248 240 H1306 M1286 218 L1308 240 L1286 262" fill="none" stroke-width="10"/>
+    <!-- the colour asked for -->
+    <g id="order-goal" transform="translate(1382 240)">
+      <path d="M0 -62 Q42 -10 40 16 Q36 52 0 52 Q-36 52 -40 16 Q-42 -10 0 -62 Z" fill="#f7821b"/>
+      <path d="M-20 4 Q-20 -12 -8 -26" fill="none" stroke="#ffffff" stroke-width="8"/>
+    </g>
+  </g>
+
+  </g>
+
+  <!-- the kitten, standing on the bench (mascot-kitten.svg at scale 1, so the outline matches) -->
+  <g id="mascot" transform="translate(1500 440)">
+    <ellipse cx="200" cy="382" rx="120" ry="12" fill="#3b2f2c" opacity="0.1"/>
+    <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <!-- tail (behind): outline stroke, fur stroke, striped tip -->
+      <g id="mascot-tail" fill="none">
+        <path d="M262 352 Q336 362 352 326 Q362 300 344 284" stroke-width="38"/>
+        <path d="M262 352 Q336 362 352 326 Q362 300 344 284" stroke="#f5a65b" stroke-width="22"/>
+        <path d="M356 306 Q354 292 346 286" stroke="#d9782c" stroke-width="22"/>
+      </g>
+
+      <!-- feet -->
+      <g fill="#f5a65b">
+        <ellipse cx="166" cy="368" rx="26" ry="15"/>
+        <ellipse cx="234" cy="368" rx="26" ry="15"/>
+      </g>
+
+      <!-- static arm (viewer's left) -->
+      <g id="mascot-arm-left">
+        <ellipse cx="130" cy="298" rx="22" ry="46" transform="rotate(12 130 298)" fill="#ffffff"/>
+        <circle cx="122" cy="342" r="16" fill="#f5a65b"/>
+      </g>
+
+      <!-- lab coat with one soft shade tone -->
+      <path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" fill="#ffffff" stroke="none"/>
+      <g clip-path="url(#scene-kitten-coat-clip)" stroke="none">
+        <rect x="100" y="220" width="200" height="160" fill="#e6ecf4"/>
+        <path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" transform="translate(-18 0)" fill="#ffffff"/>
+      </g>
+      <path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" fill="none"/>
+      <!-- chest fur and lapels -->
+      <path d="M172 244 L200 300 L228 244 Z" fill="#fff1dc" stroke="none"/>
+      <path d="M172 244 L200 300 L228 244 M200 300 V368" fill="none" stroke-width="6"/>
+      <g fill="#4aa3e6" stroke-width="5">
+        <circle cx="216" cy="318" r="6"/>
+        <circle cx="216" cy="344" r="6"/>
+      </g>
+      <!-- pocket with a little test tube -->
+      <g id="mascot-pocket-tube">
+        <!-- empty glass tube with a cork: a fixed, neutral prop that never shows a colour -->
+        <rect x="152" y="276" width="16" height="44" rx="8" fill="#eef8fd" stroke-width="6"/>
+        <path d="M157 288 v12" fill="none" stroke="#ffffff" stroke-width="5"/>
+        <rect x="149" y="266" width="22" height="14" rx="6" fill="#f0c08a" stroke-width="5"/>
+        <path d="M140 304 h42 v24 a10 10 0 0 1 -10 10 h-22 a10 10 0 0 1 -10 -10 Z" fill="#ffffff" stroke-width="6"/>
+      </g>
+
+      <!-- ears (behind the head) -->
+      <path d="M100 132 Q86 56 108 42 Q132 40 172 84 Z" fill="#f5a65b"/>
+      <path d="M300 132 Q314 56 292 42 Q268 40 228 84 Z" fill="#f5a65b"/>
+      <path d="M110 108 Q104 70 114 62 Q130 64 150 86 Z" fill="#ffc2cc" stroke="none"/>
+      <path d="M290 108 Q296 70 286 62 Q270 64 250 86 Z" fill="#ffc2cc" stroke="none"/>
+
+      <!-- head with one soft shade tone -->
+      <ellipse cx="200" cy="162" rx="118" ry="96" fill="#f5a65b" stroke="none"/>
+      <g clip-path="url(#scene-kitten-head-clip)" stroke="none">
+        <ellipse cx="244" cy="194" rx="118" ry="96" fill="#e08a3c"/>
+        <ellipse cx="192" cy="158" rx="118" ry="96" fill="#f5a65b"/>
+        <ellipse cx="200" cy="210" rx="52" ry="34" fill="#fff1dc"/>
+      </g>
+      <ellipse cx="200" cy="162" rx="118" ry="96" fill="none"/>
+      <!-- forehead stripes -->
+      <g fill="none" stroke="#d9782c" stroke-width="9">
+        <path d="M200 74 v20"/><path d="M176 78 l5 16"/><path d="M224 78 l-5 16"/>
+      </g>
+
+      <!-- cheeks -->
+      <g stroke="none" fill="#ffb3c0">
+        <ellipse cx="124" cy="200" rx="17" ry="10"/>
+        <ellipse cx="276" cy="200" rx="17" ry="10"/>
+      </g>
+      <!-- whiskers -->
+      <g fill="none" stroke-width="5">
+        <path d="M98 190 L70 184"/><path d="M98 206 L72 212"/>
+        <path d="M302 190 L330 184"/><path d="M302 206 L328 212"/>
+      </g>
+
+      <!-- eyes (blink: scale these groups on Y around their centre) -->
+      <g id="mascot-eye-left" stroke="none">
+        <ellipse cx="156" cy="164" rx="21" ry="25" fill="#3b2f2c"/>
+        <circle cx="149" cy="155" r="8" fill="#ffffff"/>
+        <circle cx="163" cy="173" r="3.5" fill="#ffffff"/>
+      </g>
+      <g id="mascot-eye-right" stroke="none">
+        <ellipse cx="244" cy="164" rx="21" ry="25" fill="#3b2f2c"/>
+        <circle cx="237" cy="155" r="8" fill="#ffffff"/>
+        <circle cx="251" cy="173" r="3.5" fill="#ffffff"/>
+      </g>
+
+      <!-- nose and mouth -->
+      <g id="mascot-mouth">
+        <path d="M190 192 Q200 186 210 192 Q206 202 200 204 Q194 202 190 192 Z" fill="#e8637a" stroke-width="5"/>
+        <path d="M200 204 v6 M186 210 Q193 220 200 210 Q207 220 214 210" fill="none" stroke-width="6"/>
+      </g>
+
+      <!-- raised arm (viewer's right), asking; pivot at the shoulder 262 256 -->
+      <g id="mascot-arm-right">
+        <ellipse cx="288" cy="244" rx="22" ry="42" transform="rotate(60 288 244)" fill="#ffffff"/>
+        <circle cx="325" cy="222" r="16" fill="#f5a65b"/>
+      </g>
+    </g>
+  </g>
+</svg>

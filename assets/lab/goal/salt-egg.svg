@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "salt-egg": a glass of water with the egg floating at the top, and a rounded "up" arrow beside it.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). #goal-egg: the egg (may bob ±6 units).
+       Clip id goal-salt-egg-clip. -->
+  <defs>
+    <clipPath id="goal-salt-egg-clip"><path d="M134 34 H266 L256 254 Q254 280 228 280 H172 Q146 280 144 254 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M134 34 H266 L256 254 Q254 280 228 280 H172 Q146 280 144 254 Z" fill="#eef8fd"/>
+    <g clip-path="url(#goal-salt-egg-clip)" stroke="none">
+      <rect x="120" y="92" width="160" height="200" fill="#c4e2f7"/>
+      <rect x="120" y="92" width="160" height="12" fill="#ffffff" opacity="0.3"/>
+    </g>
+    <g id="goal-egg">
+      <ellipse cx="200" cy="104" rx="34" ry="42" fill="#f0c08a"/>
+      <path d="M182 86 Q186 74 196 70" stroke="#ffffff" stroke-width="8" fill="none"/>
+    </g>
+    <path d="M134 34 H266 L256 254 Q254 280 228 280 H172 Q146 280 144 254 Z" fill="none"/>
+    <rect x="126" y="24" width="148" height="20" rx="10" fill="#ffffff"/>
+    <path d="M160 64 V230" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <path d="M324 220 V110 M302 132 L324 108 L346 132" fill="none" stroke-width="10"/>
+  </g>
+</svg>

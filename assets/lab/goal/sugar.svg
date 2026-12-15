@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "sugar": a wooden spoon heaped with sugar, arrow, a glass of lemonade with a lemon slice and a straw.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). #goal-glass: the lemonade glass.
+       Clip id goal-sugar-clip. -->
+  <defs>
+    <clipPath id="goal-sugar-clip"><path d="M232 104 H356 L348 256 Q346 280 322 280 H266 Q242 280 240 256 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- spoon with sugar -->
+    <path d="M26 252 L84 196" stroke-width="26" fill="none"/>
+    <path d="M26 252 L84 196" stroke="#f0c08a" stroke-width="12" fill="none"/>
+    <ellipse cx="104" cy="172" rx="50" ry="34" transform="rotate(-36 104 172)" fill="#f0c08a"/>
+    <path d="M66 176 Q70 128 112 126 Q146 128 144 158 Z" fill="#ffffff" stroke-width="6"/>
+    <g fill="#e6ecf4" stroke="none"><circle cx="96" cy="150" r="4"/><circle cx="118" cy="142" r="4"/><circle cx="124" cy="160" r="3.5"/></g>
+
+    <path d="M164 176 H200 M182 156 L204 176 L182 196" fill="none" stroke-width="10"/>
+
+    <g id="goal-glass">
+      <path d="M318 110 L340 24 H366" stroke-width="20" fill="none"/>
+      <path d="M318 110 L340 24 H366" stroke="#e8637a" stroke-width="8" fill="none"/>
+      <path d="M232 104 H356 L348 256 Q346 280 322 280 H266 Q242 280 240 256 Z" fill="#eef8fd"/>
+      <g clip-path="url(#goal-sugar-clip)" stroke="none">
+        <rect x="220" y="150" width="150" height="140" fill="#fbe38a"/>
+        <rect x="220" y="150" width="150" height="12" fill="#ffffff" opacity="0.3"/>
+      </g>
+      <path d="M232 104 H356 L348 256 Q346 280 322 280 H266 Q242 280 240 256 Z" fill="none"/>
+      <rect x="226" y="94" width="136" height="20" rx="10" fill="#ffffff"/>
+      <path d="M256 130 V240" stroke="#ffffff" stroke-width="12" fill="none"/>
+      <g transform="translate(244 98)">
+        <circle r="30" fill="#f7c21b"/><circle r="20" fill="#fbe38a" stroke="none"/>
+        <path d="M0 -18 V18 M-16 -9 L16 9 M-16 9 L16 -9" stroke="#f7c21b" stroke-width="5" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

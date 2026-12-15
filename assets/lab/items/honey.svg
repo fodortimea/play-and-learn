@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Honey: a round glass jar of amber honey with a wooden lid, a honey drip on the lid and a wooden honey dipper.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360.
+       #jar-honey: the honey (translateY 0 to 140 to pour; clipped). Clip id item-honey-clip. -->
+  <defs>
+    <clipPath id="item-honey-clip"><path d="M134 196 H266 Q284 214 284 252 V326 Q284 360 250 360 H150 Q116 360 116 326 V252 Q116 214 134 196 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="96" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M232 190 L284 92" stroke-width="24" fill="none"/>
+    <path d="M232 190 L284 92" stroke="#f0c08a" stroke-width="10" fill="none"/>
+    <circle cx="288" cy="86" r="14" fill="#f0c08a"/>
+    <path d="M134 196 H266 Q284 214 284 252 V326 Q284 360 250 360 H150 Q116 360 116 326 V252 Q116 214 134 196 Z" fill="#eef8fd"/>
+    <g clip-path="url(#item-honey-clip)" stroke="none">
+      <g id="jar-honey" fill="#e59a00">
+        <rect x="100" y="222" width="200" height="150"/>
+        <rect x="100" y="222" width="200" height="14" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <path d="M134 196 H266 Q284 214 284 252 V326 Q284 360 250 360 H150 Q116 360 116 326 V252 Q116 214 134 196 Z" fill="none"/>
+    <rect x="118" y="166" width="164" height="42" rx="16" fill="#f0c08a"/>
+    <path d="M150 192 Q150 222 164 224 Q178 224 176 196 Q168 184 150 192 Z" fill="#e59a00" stroke="none"/>
+    <path d="M140 250 V318" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <path d="M140 178 H172" stroke="#ffffff" stroke-width="8" fill="none"/>
+  </g>
+</svg>

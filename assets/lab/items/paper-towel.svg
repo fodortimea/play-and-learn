@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A roll of paper towel on a wooden holder, a sheet hanging loose on the right. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. No ids. Clip id item-paper-towel-clip. -->
+  <defs>
+    <clipPath id="item-paper-towel-clip"><rect x="130" y="150" width="140" height="186" rx="18"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="206" cy="364" rx="104" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="192" y="110" width="16" height="230" rx="8" fill="#f0c08a"/>
+    <path d="M262 194 H292 Q302 194 302 204 V312 Q302 322 292 320 L262 314 Z" fill="#ffffff"/>
+    <g fill="#e6ecf4" stroke="none"><circle cx="282" cy="232" r="4"/><circle cx="282" cy="276" r="4"/></g>
+    <rect x="130" y="150" width="140" height="186" rx="18" fill="#e6ecf4"/>
+    <rect x="118" y="138" width="140" height="186" rx="18" fill="#ffffff" stroke="none" clip-path="url(#item-paper-towel-clip)"/>
+    <g fill="#e6ecf4" stroke="none"><circle cx="164" cy="204" r="4"/><circle cx="200" cy="224" r="4"/><circle cx="236" cy="204" r="4"/><circle cx="164" cy="264" r="4"/><circle cx="200" cy="284" r="4"/><circle cx="236" cy="264" r="4"/></g>
+    <rect x="130" y="150" width="140" height="186" rx="18" fill="none"/>
+    <ellipse cx="200" cy="150" rx="70" ry="16" fill="#ffffff"/>
+    <ellipse cx="200" cy="150" rx="18" ry="6" fill="#f0c08a" stroke-width="6"/>
+    <rect x="112" y="328" width="176" height="32" rx="16" fill="#f0c08a"/>
+    <path d="M150 182 V250" stroke="#ffffff" stroke-width="12" fill="none"/>
+  </g>
+</svg>

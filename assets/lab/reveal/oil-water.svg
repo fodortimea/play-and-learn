@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "oil-water": the glass with water below and the golden oil floating on top, a wooden spoon stirring;
+       the oil bottle stands beside. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Same glass as work/glass.svg, at (200, 60).
+       #reveal-move: the spoon (stirring sway, rotate ±8 deg around its top 760 130).
+       #reveal-oil: the oil layer (after the stir it may slide back up into place: translateY 40 to 0).
+       #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-oil-water-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-oil-water-glass-clip"><path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z"/></clipPath>
+    <clipPath id="reveal-oil-water-bottle-clip"><path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-oil-water-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="120" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-oil-water-glass-clip)" stroke="none">
+        <rect x="280" y="330" width="240" height="240" fill="#c4e2f7"/>
+        <rect x="280" y="330" width="240" height="16" fill="#ffffff" opacity="0.3"/>
+        <g id="reveal-oil">
+          <rect x="280" y="262" width="240" height="68" fill="#f7c21b"/>
+          <rect x="280" y="262" width="240" height="16" fill="#ffffff" opacity="0.3"/>
+          <path d="M280 330 H520" stroke="#e59a00" stroke-width="6"/>
+          <ellipse cx="350" cy="306" rx="12" ry="9" fill="#fbe38a"/>
+        </g>
+      </g>
+      <!-- the spoon, leaning in the glass -->
+      <g id="reveal-move">
+        <path d="M560 70 L440 440" stroke-width="30" fill="none"/>
+        <path d="M560 70 L440 440" stroke="#f0c08a" stroke-width="14" fill="none"/>
+        <ellipse cx="432" cy="470" rx="30" ry="46" transform="rotate(18 432 470)" fill="#f0c08a"/>
+        <path d="M424 446 Q430 432 440 428" stroke="#ffffff" stroke-width="7" fill="none"/>
+      </g>
+      <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="none"/>
+      <rect x="280" y="138" width="240" height="24" rx="12" fill="#ffffff"/>
+      <path d="M318 186 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+      <circle cx="320" cy="500" r="8" fill="#ffffff" stroke="none"/>
+    </g>
+
+    <!-- oil bottle -->
+    <g transform="translate(780 260)">
+      <ellipse cx="200" cy="364" rx="80" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-oil-water-bottle-clip)" stroke="none">
+        <rect x="120" y="230" width="160" height="140" fill="#f7c21b"/>
+        <rect x="120" y="230" width="160" height="14" fill="#ffffff" opacity="0.3"/>
+      </g>
+      <path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z" fill="none"/>
+      <rect x="174" y="76" width="52" height="34" rx="12" fill="#f0c08a"/>
+      <path d="M158 236 V318" stroke="#ffffff" stroke-width="14" fill="none"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M330 200 Q335 224 358 230 Q335 236 330 260 Q325 236 302 230 Q325 224 330 200 Z"/>
+    <path d="M900 170 Q904 188 922 192 Q904 196 900 214 Q896 196 878 192 Q896 188 900 170 Z"/>
+    <path d="M330 480 Q333 494 346 497 Q333 500 330 514 Q327 500 314 497 Q327 494 330 480 Z"/>
+  </g>
+</svg>

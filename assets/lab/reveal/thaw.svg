@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "thaw": the puppy happily drinks the melted water from its red bowl (eyes closed, little tongue).
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       #reveal-move: the puppy's head (a small drinking dip, rotate ~4 deg around the neck 600 540).
+       #reveal-tail: the tail (slow wag around 700 560). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-thaw-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-thaw-bowl-clip"><ellipse cx="600" cy="600" rx="150" ry="30"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-thaw-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="420" width="1200" height="220" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 420 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="640" width="1280" height="200" fill="#f3d6ab"/>
+    </g>
+
+    <ellipse cx="600" cy="690" rx="230" ry="16" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- body -->
+    <g id="reveal-tail">
+      <path d="M700 580 Q790 560 780 470" fill="none" stroke-width="40"/>
+      <path d="M700 580 Q790 560 780 470" fill="none" stroke="#f0c08a" stroke-width="24"/>
+    </g>
+    <ellipse cx="600" cy="560" rx="130" ry="112" fill="#e7ac70"/>
+    <ellipse cx="588" cy="548" rx="118" ry="100" fill="#f0c08a" stroke="none"/>
+    <ellipse cx="600" cy="560" rx="130" ry="112" fill="none"/>
+    <ellipse cx="600" cy="580" rx="64" ry="62" fill="#fff1dc" stroke="none"/>
+    <!-- head, bowed to the bowl -->
+    <g id="reveal-move">
+      <ellipse cx="482" cy="420" rx="38" ry="76" transform="rotate(24 482 420)" fill="#d49660"/>
+      <ellipse cx="718" cy="420" rx="38" ry="76" transform="rotate(-24 718 420)" fill="#d49660"/>
+      <circle cx="600" cy="430" r="118" fill="#f0c08a"/>
+      <path d="M520 360 Q530 330 560 318" stroke="#ffffff" stroke-width="12" fill="none"/>
+      <ellipse cx="600" cy="496" rx="66" ry="48" fill="#fff1dc" stroke="none"/>
+      <path d="M534 430 Q552 414 570 430 M630 430 Q648 414 666 430" fill="none" stroke-width="8"/>
+      <ellipse cx="530" cy="468" rx="20" ry="11" fill="#ffb3c0" stroke="none"/><ellipse cx="670" cy="468" rx="20" ry="11" fill="#ffb3c0" stroke="none"/>
+      <ellipse cx="600" cy="470" rx="22" ry="15" fill="#3b2f2c" stroke="none"/>
+      <path d="M580 506 Q590 514 600 506 Q610 514 620 506" fill="none" stroke-width="6"/>
+      <path d="M588 512 Q586 560 600 568 Q614 560 612 512" fill="#e8637a" stroke-width="6"/>
+    </g>
+    <!-- paws -->
+    <ellipse cx="530" cy="664" rx="44" ry="22" fill="#fff1dc"/>
+    <ellipse cx="670" cy="664" rx="44" ry="22" fill="#fff1dc"/>
+    <!-- bowl with water -->
+    <path d="M450 600 L426 660 Q418 690 452 690 H748 Q782 690 774 660 L750 600 Z" fill="#cc3a40"/>
+    <path d="M450 600 L430 652 Q426 668 448 668 H720 Q740 668 734 652 L716 600 Z" fill="#e5484d" stroke="none"/>
+    <path d="M450 600 L426 660 Q418 690 452 690 H748 Q782 690 774 660 L750 600 Z" fill="none"/>
+    <path d="M464 630 L456 652" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <ellipse cx="600" cy="600" rx="172" ry="38" fill="#e5484d"/>
+    <g clip-path="url(#reveal-thaw-bowl-clip)" stroke="none"><ellipse cx="600" cy="608" rx="152" ry="30" fill="#c4e2f7"/></g>
+    <ellipse cx="600" cy="600" rx="150" ry="30" fill="none" stroke-width="6"/>
+    <path d="M500 604 Q520 596 540 602 M664 606 Q684 598 704 604" stroke="#ffffff" stroke-width="6" fill="none"/>
+    <path d="M588 572 Q600 580 612 572" stroke="#e8637a" stroke-width="12" fill="none"/>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M330 220 Q335 244 358 250 Q335 256 330 280 Q325 256 302 250 Q325 244 330 220 Z"/>
+    <path d="M880 180 Q884 198 902 202 Q884 206 880 224 Q876 206 858 202 Q876 198 880 180 Z"/>
+    <path d="M900 420 Q903 434 916 437 Q903 440 900 454 Q897 440 884 437 Q897 434 900 420 Z"/>
+  </g>
+</svg>

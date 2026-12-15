@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "light-blue": the sky is light blue now; a white cloud drifts over green hills.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       #reveal-sky: the sky (light blue). #reveal-move: the cloud (a slow drift sideways, about 40 units).
+       #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-light-blue-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-light-blue-clip)">
+      <rect id="reveal-sky" width="1200" height="800" fill="#9fd3f5" stroke="none"/>
+      <!-- sun -->
+      <g fill="none">
+        <path d="M220 72 V50 M220 288 V310 M112 180 H90 M328 180 H350 M144 104 L128 88 M296 256 L312 272 M296 104 L312 88 M144 256 L128 272" stroke-width="24"/>
+        <path d="M220 72 V50 M220 288 V310 M112 180 H90 M328 180 H350 M144 104 L128 88 M296 256 L312 272 M296 104 L312 88 M144 256 L128 272" stroke="#ffc83a" stroke-width="10"/>
+      </g>
+      <circle cx="220" cy="180" r="76" fill="#ffc83a"/>
+      <path d="M176 164 Q182 136 208 126" fill="none" stroke="#ffffff" stroke-width="12"/>
+      <!-- small far cloud -->
+      <path transform="translate(1000 170) scale(0.8)" d="M-66 45 Q-96 45 -93 18 Q-90 -9 -60 -9 Q-54 -45 -15 -48 Q18 -51 33 -24 Q51 -39 72 -27 Q96 -12 84 15 Q102 27 93 39 Q87 48 69 45 Z" fill="#ffffff" stroke-width="10"/>
+      <!-- hills -->
+      <path d="M300 810 Q700 440 1210 590 V810 Z" fill="#e0f6e8"/>
+      <g transform="translate(880 540)">
+        <rect x="-14" y="0" width="28" height="70" rx="10" fill="#f0c08a"/>
+        <circle cx="0" cy="-40" r="64" fill="#3cae6c"/>
+        <path d="M-36 -60 Q-30 -82 -10 -90" fill="none" stroke="#ffffff" stroke-width="10"/>
+      </g>
+      <path d="M-10 600 Q300 470 780 810 H-10 Z" fill="#e0f6e8"/>
+    </g>
+    <!-- the cloud -->
+    <g id="reveal-move">
+      <path d="M440 470 Q380 470 384 420 Q388 374 438 374 Q446 300 526 290 Q592 282 618 334 Q652 304 694 326 Q740 350 722 398 Q764 418 748 450 Q738 470 708 470 Z" fill="#e6ecf4"/>
+      <path d="M440 456 Q392 452 396 414 Q400 382 444 384 Q452 312 526 304 Q588 298 610 350 Q648 320 688 340 Q722 360 708 400 Q736 410 732 440 Q600 466 440 456 Z" fill="#ffffff" stroke="none"/>
+      <path d="M440 470 Q380 470 384 420 Q388 374 438 374 Q446 300 526 290 Q592 282 618 334 Q652 304 694 326 Q740 350 722 398 Q764 418 748 450 Q738 470 708 470 Z" fill="none"/>
+      <path d="M452 380 Q462 344 498 330" fill="none" stroke="#e6ecf4" stroke-width="12"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M840 220 Q845 244 868 250 Q845 256 840 280 Q835 256 812 250 Q835 244 840 220 Z"/>
+    <path d="M360 400 Q364 418 382 422 Q364 426 360 444 Q356 426 338 422 Q356 418 360 400 Z"/>
+    <path d="M800 420 Q803 434 816 437 Q803 440 800 454 Q797 440 784 437 Q797 434 800 420 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "purple-ice": a big purple ice lolly standing in a little snow mound on the bench, frosty streaks,
+       snowflakes around it. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       #reveal-move: the lolly with its stick (small happy wobble ±4°, pivot where the stick enters the snow (600, 560)).
+       #reveal-frost: the snowflakes (slow drift or twinkle). #reveal-sparkles: slow twinkle.
+       The kitten is shown next to the card by code. -->
+  <defs>
+    <clipPath id="reveal-purple-ice-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-purple-ice-lolly-clip"><path d="M490 226 Q490 120 600 120 Q710 120 710 226 V412 Q710 450 672 450 H528 Q490 450 490 412 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-purple-ice-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <ellipse cx="600" cy="624" rx="150" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <g id="reveal-move">
+      <rect x="578" y="410" width="44" height="170" rx="22" fill="#f0c08a"/>
+      <path d="M588 470 V520" stroke="#ffffff" stroke-width="8" fill="none"/>
+      <path d="M490 226 Q490 120 600 120 Q710 120 710 226 V412 Q710 450 672 450 H528 Q490 450 490 412 Z" fill="#7a3fb0"/>
+      <g clip-path="url(#reveal-purple-ice-lolly-clip)"><path d="M490 226 Q490 120 600 120 Q710 120 710 226 V412 Q710 450 672 450 H528 Q490 450 490 412 Z" transform="translate(-18 -14)" fill="#8e4ec6" stroke="none"/></g>
+      <path d="M490 226 Q490 120 600 120 Q710 120 710 226 V412 Q710 450 672 450 H528 Q490 450 490 412 Z" fill="none"/>
+      <path d="M560 290 L604 266 M600 370 L644 346 M620 200 L656 180" stroke="#f0e4fc" stroke-width="10" fill="none"/>
+      <path d="M528 200 V300" stroke="#ffffff" stroke-width="14" fill="none"/>
+    </g>
+    <path d="M456 620 Q462 570 510 566 Q530 532 576 538 Q610 518 646 540 Q694 540 708 576 Q744 584 744 620 Z" fill="#ffffff"/>
+    <path d="M500 590 Q510 578 526 576 M640 560 Q652 556 664 562" stroke="#e6ecf4" stroke-width="10" fill="none"/>
+    <g id="reveal-frost" fill="none" stroke="#4aa3e6" stroke-width="12">
+      <g transform="translate(380 260)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(830 220) scale(0.85)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(820 470) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(390 490) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M300 130 Q305 154 328 160 Q305 166 300 190 Q295 166 272 160 Q295 154 300 130 Z"/>
+    <path d="M920 340 Q924 358 942 362 Q924 366 920 384 Q916 366 898 362 Q916 358 920 340 Z"/>
+    <path d="M760 110 Q763 124 776 127 Q763 130 760 144 Q757 130 744 127 Q757 124 760 110 Z"/>
+  </g>
+</svg>

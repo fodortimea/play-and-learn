@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "rainbow": a rainbow on the wall, its ends on two little clouds.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). #goal-rainbow: the bands. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g id="goal-rainbow" fill="none" stroke-linecap="butt">
+      <path d="M57 226 A143 143 0 0 1 343 226" stroke="#e5484d" stroke-width="15"/>
+      <path d="M71 226 A129 129 0 0 1 329 226" stroke="#f7821b" stroke-width="15"/>
+      <path d="M85 226 A115 115 0 0 1 315 226" stroke="#f7c21b" stroke-width="15"/>
+      <path d="M99 226 A101 101 0 0 1 301 226" stroke="#3cae6c" stroke-width="15"/>
+      <path d="M113 226 A87 87 0 0 1 287 226" stroke="#3e7bfa" stroke-width="15"/>
+      <path d="M127 226 A73 73 0 0 1 273 226" stroke="#8e4ec6" stroke-width="15"/>
+      <path d="M50 226 A150 150 0 0 1 350 226 M134 226 A66 66 0 0 1 266 226"/>
+    </g>
+    <g fill="#ffffff">
+      <path transform="translate(78 232)" d="M-44 30 Q-64 30 -62 12 Q-60 -6 -40 -6 Q-36 -30 -10 -32 Q12 -34 22 -16 Q34 -26 48 -18 Q64 -8 56 10 Q68 18 62 26 Q58 32 46 30 Z"/>
+      <path transform="translate(324 232)" d="M-44 30 Q-64 30 -62 12 Q-60 -6 -40 -6 Q-36 -30 -10 -32 Q12 -34 22 -16 Q34 -26 48 -18 Q64 -8 56 10 Q68 18 62 26 Q58 32 46 30 Z"/>
+    </g>
+  </g>
+</svg>

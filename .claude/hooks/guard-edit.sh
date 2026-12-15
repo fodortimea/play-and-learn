@@ -29,8 +29,8 @@ fi
 case "$AGENT_TYPE" in
     bug-investigator)
         deny "bug-investigator is read-only. Put scratch reproductions under \$TMPDIR, and report findings instead of changing files." ;;
-    implementer|skeleton-artist)
-        OWNS="$(active_owns '^(implementer|skeleton-artist)$')"
+    implementer|skeleton-artist|illustrator)
+        OWNS="$(active_owns '^(implementer|skeleton-artist|illustrator)$')"
         # docs/ (e.g. spike findings) may be explicitly owned; .claude/ and CLAUDE.md files never
         case "$REL" in
             docs/*) owned_by "$REL" "$OWNS" && exit 0 ;;

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Kitten in a lab coat, neutral / asking. Original art for play-and-learn. Style: docs/spikes/lab-art/style.md -->
+  <defs>
+    <clipPath id="kitten-head-clip"><ellipse cx="200" cy="162" rx="118" ry="96"/></clipPath>
+    <clipPath id="kitten-coat-clip"><path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail (behind): outline stroke, fur stroke, striped tip -->
+    <g id="mascot-tail" fill="none">
+      <path d="M262 352 Q336 362 352 326 Q362 300 344 284" stroke-width="38"/>
+      <path d="M262 352 Q336 362 352 326 Q362 300 344 284" stroke="#f5a65b" stroke-width="22"/>
+      <path d="M356 306 Q354 292 346 286" stroke="#d9782c" stroke-width="22"/>
+    </g>
+
+    <!-- feet -->
+    <g fill="#f5a65b">
+      <ellipse cx="166" cy="368" rx="26" ry="15"/>
+      <ellipse cx="234" cy="368" rx="26" ry="15"/>
+    </g>
+
+    <!-- static arm (viewer's left) -->
+    <g id="mascot-arm-left">
+      <ellipse cx="130" cy="298" rx="22" ry="46" transform="rotate(12 130 298)" fill="#ffffff"/>
+      <circle cx="122" cy="342" r="16" fill="#f5a65b"/>
+    </g>
+
+    <!-- lab coat with one soft shade tone -->
+    <path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" fill="#ffffff" stroke="none"/>
+    <g clip-path="url(#kitten-coat-clip)" stroke="none">
+      <rect x="100" y="220" width="200" height="160" fill="#e6ecf4"/>
+      <path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" transform="translate(-18 0)" fill="#ffffff"/>
+    </g>
+    <path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" fill="none"/>
+    <!-- chest fur and lapels -->
+    <path d="M172 244 L200 300 L228 244 Z" fill="#fff1dc" stroke="none"/>
+    <path d="M172 244 L200 300 L228 244 M200 300 V368" fill="none" stroke-width="6"/>
+    <g fill="#4aa3e6" stroke-width="5">
+      <circle cx="216" cy="318" r="6"/>
+      <circle cx="216" cy="344" r="6"/>
+    </g>
+    <!-- pocket with a little test tube -->
+    <g id="mascot-pocket-tube">
+      <!-- empty glass tube with a cork: a fixed, neutral prop that never shows a colour -->
+      <rect x="152" y="276" width="16" height="44" rx="8" fill="#eef8fd" stroke-width="6"/>
+      <path d="M157 288 v12" fill="none" stroke="#ffffff" stroke-width="5"/>
+      <rect x="149" y="266" width="22" height="14" rx="6" fill="#f0c08a" stroke-width="5"/>
+      <path d="M140 304 h42 v24 a10 10 0 0 1 -10 10 h-22 a10 10 0 0 1 -10 -10 Z" fill="#ffffff" stroke-width="6"/>
+    </g>
+
+    <!-- ears (behind the head) -->
+    <path d="M100 132 Q86 56 108 42 Q132 40 172 84 Z" fill="#f5a65b"/>
+    <path d="M300 132 Q314 56 292 42 Q268 40 228 84 Z" fill="#f5a65b"/>
+    <path d="M110 108 Q104 70 114 62 Q130 64 150 86 Z" fill="#ffc2cc" stroke="none"/>
+    <path d="M290 108 Q296 70 286 62 Q270 64 250 86 Z" fill="#ffc2cc" stroke="none"/>
+
+    <!-- head with one soft shade tone -->
+    <ellipse cx="200" cy="162" rx="118" ry="96" fill="#f5a65b" stroke="none"/>
+    <g clip-path="url(#kitten-head-clip)" stroke="none">
+      <ellipse cx="244" cy="194" rx="118" ry="96" fill="#e08a3c"/>
+      <ellipse cx="192" cy="158" rx="118" ry="96" fill="#f5a65b"/>
+      <ellipse cx="200" cy="210" rx="52" ry="34" fill="#fff1dc"/>
+    </g>
+    <ellipse cx="200" cy="162" rx="118" ry="96" fill="none"/>
+    <!-- forehead stripes -->
+    <g fill="none" stroke="#d9782c" stroke-width="9">
+      <path d="M200 74 v20"/><path d="M176 78 l5 16"/><path d="M224 78 l-5 16"/>
+    </g>
+
+    <!-- cheeks -->
+    <g stroke="none" fill="#ffb3c0">
+      <ellipse cx="124" cy="200" rx="17" ry="10"/>
+      <ellipse cx="276" cy="200" rx="17" ry="10"/>
+    </g>
+    <!-- whiskers -->
+    <g fill="none" stroke-width="5">
+      <path d="M98 190 L70 184"/><path d="M98 206 L72 212"/>
+      <path d="M302 190 L330 184"/><path d="M302 206 L328 212"/>
+    </g>
+
+    <!-- eyes (blink: scale these groups on Y around their centre) -->
+    <g id="mascot-eye-left" stroke="none">
+      <ellipse cx="156" cy="164" rx="21" ry="25" fill="#3b2f2c"/>
+      <circle cx="149" cy="155" r="8" fill="#ffffff"/>
+      <circle cx="163" cy="173" r="3.5" fill="#ffffff"/>
+    </g>
+    <g id="mascot-eye-right" stroke="none">
+      <ellipse cx="244" cy="164" rx="21" ry="25" fill="#3b2f2c"/>
+      <circle cx="237" cy="155" r="8" fill="#ffffff"/>
+      <circle cx="251" cy="173" r="3.5" fill="#ffffff"/>
+    </g>
+
+    <!-- nose and mouth -->
+    <g id="mascot-mouth">
+      <path d="M190 192 Q200 186 210 192 Q206 202 200 204 Q194 202 190 192 Z" fill="#e8637a" stroke-width="5"/>
+      <path d="M200 204 v6 M186 210 Q193 220 200 210 Q207 220 214 210" fill="none" stroke-width="6"/>
+    </g>
+
+    <!-- raised arm (viewer's right), asking; pivot at the shoulder 262 256 -->
+    <g id="mascot-arm-right">
+      <ellipse cx="288" cy="244" rx="22" ry="42" transform="rotate(60 288 244)" fill="#ffffff"/>
+      <circle cx="325" cy="222" r="16" fill="#f5a65b"/>
+    </g>
+  </g>
+</svg>

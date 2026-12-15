@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Glass prism (splits sunlight into a rainbow). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md, glass rules). Stands on y 360. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(-26 0)">
+    <ellipse cx="226" cy="362" rx="134" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- side face (shade) -->
+    <path d="M196 128 Q200 114 216 110 L250 102 Q262 100 268 112 L350 322 Q356 336 340 342 L300 356 Z" fill="#dff1ff"/>
+    <!-- front face, soft rounded corners -->
+    <path d="M190 140 Q200 118 210 140 L292 332 Q302 356 276 356 H124 Q98 356 108 332 Z" fill="#eef8fd"/>
+    <path d="M182 186 L140 286" fill="none" stroke="#ffffff" stroke-width="14"/>
+    <path d="M128 318 L124 326" fill="none" stroke="#ffffff" stroke-width="12"/>
+    <path d="M262 150 L300 246" fill="none" stroke="#ffffff" stroke-width="8"/>
+  </g>
+</svg>

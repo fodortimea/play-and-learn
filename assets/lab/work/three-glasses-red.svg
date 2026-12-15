@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: three glasses, red water in glass 1 (walking-water step 1). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as three-glasses.svg.
+       #work-liquid-1 red (surface y 360), #work-liquid-2 and -3 empty (translateY 200). Clip ids work-three-glasses-red-clip-1/2/3. -->
+  <defs>
+    <clipPath id="work-three-glasses-red-clip-1"><path d="M105 300 H275 L266 520 Q264 556 230 556 H150 Q116 556 114 520 Z"/></clipPath>
+    <clipPath id="work-three-glasses-red-clip-2"><path d="M315 300 H485 L476 520 Q474 556 440 556 H360 Q326 556 324 520 Z"/></clipPath>
+    <clipPath id="work-three-glasses-red-clip-3"><path d="M525 300 H695 L686 520 Q684 556 650 556 H570 Q536 556 534 520 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="320" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M105 300 H275 L266 520 Q264 556 230 556 H150 Q116 556 114 520 Z M315 300 H485 L476 520 Q474 556 440 556 H360 Q326 556 324 520 Z M525 300 H695 L686 520 Q684 556 650 556 H570 Q536 556 534 520 Z" fill="#eef8fd"/>
+    <g stroke="none">
+      <g clip-path="url(#work-three-glasses-red-clip-1)"><g id="work-liquid-1" fill="#e5484d"><rect x="96" y="360" width="190" height="210"/><rect x="96" y="360" width="190" height="16" fill="#ffffff" opacity="0.3"/></g></g>
+      <g clip-path="url(#work-three-glasses-red-clip-2)"><g id="work-liquid-2" fill="#8e4ec6" transform="translate(0 200)"><rect x="306" y="360" width="190" height="210"/><rect x="306" y="360" width="190" height="16" fill="#ffffff" opacity="0.3"/></g></g>
+      <g clip-path="url(#work-three-glasses-red-clip-3)"><g id="work-liquid-3" fill="#3e7bfa" transform="translate(0 200)"><rect x="516" y="360" width="190" height="210"/><rect x="516" y="360" width="190" height="16" fill="#ffffff" opacity="0.3"/></g></g>
+    </g>
+    <path d="M105 300 H275 L266 520 Q264 556 230 556 H150 Q116 556 114 520 Z M315 300 H485 L476 520 Q474 556 440 556 H360 Q326 556 324 520 Z M525 300 H695 L686 520 Q684 556 650 556 H570 Q536 556 534 520 Z" fill="none"/>
+    <rect x="96" y="288" width="188" height="24" rx="12" fill="#ffffff"/>
+    <rect x="306" y="288" width="188" height="24" rx="12" fill="#ffffff"/>
+    <rect x="516" y="288" width="188" height="24" rx="12" fill="#ffffff"/>
+    <path d="M132 334 V496 M342 334 V496 M552 334 V496" stroke="#ffffff" stroke-width="12" fill="none"/>
+  </g>
+</svg>

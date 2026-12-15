@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "orange": a white pumpkin, arrow, the orange goal drop. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-fill: the white body (code may set fill at the reveal).
+       #goal-drop: the goal colour. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(112 168)">
+      <path d="M0 -84 Q2 -100 16 -106" fill="none" stroke="#3cae6c" stroke-width="12"/>
+      <path d="M0 -76 C-2 -94 -18 -98 -30 -94 C-24 -82 -12 -74 0 -76 Z" fill="#3cae6c" stroke-width="6"/>
+      <g id="goal-fill" fill="#ffffff">
+        <ellipse cx="-40" cy="4" rx="46" ry="62"/>
+        <ellipse cx="40" cy="4" rx="46" ry="62"/>
+        <ellipse cx="0" cy="0" rx="44" ry="70"/>
+      </g>
+    </g>
+    <path d="M224 160 H270 M250 140 L272 160 L250 180" fill="none" stroke-width="10"/>
+    <g id="goal-drop" transform="translate(338 168)">
+      <path d="M0 -62 Q42 -10 40 16 Q36 52 0 52 Q-36 52 -40 16 Q-42 -10 0 -62 Z" fill="#f7821b"/>
+      <path d="M-20 4 Q-20 -12 -8 -26" fill="none" stroke="#ffffff" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

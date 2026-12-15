@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "rainbow-jar": the tall jar on the bench with three stripes that stay apart (amber honey, purple water,
+       golden oil); the honey jar and the oil bottle beside it. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Same jar as work/layer-jar-oil.svg, at (200, 60).
+       #reveal-move: the jar (a small happy hop, pivot at its base (600, 616)). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-rainbow-jar-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-rainbow-jar-jar-clip"><path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z"/></clipPath>
+    <clipPath id="reveal-rainbow-jar-honey-clip"><path d="M134 196 H266 Q284 214 284 252 V326 Q284 360 250 360 H150 Q116 360 116 326 V252 Q116 214 134 196 Z"/></clipPath>
+    <clipPath id="reveal-rainbow-jar-oil-clip"><path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-rainbow-jar-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- honey -->
+    <g transform="translate(40 260)">
+      <ellipse cx="200" cy="364" rx="96" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M232 190 L284 92" stroke-width="24" fill="none"/>
+      <path d="M232 190 L284 92" stroke="#f0c08a" stroke-width="10" fill="none"/>
+      <circle cx="288" cy="86" r="14" fill="#f0c08a"/>
+      <path d="M134 196 H266 Q284 214 284 252 V326 Q284 360 250 360 H150 Q116 360 116 326 V252 Q116 214 134 196 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-rainbow-jar-honey-clip)" stroke="none"><rect x="100" y="222" width="200" height="150" fill="#e59a00"/><rect x="100" y="222" width="200" height="14" fill="#ffffff" opacity="0.3"/></g>
+      <path d="M134 196 H266 Q284 214 284 252 V326 Q284 360 250 360 H150 Q116 360 116 326 V252 Q116 214 134 196 Z" fill="none"/>
+      <rect x="118" y="166" width="164" height="42" rx="16" fill="#f0c08a"/>
+      <path d="M140 250 V318" stroke="#ffffff" stroke-width="14" fill="none"/>
+    </g>
+    <!-- oil -->
+    <g transform="translate(800 260)">
+      <ellipse cx="200" cy="364" rx="80" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-rainbow-jar-oil-clip)" stroke="none"><rect x="120" y="240" width="160" height="130" fill="#f7c21b"/><rect x="120" y="240" width="160" height="14" fill="#ffffff" opacity="0.3"/></g>
+      <path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z" fill="none"/>
+      <rect x="174" y="76" width="52" height="34" rx="12" fill="#f0c08a"/>
+      <path d="M158 236 V318" stroke="#ffffff" stroke-width="14" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="140" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <g id="reveal-move">
+        <path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z" fill="#eef8fd"/>
+        <g clip-path="url(#reveal-rainbow-jar-jar-clip)" stroke="none">
+          <rect x="280" y="460" width="240" height="110" fill="#e59a00"/>
+          <rect x="280" y="360" width="240" height="100" fill="#8e4ec6"/>
+          <rect x="280" y="270" width="240" height="90" fill="#f7c21b"/>
+          <rect x="280" y="270" width="240" height="16" fill="#ffffff" opacity="0.3"/>
+        </g>
+        <path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z" fill="none"/>
+        <rect x="278" y="146" width="244" height="28" rx="14" fill="#ffffff"/>
+        <path d="M318 200 V500" stroke="#ffffff" stroke-width="16" fill="none"/>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M420 200 Q425 224 448 230 Q425 236 420 260 Q415 236 392 230 Q415 224 420 200 Z"/>
+    <path d="M790 180 Q794 198 812 202 Q794 206 790 224 Q786 206 768 202 Q786 198 790 180 Z"/>
+    <path d="M780 400 Q783 414 796 417 Q783 420 780 434 Q777 420 764 417 Q777 414 780 400 Z"/>
+  </g>
+</svg>

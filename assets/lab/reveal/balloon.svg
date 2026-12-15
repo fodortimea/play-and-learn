@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "balloon": the bottle stands in the bowl of hot water and the round red balloon stands upright on it.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Same picture as work/bottle-balloon-full.svg,
+       at (200, 60). #reveal-move: the balloon (a happy wobble, rotate ±5 deg around the neck 600 304).
+       #reveal-steam: the steam puffs (rise and fade). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-balloon-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-balloon-ball-clip"><ellipse cx="400" cy="128" rx="100" ry="110"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-balloon-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="200" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <ellipse cx="400" cy="452" rx="194" ry="36" fill="#ffffff"/>
+      <ellipse cx="400" cy="456" rx="172" ry="26" fill="#c4e2f7" stroke-width="6"/>
+      <path d="M372 256 H428 V300 Q428 316 446 326 Q494 352 494 404 V520 Q494 556 458 556 H342 Q306 556 306 520 V404 Q306 352 354 326 Q372 316 372 300 Z" fill="#eef8fd"/>
+      <path d="M330 396 V440" stroke="#ffffff" stroke-width="16" fill="none"/>
+      <path d="M206 452 Q212 556 330 558 H470 Q588 556 594 452 A194 36 0 0 1 206 452 Z" fill="#ffffff"/>
+      <path d="M220 496 Q300 512 400 512 Q500 512 580 496" stroke="#e8637a" stroke-width="12" fill="none"/>
+      <path d="M244 470 Q256 526 304 540" stroke="#e6ecf4" stroke-width="10" fill="none"/>
+      <g id="reveal-move">
+        <path d="M382 250 Q384 232 394 228 H406 Q416 232 418 250 Z" fill="#cc3a40"/>
+        <ellipse cx="400" cy="128" rx="100" ry="110" fill="#cc3a40"/>
+        <g clip-path="url(#reveal-balloon-ball-clip)" stroke="none"><ellipse cx="386" cy="114" rx="100" ry="110" fill="#e5484d"/></g>
+        <ellipse cx="400" cy="128" rx="100" ry="110" fill="none"/>
+        <path d="M340 92 Q348 58 380 44" stroke="#ffffff" stroke-width="14" fill="none"/>
+        <rect x="364" y="240" width="72" height="30" rx="12" fill="#e5484d"/>
+      </g>
+      <g id="reveal-steam" stroke-width="13">
+        <g transform="translate(150 330) scale(0.6)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/></g>
+        <g transform="translate(540 350) scale(0.5)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff" stroke-width="16"/></g>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M400 140 Q405 164 428 170 Q405 176 400 200 Q395 176 372 170 Q395 164 400 140 Z"/>
+    <path d="M820 120 Q824 138 842 142 Q824 146 820 164 Q816 146 798 142 Q816 138 820 120 Z"/>
+    <path d="M880 330 Q883 344 896 347 Q883 350 880 364 Q877 350 864 347 Q877 344 880 330 Z"/>
+  </g>
+</svg>

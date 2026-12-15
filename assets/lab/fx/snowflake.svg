@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Frost / cold snowflake: sky-blue rounded strokes, width 12, no outline (style: docs/spikes/lab-art/style.md).
+       Original art for play-and-learn. Shown at 120x120 scene units. #fx-snowflake: drift and slowly turn. -->
+  <g id="fx-snowflake" fill="none" stroke="#4aa3e6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 14 V106 M20 37 L100 83 M20 83 L100 37"/>
+    <path d="M48 22 L60 34 L72 22 M48 98 L60 86 L72 98"/>
+    <path d="M22 53 L38 46 L32 30 M98 67 L82 74 L88 90"/>
+    <path d="M22 67 L38 74 L32 90 M98 53 L82 46 L88 30"/>
+  </g>
+</svg>

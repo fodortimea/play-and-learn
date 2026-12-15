@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A round glass bottle of white milk with a sky-blue cap and a sky-blue band (no text). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. #bottle-liquid: the milk (translateY 0 to 150 to pour;
+       it is clipped). Clip id item-milk-clip. -->
+  <defs>
+    <clipPath id="item-milk-clip"><path d="M168 116 H232 V146 Q280 174 280 236 V330 Q280 360 250 360 H150 Q120 360 120 330 V236 Q120 174 168 146 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="92" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M168 116 H232 V146 Q280 174 280 236 V330 Q280 360 250 360 H150 Q120 360 120 330 V236 Q120 174 168 146 Z" fill="#eef8fd"/>
+    <g clip-path="url(#item-milk-clip)">
+      <g id="bottle-liquid">
+        <rect x="100" y="172" width="200" height="200" fill="#ffffff" stroke="none"/>
+        <path d="M100 172 H300" stroke-width="6" fill="none"/>
+        <rect x="100" y="262" width="200" height="40" fill="#4aa3e6" stroke-width="6"/>
+      </g>
+    </g>
+    <path d="M168 116 H232 V146 Q280 174 280 236 V330 Q280 360 250 360 H150 Q120 360 120 330 V236 Q120 174 168 146 Z" fill="none"/>
+    <rect x="158" y="92" width="84" height="32" rx="13" fill="#4aa3e6"/>
+    <path d="M142 214 V246 M142 318 V326" stroke="#e6ecf4" stroke-width="14" fill="none"/>
+  </g>
+</svg>

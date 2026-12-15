@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 110">
+  <!-- A falling liquid drop (pouring). Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Shown at 80x110 scene units. #fx-drop-fill: code sets fill to the liquid's colour. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path id="fx-drop-fill" d="M40 8 Q72 50 70 72 Q66 102 40 102 Q14 102 10 72 Q8 50 40 8 Z" fill="#3e7bfa"/>
+    <path d="M26 66 Q26 52 34 42" fill="none" stroke="#ffffff" stroke-width="8"/>
+  </g>
+</svg>

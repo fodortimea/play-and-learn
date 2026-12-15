@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Wooden spoon lying on the bench (a magnet doesn't pull it). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Rests on y 360. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="362" rx="166" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- handle -->
+    <rect x="34" y="304" width="200" height="40" rx="20" fill="#e7ac70"/>
+    <rect x="34" y="304" width="196" height="30" rx="15" fill="#f0c08a" stroke="none"/>
+    <rect x="34" y="304" width="200" height="40" rx="20" fill="none"/>
+    <!-- bowl -->
+    <ellipse cx="300" cy="300" rx="76" ry="58" fill="#e7ac70"/>
+    <ellipse cx="292" cy="292" rx="70" ry="52" fill="#f0c08a" stroke="none"/>
+    <ellipse cx="300" cy="300" rx="76" ry="58" fill="none"/>
+    <ellipse cx="304" cy="300" rx="48" ry="34" fill="#e7ac70" stroke="#d49660" stroke-width="6"/>
+    <path d="M60 318 H130" fill="none" stroke="#ffffff" stroke-width="8"/>
+    <path d="M250 268 Q262 254 282 250" fill="none" stroke="#ffffff" stroke-width="10"/>
+  </g>
+</svg>

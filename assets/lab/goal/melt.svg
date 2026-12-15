@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "melt": an ice cube, arrow, a thirsty drooping flower in its pot.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). #goal-flower: the droopy flower head. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ice cube -->
+    <rect x="28" y="114" width="108" height="112" rx="26" fill="#c4e2f7"/>
+    <rect x="28" y="114" width="98" height="102" rx="24" fill="#dff1ff" stroke="none"/>
+    <rect x="28" y="114" width="108" height="112" rx="26" fill="none"/>
+    <path d="M50 138 V180" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <path d="M74 134 H100" stroke="#ffffff" stroke-width="8" fill="none"/>
+
+    <path d="M154 170 H194 M174 150 L196 170 L174 190" fill="none" stroke-width="10"/>
+
+    <!-- droopy flower -->
+    <path d="M318 214 Q322 120 272 132" fill="none" stroke="#3cae6c" stroke-width="12"/>
+    <path d="M320 196 C334 200 352 214 356 236 C338 234 322 220 320 196 Z" fill="#3cae6c" stroke-width="6"/>
+    <g id="goal-flower" transform="translate(262 160) rotate(70)">
+      <g fill="#ffc83a">
+        <circle cx="0" cy="-26" r="18"/><circle cx="25" cy="-8" r="18"/><circle cx="16" cy="22" r="18"/>
+        <circle cx="-16" cy="22" r="18"/><circle cx="-25" cy="-8" r="18"/>
+      </g>
+      <circle cx="0" cy="0" r="16" fill="#f7821b"/>
+    </g>
+    <path d="M274 206 H362 L352 266 A10 10 0 0 1 342 274 H294 A10 10 0 0 1 284 266 Z" fill="#e8637a"/>
+  </g>
+</svg>

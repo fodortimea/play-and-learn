@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "orange": the painted orange pumpkin on a hay bale. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #reveal-move: the pumpkin (a small happy bounce; pivot at its base 600 488).
+       #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-orange-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-orange-clip)">
+      <rect width="1200" height="800" fill="#dff1ff" stroke="none"/>
+      <path d="M-10 590 Q300 556 620 576 Q920 594 1210 566 V810 H-10 Z" fill="#e0f6e8"/>
+      <g fill="#ffffff">
+        <path transform="translate(210 150)" d="M-66 45 Q-96 45 -93 18 Q-90 -9 -60 -9 Q-54 -45 -15 -48 Q18 -51 33 -24 Q51 -39 72 -27 Q96 -12 84 15 Q102 27 93 39 Q87 48 69 45 Z"/>
+        <path transform="translate(1000 130) scale(0.8)" d="M-66 45 Q-96 45 -93 18 Q-90 -9 -60 -9 Q-54 -45 -15 -48 Q18 -51 33 -24 Q51 -39 72 -27 Q96 -12 84 15 Q102 27 93 39 Q87 48 69 45 Z" stroke-width="10"/>
+      </g>
+    </g>
+
+    <!-- hay bale -->
+    <ellipse cx="600" cy="660" rx="230" ry="16" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="400" y="480" width="400" height="176" rx="44" fill="#e7ac70"/>
+    <rect x="400" y="480" width="384" height="160" rx="40" fill="#f0c08a" stroke="none"/>
+    <rect x="400" y="480" width="400" height="176" rx="44" fill="none"/>
+    <g fill="none" stroke="#d49660" stroke-width="6">
+      <path d="M440 528 h56 M560 518 h84 M700 536 h56 M452 590 h70 M600 584 h60 M708 604 h50 M520 626 h50"/>
+    </g>
+
+    <!-- the pumpkin -->
+    <g id="reveal-move">
+      <path d="M600 260 Q604 232 628 220" fill="none" stroke-width="34"/>
+      <path d="M600 260 Q604 232 628 220" fill="none" stroke="#3cae6c" stroke-width="18"/>
+      <path d="M612 246 Q640 226 656 244 Q666 258 652 264" fill="none" stroke="#3cae6c" stroke-width="8"/>
+      <path d="M598 270 C594 240 566 232 546 240 C556 262 576 274 598 270 Z" fill="#3cae6c"/>
+      <ellipse cx="536" cy="378" rx="76" ry="102" fill="#e36f12"/>
+      <ellipse cx="664" cy="378" rx="76" ry="102" fill="#e36f12"/>
+      <ellipse cx="600" cy="372" rx="72" ry="114" fill="#f7821b"/>
+      <path d="M560 330 Q562 296 584 278" fill="none" stroke="#ffffff" stroke-width="14"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M340 250 Q345 274 368 280 Q345 286 340 310 Q335 286 312 280 Q335 274 340 250 Z"/>
+    <path d="M870 220 Q874 238 892 242 Q874 246 870 264 Q866 246 848 242 Q866 238 870 220 Z"/>
+    <path d="M890 410 Q893 424 906 427 Q893 430 890 444 Q887 430 874 427 Q887 424 890 410 Z"/>
+  </g>
+</svg>

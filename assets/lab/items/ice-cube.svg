@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A big ice cube with a smaller one in front. Original art for play-and-learn (style: docs/spikes/lab-art/style.md,
+       same cube as the melt order). Stands on y 360. No ids. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="104" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="110" y="168" width="160" height="160" rx="38" fill="#c4e2f7"/>
+    <rect x="110" y="168" width="146" height="146" rx="34" fill="#dff1ff" stroke="none"/>
+    <rect x="110" y="168" width="160" height="160" rx="38" fill="none"/>
+    <path d="M140 200 V262" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <path d="M170 192 H214" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <rect x="222" y="262" width="96" height="96" rx="26" fill="#c4e2f7"/>
+    <rect x="222" y="262" width="86" height="86" rx="24" fill="#dff1ff" stroke="none"/>
+    <rect x="222" y="262" width="96" height="96" rx="26" fill="none"/>
+    <path d="M242 284 V316" stroke="#ffffff" stroke-width="10" fill="none"/>
+  </g>
+</svg>

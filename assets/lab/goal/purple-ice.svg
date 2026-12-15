@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "purple-ice": a purple ice lolly on a wooden stick, frosty streaks, two snowflakes. Original art for
+       play-and-learn (style: docs/spikes/lab-art/style.md). #goal-lolly: the lolly (small wobble, pivot at the stick end
+       200, 280). Clip id goal-purple-ice-clip. -->
+  <defs>
+    <clipPath id="goal-purple-ice-clip"><path d="M136 88 Q136 26 200 26 Q264 26 264 88 V188 Q264 210 242 210 H158 Q136 210 136 188 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g id="goal-lolly">
+      <rect x="186" y="180" width="28" height="100" rx="14" fill="#f0c08a"/>
+      <path d="M136 88 Q136 26 200 26 Q264 26 264 88 V188 Q264 210 242 210 H158 Q136 210 136 188 Z" fill="#7a3fb0"/>
+      <g clip-path="url(#goal-purple-ice-clip)"><path d="M136 88 Q136 26 200 26 Q264 26 264 88 V188 Q264 210 242 210 H158 Q136 210 136 188 Z" transform="translate(-12 -10)" fill="#8e4ec6" stroke="none"/></g>
+      <path d="M136 88 Q136 26 200 26 Q264 26 264 88 V188 Q264 210 242 210 H158 Q136 210 136 188 Z" fill="none"/>
+      <path d="M176 120 L200 106 M196 164 L220 150 M210 78 L230 66" stroke="#f0e4fc" stroke-width="8" fill="none"/>
+      <path d="M158 70 V120" stroke="#ffffff" stroke-width="10" fill="none"/>
+    </g>
+    <g fill="none" stroke="#4aa3e6" stroke-width="12">
+      <g transform="translate(74 110)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(326 170) scale(0.8)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+    </g>
+  </g>
+</svg>

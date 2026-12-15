@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "salt-egg": on the lab bench, the egg bobs at the top of the very salty water; the salt shaker stands beside.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Same glass as work/egg-glass.svg, at (200, 60).
+       #reveal-move: the egg (a slow bob, ±8 units up and down). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-salt-egg-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-salt-egg-glass-clip"><path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z"/></clipPath>
+    <clipPath id="reveal-salt-egg-shaker-clip"><rect x="134" y="162" width="132" height="198" rx="44"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-salt-egg-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- the glass -->
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="120" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-salt-egg-glass-clip)" stroke="none">
+        <rect x="280" y="230" width="240" height="340" fill="#c4e2f7"/>
+        <rect x="280" y="230" width="240" height="16" fill="#ffffff" opacity="0.3"/>
+      </g>
+      <g fill="#ffffff" stroke-width="5"><path d="M424 550 Q428 512 452 510 Q476 512 480 550 Z"/></g>
+      <g id="reveal-move">
+        <ellipse cx="400" cy="262" rx="50" ry="62" fill="#e7ac70"/>
+        <ellipse cx="394" cy="256" rx="42" ry="54" fill="#f0c08a" stroke="none"/>
+        <ellipse cx="400" cy="262" rx="50" ry="62" fill="none"/>
+        <path d="M374 230 Q378 216 390 210" stroke="#ffffff" stroke-width="10" fill="none"/>
+      </g>
+      <path d="M352 230 Q368 222 380 230 M420 232 Q436 224 452 232" stroke="#ffffff" stroke-width="6" fill="none"/>
+      <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="none"/>
+      <rect x="280" y="138" width="240" height="24" rx="12" fill="#ffffff"/>
+      <path d="M318 290 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+      <circle cx="320" cy="500" r="8" fill="#ffffff" stroke="none"/>
+    </g>
+
+    <!-- salt shaker -->
+    <g transform="translate(780 260)">
+      <ellipse cx="200" cy="364" rx="80" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <rect x="134" y="162" width="132" height="198" rx="44" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-salt-egg-shaker-clip)" stroke="none">
+        <rect x="120" y="236" width="160" height="130" fill="#ffffff"/>
+        <g fill="#e6ecf4"><circle cx="176" cy="276" r="5"/><circle cx="214" cy="262" r="5"/><circle cx="236" cy="300" r="5"/><circle cx="190" cy="318" r="5"/></g>
+      </g>
+      <path d="M134 236 H266" stroke-width="6" fill="none"/>
+      <rect x="134" y="162" width="132" height="198" rx="44" fill="none"/>
+      <path d="M156 196 V222" stroke="#ffffff" stroke-width="12" fill="none"/>
+      <path d="M138 172 Q138 104 200 100 Q262 104 262 172 Z" fill="#c9d1da"/>
+      <path d="M160 140 Q166 124 182 118" stroke="#ffffff" stroke-width="8" fill="none"/>
+      <g fill="#3b2f2c" stroke="none"><circle cx="200" cy="126" r="6"/><circle cx="222" cy="140" r="6"/><circle cx="178" cy="148" r="6"/><circle cx="234" cy="158" r="5"/></g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M380 180 Q385 204 408 210 Q385 216 380 240 Q375 216 352 210 Q375 204 380 180 Z"/>
+    <path d="M800 170 Q804 188 822 192 Q804 196 800 214 Q796 196 778 192 Q796 188 800 170 Z"/>
+    <path d="M330 470 Q333 484 346 487 Q333 490 330 504 Q327 490 314 487 Q327 484 330 470 Z"/>
+  </g>
+</svg>

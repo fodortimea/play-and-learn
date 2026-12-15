@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Red cabbage: a round purple cabbage with curled leaves and light veins. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. No ids. Clip id item-red-cabbage-clip. -->
+  <defs>
+    <clipPath id="item-red-cabbage-clip"><ellipse cx="200" cy="256" rx="112" ry="102"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="104" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <ellipse cx="200" cy="256" rx="112" ry="102" fill="#7a3fb0"/>
+    <ellipse cx="186" cy="242" rx="112" ry="102" fill="#8e4ec6" stroke="none" clip-path="url(#item-red-cabbage-clip)"/>
+    <g fill="none" stroke="#f0e4fc" stroke-width="6">
+      <path d="M200 338 V262"/><path d="M200 306 Q174 290 152 270"/><path d="M200 306 Q226 290 248 270"/>
+    </g>
+    <g fill="none" stroke-width="6">
+      <path d="M200 352 Q122 334 112 238"/>
+      <path d="M200 352 Q278 334 288 238"/>
+      <path d="M140 214 Q200 176 262 216"/>
+      <path d="M162 184 Q200 162 236 182"/>
+    </g>
+    <ellipse cx="200" cy="256" rx="112" ry="102" fill="none"/>
+    <path d="M118 214 Q128 190 152 176" stroke="#ffffff" stroke-width="10" fill="none"/>
+  </g>
+</svg>

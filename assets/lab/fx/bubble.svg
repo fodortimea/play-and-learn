@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <!-- A liquid bubble (style: white at opacity 0.75, no outline). Original art for play-and-learn.
+       Drawn for scene size 8-12 px wide (r 3-6); may rise and fade. -->
+  <circle id="fx-bubble" cx="20" cy="20" r="16" fill="#ffffff" opacity="0.75"/>
+</svg>

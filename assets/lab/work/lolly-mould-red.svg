@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the ice-lolly mould half full of red paint-juice (purple-ice step 1). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as lolly-mould.svg.
+       #work-liquid: red, half full (translateY 130; 0 = full). #work-frost (hidden). Clip id work-lolly-mould-red-clip. -->
+  <defs>
+    <clipPath id="work-lolly-mould-red-clip"><path d="M224 230 H376 V430 Q376 516 300 516 Q224 516 224 430 Z M424 230 H576 V430 Q576 516 500 516 Q424 516 424 430 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="250" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="164" y="520" width="472" height="40" rx="20" fill="#f0c08a"/>
+    <rect x="196" y="230" width="26" height="296" rx="13" fill="#e8637a"/>
+    <rect x="578" y="230" width="26" height="296" rx="13" fill="#e8637a"/>
+    <path d="M224 230 H376 V430 Q376 516 300 516 Q224 516 224 430 Z M424 230 H576 V430 Q576 516 500 516 Q424 516 424 430 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-lolly-mould-red-clip)" stroke="none">
+      <g id="work-liquid" fill="#e5484d" transform="translate(0 130)"><rect x="210" y="260" width="380" height="270"/><rect x="210" y="260" width="380" height="16" fill="#ffffff" opacity="0.3"/></g>
+    </g>
+    <path d="M224 230 H376 V430 Q376 516 300 516 Q224 516 224 430 Z M424 230 H576 V430 Q576 516 500 516 Q424 516 424 430 Z" fill="none"/>
+    <path d="M248 270 V420 M448 270 V420" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <rect x="190" y="210" width="420" height="34" rx="17" fill="#e8637a"/>
+    <path d="M214 222 H260" stroke="#ffffff" stroke-width="8" fill="none"/>
+    <g id="work-frost" opacity="0" fill="none" stroke="#4aa3e6" stroke-width="12">
+      <g transform="translate(130 260)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(674 230) scale(0.8)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(668 420) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+    </g>
+  </g>
+</svg>

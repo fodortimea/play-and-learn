@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the layer jar with amber honey on the bottom (rainbow-jar step 1). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as layer-jar.svg.
+       #work-honey: the honey, top y 460 (may rise from translateY 100). Clip id work-layer-jar-honey-clip. -->
+  <defs>
+    <clipPath id="work-layer-jar-honey-clip"><path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="140" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-layer-jar-honey-clip)" stroke="none">
+      <g id="work-honey"><rect x="280" y="460" width="240" height="110" fill="#e59a00"/><rect x="280" y="460" width="240" height="16" fill="#ffffff" opacity="0.3"/></g>
+    </g>
+    <path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z" fill="none"/>
+    <rect x="278" y="146" width="244" height="28" rx="14" fill="#ffffff"/>
+    <path d="M318 200 V500" stroke="#ffffff" stroke-width="16" fill="none"/>
+  </g>
+</svg>

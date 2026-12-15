@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "walking-water": the three glasses on the bench, joined by two paper-towel bridges; the water walked from
+       the red and the blue glass into the middle one and made it purple. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Same glasses as work/three-glasses-purple.svg, at (200, 60).
+       #reveal-move: the purple water in the middle glass (rise slowly: translateY 80 to 0, it is clipped).
+       #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-walking-water-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-walking-water-clip-1"><path d="M105 300 H275 L266 520 Q264 556 230 556 H150 Q116 556 114 520 Z"/></clipPath>
+    <clipPath id="reveal-walking-water-clip-2"><path d="M315 300 H485 L476 520 Q474 556 440 556 H360 Q326 556 324 520 Z"/></clipPath>
+    <clipPath id="reveal-walking-water-clip-3"><path d="M525 300 H695 L686 520 Q684 556 650 556 H570 Q536 556 534 520 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-walking-water-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="320" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M105 300 H275 L266 520 Q264 556 230 556 H150 Q116 556 114 520 Z M315 300 H485 L476 520 Q474 556 440 556 H360 Q326 556 324 520 Z M525 300 H695 L686 520 Q684 556 650 556 H570 Q536 556 534 520 Z" fill="#eef8fd"/>
+      <g stroke="none">
+        <g clip-path="url(#reveal-walking-water-clip-1)"><rect x="96" y="420" width="190" height="150" fill="#e5484d"/><rect x="96" y="420" width="190" height="16" fill="#ffffff" opacity="0.3"/></g>
+        <g clip-path="url(#reveal-walking-water-clip-2)"><g id="reveal-move"><rect x="306" y="440" width="190" height="130" fill="#8e4ec6"/><rect x="306" y="440" width="190" height="16" fill="#ffffff" opacity="0.3"/></g></g>
+        <g clip-path="url(#reveal-walking-water-clip-3)"><rect x="516" y="420" width="190" height="150" fill="#3e7bfa"/><rect x="516" y="420" width="190" height="16" fill="#ffffff" opacity="0.3"/></g>
+      </g>
+      <g fill="none">
+        <path d="M214 506 V330 Q214 228 295 228 Q376 228 376 330 V506 M424 506 V330 Q424 228 505 228 Q586 228 586 330 V506" stroke-width="40"/>
+        <path d="M214 506 V330 Q214 228 295 228 Q376 228 376 330 V506 M424 506 V330 Q424 228 505 228 Q586 228 586 330 V506" stroke="#ffffff" stroke-width="24"/>
+        <path d="M214 506 V292" stroke="#e5484d" stroke-width="24"/>
+        <path d="M376 506 V292 M424 506 V292" stroke="#8e4ec6" stroke-width="24"/>
+        <path d="M586 506 V292" stroke="#3e7bfa" stroke-width="24"/>
+      </g>
+      <path d="M105 300 H275 L266 520 Q264 556 230 556 H150 Q116 556 114 520 Z M315 300 H485 L476 520 Q474 556 440 556 H360 Q326 556 324 520 Z M525 300 H695 L686 520 Q684 556 650 556 H570 Q536 556 534 520 Z" fill="none"/>
+      <rect x="96" y="288" width="188" height="24" rx="12" fill="#ffffff"/>
+      <rect x="306" y="288" width="188" height="24" rx="12" fill="#ffffff"/>
+      <rect x="516" y="288" width="188" height="24" rx="12" fill="#ffffff"/>
+      <path d="M132 334 V496 M342 334 V496 M552 334 V496" stroke="#ffffff" stroke-width="12" fill="none"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M600 130 Q605 154 628 160 Q605 166 600 190 Q595 166 572 160 Q595 154 600 130 Z"/>
+    <path d="M220 200 Q224 218 242 222 Q224 226 220 244 Q216 226 198 222 Q216 218 220 200 Z"/>
+    <path d="M980 210 Q983 224 996 227 Q983 230 980 244 Q977 230 964 227 Q977 224 980 210 Z"/>
+  </g>
+</svg>

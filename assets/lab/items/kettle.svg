@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A round red kettle with a wooden handle (it makes steam on the burner). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. #kettle-lid: the lid (may rattle a little). Clip id item-kettle-clip. -->
+  <defs>
+    <clipPath id="item-kettle-clip"><path d="M112 336 Q104 222 200 216 Q296 222 288 336 Q286 360 262 360 H138 Q114 360 112 336 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="100" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M148 226 Q148 136 200 136 Q252 136 252 226" stroke-width="34" fill="none"/>
+    <path d="M148 226 Q148 136 200 136 Q252 136 252 226" stroke="#f0c08a" stroke-width="18" fill="none"/>
+    <path d="M124 296 Q84 286 68 240 L90 230 Q104 262 128 264 Z" fill="#e5484d"/>
+    <path d="M112 336 Q104 222 200 216 Q296 222 288 336 Q286 360 262 360 H138 Q114 360 112 336 Z" fill="#cc3a40" stroke="none"/>
+    <g clip-path="url(#item-kettle-clip)" stroke="none">
+      <path d="M112 336 Q104 222 200 216 Q296 222 288 336 Q286 360 262 360 H138 Q114 360 112 336 Z" transform="translate(-14 -12)" fill="#e5484d"/>
+    </g>
+    <path d="M112 336 Q104 222 200 216 Q296 222 288 336 Q286 360 262 360 H138 Q114 360 112 336 Z" fill="none"/>
+    <path d="M136 262 Q140 244 154 236" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <g id="kettle-lid">
+      <ellipse cx="200" cy="218" rx="58" ry="14" fill="#e5484d"/>
+      <ellipse cx="200" cy="200" rx="16" ry="12" fill="#f0c08a"/>
+    </g>
+  </g>
+</svg>

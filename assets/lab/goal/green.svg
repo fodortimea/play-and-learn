@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "green": a white frog, arrow, the green goal drop. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-fill: the white body parts. #goal-drop: the goal colour. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(112 168)">
+      <g id="goal-fill" fill="#ffffff">
+        <ellipse cx="-62" cy="52" rx="30" ry="22"/>
+        <ellipse cx="62" cy="52" rx="30" ry="22"/>
+        <ellipse cx="0" cy="34" rx="62" ry="48"/>
+        <circle cx="-42" cy="-60" r="26"/>
+        <circle cx="42" cy="-60" r="26"/>
+        <ellipse cx="0" cy="-18" rx="80" ry="50"/>
+        <ellipse cx="-30" cy="78" rx="22" ry="11"/>
+        <ellipse cx="30" cy="78" rx="22" ry="11"/>
+      </g>
+      <g stroke="none" fill="#3b2f2c">
+        <ellipse cx="-42" cy="-58" rx="12" ry="14"/><ellipse cx="42" cy="-58" rx="12" ry="14"/>
+      </g>
+      <g stroke="none" fill="#ffffff">
+        <circle cx="-46" cy="-63" r="5"/><circle cx="38" cy="-63" r="5"/>
+      </g>
+      <path d="M-30 -10 Q0 12 30 -10" fill="none" stroke-width="6"/>
+    </g>
+    <path d="M224 160 H270 M250 140 L272 160 L250 180" fill="none" stroke-width="10"/>
+    <g id="goal-drop" transform="translate(338 168)">
+      <path d="M0 -62 Q42 -10 40 16 Q36 52 0 52 Q-36 52 -40 16 Q-42 -10 0 -62 Z" fill="#2fa66b"/>
+      <path d="M-20 4 Q-20 -12 -8 -26" fill="none" stroke="#ffffff" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

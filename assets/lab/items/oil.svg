@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A tall glass bottle of golden cooking oil with a cork. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. #bottle-liquid: the oil (translateY 0 to 150 to pour;
+       it is clipped). Clip id item-oil-clip. -->
+  <defs>
+    <clipPath id="item-oil-clip"><path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="80" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z" fill="#eef8fd"/>
+    <g clip-path="url(#item-oil-clip)" stroke="none">
+      <g id="bottle-liquid" fill="#f7c21b">
+        <rect x="120" y="200" width="160" height="170"/>
+        <rect x="120" y="200" width="160" height="14" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z" fill="none"/>
+    <rect x="174" y="76" width="52" height="34" rx="12" fill="#f0c08a"/>
+    <path d="M158 236 V318" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <path d="M190 124 V150" stroke="#ffffff" stroke-width="8" fill="none"/>
+  </g>
+</svg>

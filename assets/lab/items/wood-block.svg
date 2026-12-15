@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Wooden block (makes a shadow in the sunbeam). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(-10 0)">
+    <ellipse cx="216" cy="362" rx="118" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- side (shade) and top -->
+    <path d="M270 206 L310 164 V312 L270 354 Z" fill="#e7ac70"/>
+    <path d="M114 200 L156 158 H310 L270 200 Z" fill="#f0c08a"/>
+    <!-- front -->
+    <rect x="110" y="198" width="162" height="160" rx="22" fill="#f0c08a"/>
+    <g fill="none" stroke="#d49660" stroke-width="5">
+      <path d="M140 240 Q190 226 242 242"/>
+      <path d="M140 316 Q196 300 244 320"/>
+      <ellipse cx="192" cy="278" rx="22" ry="12"/>
+      <path d="M192 174 Q232 166 270 172"/>
+    </g>
+    <path d="M130 226 V258" fill="none" stroke="#ffffff" stroke-width="10"/>
+  </g>
+</svg>

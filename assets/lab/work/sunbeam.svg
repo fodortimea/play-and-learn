@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a sunbeam from the left falls on a little wooden stand. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stand on y 560.
+       Stand point: (300, 406) = where the chosen item's baseline centre goes (item drawn about 0.6 scale).
+       #sunbeam: the light (fade in). #sunbeam-sun: the sun at the left edge (slow turn/scale, never flashing).
+       Overlays in the same 800x600 frame: rainbow-wall.svg (prism), shadow-wall.svg (wood block). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path id="sunbeam" d="M0 142 L300 262 Q318 270 318 290 V370 Q318 392 296 388 L0 300 Z" fill="#fff0b8" stroke="none"/>
+    <ellipse cx="300" cy="564" rx="120" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- stand -->
+    <rect x="272" y="426" width="56" height="110" rx="14" fill="#f0c08a"/>
+    <rect x="222" y="524" width="156" height="36" rx="16" fill="#e7ac70"/>
+    <rect x="206" y="406" width="188" height="28" rx="14" fill="#e7ac70"/>
+    <path d="M286 450 V506" stroke="#ffffff" stroke-width="8" fill="none"/>
+    <!-- the sun, peeking in from the left -->
+    <g id="sunbeam-sun">
+      <g fill="none">
+        <path d="M70 130 L84 118 M96 222 H114 M70 314 L84 326" stroke-width="22"/>
+        <path d="M70 130 L84 118 M96 222 H114 M70 314 L84 326" stroke="#ffc83a" stroke-width="8"/>
+      </g>
+      <circle cx="0" cy="222" r="72" fill="#ffc83a"/>
+    </g>
+  </g>
+</svg>

@@ -14,6 +14,7 @@ cat > "$LEDGER_FILE" <<'EOF'
 | M0-T2 | Voice | implementer | `lang/hu.json`, `tools/` | — | 1 | todo | | |
 | M0-U1 | TV check | user | — | T1 | 3 | todo | | |
 | D-T0 | Art | skeleton-artist | `assets/dino/` | — | 1 | dispatched | | |
+| L-S1 | Lab art sample | illustrator | `docs/spikes/lab-art/` | — | 1 | dispatched | | |
 EOF
 
 PASS=0; FAILN=0
@@ -73,6 +74,12 @@ expect "art: unowned lang file"           deny  guard-edit.sh "$(edit lang/hu.js
 expect "art: harness file"                deny  guard-edit.sh "$(edit .claude/agents/skeleton-artist.md skeleton-artist)"
 expect "art: skill file"                  deny  guard-edit.sh "$(edit .claude/skills/skeleton-art/SKILL.md skeleton-artist)"
 expect "art: commit"                      deny  guard-bash.sh "$(bashcmd 'git commit -m x' skeleton-artist)"
+# guard-edit: illustrator (same rules as the implementer)
+expect "illus: owned spike file"          allow guard-edit.sh "$(edit docs/spikes/lab-art/mascots.svg illustrator)"
+expect "illus: unowned asset"             deny  guard-edit.sh "$(edit assets/lab/jar.svg illustrator)"
+expect "illus: unowned docs file"         deny  guard-edit.sh "$(edit docs/PLAN.md illustrator)"
+expect "illus: harness file"              deny  guard-edit.sh "$(edit .claude/agents/illustrator.md illustrator)"
+expect "illus: commit"                    deny  guard-bash.sh "$(bashcmd 'git commit -m x' illustrator)"
 expect "other agent: product file"        deny  guard-edit.sh "$(edit assets/dino/trex-skeleton.svg general-purpose)"
 expect "coord: ../ traversal to product"  deny  guard-edit.sh "$(edit docs/../index.html)"
 # guard-edit: others

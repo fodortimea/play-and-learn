@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a red dog bowl with frozen water (an ice slab with two lumps), standing on the burner.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       Same geometry as dog-bowl-water.svg (melt: crossfade to it).
+       #work-ice: the ice (may shrink a little before the crossfade). #work-flame (hidden): burner flames (low, calm).
+       #work-frost (hidden): snowflakes (the freezer discovery: it stays ice). -->
+  <defs>
+    <clipPath id="work-dog-bowl-clip"><ellipse cx="400" cy="352" rx="128" ry="26"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- burner stand (same in every heated work file) -->
+    <ellipse cx="400" cy="564" rx="170" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="250" y="512" width="300" height="48" rx="22" fill="#e8637a"/>
+    <rect x="352" y="498" width="96" height="22" rx="11" fill="#fff9ee"/>
+    <g id="work-flame" opacity="0" stroke-width="12">
+      <g transform="translate(346 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      <g transform="translate(400 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      <g transform="translate(454 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+    </g>
+    <rect x="282" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+    <rect x="490" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+    <rect x="256" y="440" width="288" height="20" rx="10" fill="#fff9ee"/>
+
+    <!-- bowl: wider at the bottom, like a pet bowl -->
+    <path d="M250 352 L226 412 Q218 440 252 440 H548 Q582 440 574 412 L550 352 Z" fill="#cc3a40"/>
+    <path d="M250 352 L230 404 Q226 420 248 420 H520 Q540 420 534 404 L516 352 Z" fill="#e5484d" stroke="none"/>
+    <path d="M250 352 L226 412 Q218 440 252 440 H548 Q582 440 574 412 L550 352 Z" fill="none"/>
+    <path d="M262 384 L254 406" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <ellipse cx="400" cy="352" rx="150" ry="34" fill="#e5484d"/>
+    <ellipse cx="400" cy="352" rx="128" ry="26" fill="#cc3a40" stroke-width="6"/>
+    <!-- the ice -->
+    <g id="work-ice" stroke-width="6">
+      <g clip-path="url(#work-dog-bowl-clip)"><ellipse cx="400" cy="358" rx="130" ry="26" fill="#dff1ff" stroke="none"/></g>
+      <rect x="318" y="300" width="84" height="66" rx="22" fill="#c4e2f7"/>
+      <rect x="318" y="300" width="76" height="58" rx="20" fill="#dff1ff" stroke="none"/>
+      <rect x="318" y="300" width="84" height="66" rx="22" fill="none"/>
+      <rect x="404" y="318" width="70" height="52" rx="20" fill="#c4e2f7"/>
+      <rect x="404" y="318" width="62" height="45" rx="18" fill="#dff1ff" stroke="none"/>
+      <rect x="404" y="318" width="70" height="52" rx="20" fill="none"/>
+      <path d="M336 318 V340 M418 334 V348" stroke="#ffffff" stroke-width="9" fill="none"/>
+      <path d="M296 356 Q310 350 326 352 M486 356 Q500 352 510 356" stroke="#ffffff" stroke-width="6" fill="none"/>
+    </g>
+
+    <g id="work-frost" opacity="0" fill="none" stroke="#4aa3e6" stroke-width="12">
+      <g transform="translate(200 270)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(600 240) scale(0.8)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(400 210) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+    </g>
+  </g>
+</svg>

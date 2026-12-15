@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a white button mould (four round cups) filled with water, on a plain wooden mat on the bench
+       (no burner: the right choice here is the freezer). Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Stands on y 560. Same geometry as button-mould-ice.svg (freeze: crossfade to it).
+       #work-water: the water in the four cups.
+       #work-steam (hidden): a small steam puff (the burner discovery: the water just gets warm). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="240" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- wooden mat -->
+    <rect x="164" y="520" width="472" height="40" rx="20" fill="#f0c08a"/>
+    <path d="M200 540 H600" stroke="#d49660" stroke-width="6" fill="none"/>
+
+    <g transform="translate(0 84)">
+      <!-- the mould: a front side and a top face with four cups -->
+      <path d="M196 380 V404 Q196 440 236 440 H564 Q604 440 604 404 V380 Z" fill="#e6ecf4"/>
+      <rect x="196" y="326" width="408" height="96" rx="44" fill="#ffffff"/>
+      <g fill="#e6ecf4" stroke-width="6">
+        <ellipse cx="268" cy="374" rx="40" ry="26"/><ellipse cx="356" cy="374" rx="40" ry="26"/>
+        <ellipse cx="444" cy="374" rx="40" ry="26"/><ellipse cx="532" cy="374" rx="40" ry="26"/>
+      </g>
+      <g id="work-water" fill="#c4e2f7" stroke="none">
+        <ellipse cx="268" cy="378" rx="34" ry="20"/><ellipse cx="356" cy="378" rx="34" ry="20"/>
+        <ellipse cx="444" cy="378" rx="34" ry="20"/><ellipse cx="532" cy="378" rx="34" ry="20"/>
+        <g fill="none" stroke="#ffffff" stroke-width="6">
+          <path d="M250 372 Q262 366 276 368"/><path d="M338 372 Q350 366 364 368"/>
+          <path d="M426 372 Q438 366 452 368"/><path d="M514 372 Q526 366 540 368"/>
+        </g>
+      </g>
+
+      <g id="work-steam" opacity="0" stroke-width="11">
+        <g transform="translate(330 180) scale(0.6)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/><path d="M44 104 Q50 84 70 78" fill="none" stroke="#e6ecf4" stroke-width="14"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

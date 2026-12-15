@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "balloon": a bottle with a flat, floppy balloon, arrow, the same bottle with the balloon standing up round.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). #goal-balloon: the round balloon
+       (may wobble ±4 deg around the neck 310 150). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- before -->
+    <path d="M70 160 H104 V184 Q104 194 114 200 Q142 216 142 248 V264 Q142 282 124 282 H50 Q32 282 32 264 V248 Q32 216 60 200 Q70 194 70 184 Z" fill="#eef8fd"/>
+    <path d="M48 238 V262" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <path d="M76 158 Q70 136 50 132 Q24 130 20 154 Q18 178 34 188 Q48 194 58 182 Q68 170 76 166 Z" fill="#e5484d" stroke-width="7"/>
+    <rect x="64" y="150" width="46" height="20" rx="8" fill="#e5484d" stroke-width="7"/>
+
+    <path d="M162 210 H200 M180 190 L202 210 L180 230" fill="none" stroke-width="10"/>
+
+    <!-- after -->
+    <path d="M292 160 H328 V184 Q328 194 338 200 Q366 216 366 248 V264 Q366 282 348 282 H272 Q254 282 254 264 V248 Q254 216 282 200 Q292 194 292 184 Z" fill="#eef8fd"/>
+    <path d="M270 238 V262" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <g id="goal-balloon">
+      <path d="M298 154 Q300 140 306 138 H314 Q320 140 322 154 Z" fill="#e5484d" stroke-width="7"/>
+      <ellipse cx="310" cy="82" rx="58" ry="64" fill="#e5484d"/>
+      <path d="M276 64 Q282 42 302 34" stroke="#ffffff" stroke-width="10" fill="none"/>
+      <rect x="286" y="150" width="48" height="20" rx="8" fill="#e5484d" stroke-width="7"/>
+    </g>
+  </g>
+</svg>

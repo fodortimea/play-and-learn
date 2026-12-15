@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: an empty glass bottle with a flat, floppy red balloon over its neck. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       Same bottle as bottle-balloon-full.svg (hot-water bowl, balloon filled) and bottle-balloon-shrunk.svg
+       (ice-water bowl, balloon pulled into the neck): crossfade. #work-balloon: the flat balloon (may wobble
+       around the neck top 400 244). Clip id work-bottle-balloon-clip. -->
+  <defs>
+    <clipPath id="work-bottle-balloon-clip"><path d="M372 256 H428 V300 Q428 316 446 326 Q494 352 494 404 V520 Q494 556 458 556 H342 Q306 556 306 520 V404 Q306 352 354 326 Q372 316 372 300 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="110" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- bottle -->
+    <path d="M372 256 H428 V300 Q428 316 446 326 Q494 352 494 404 V520 Q494 556 458 556 H342 Q306 556 306 520 V404 Q306 352 354 326 Q372 316 372 300 Z" fill="#eef8fd"/>
+    <path d="M330 396 V500" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="330" cy="526" r="8" fill="#ffffff" stroke="none"/>
+    <!-- flat balloon -->
+    <g id="work-balloon">
+      <path d="M386 252 Q376 212 338 204 Q288 198 278 248 Q272 298 302 318 Q330 332 352 312 Q370 290 384 266 Z" fill="#e5484d"/>
+      <path d="M302 244 Q308 226 326 222" stroke="#ffffff" stroke-width="10" fill="none"/>
+      <path d="M318 280 Q334 268 352 274" stroke="#cc3a40" stroke-width="6" fill="none"/>
+      <rect x="364" y="240" width="72" height="30" rx="12" fill="#e5484d"/>
+    </g>
+  </g>
+</svg>

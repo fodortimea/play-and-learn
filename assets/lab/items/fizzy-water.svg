@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Fizzy water: a water bottle with a sky-blue cap, full of bubbles, bubbles popping out over the cap.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360. Same bottle as
+       still-water.svg (no bubbles, green cap). #bottle-liquid: the water with its bubbles (translateY 0 to 150 to pour;
+       clipped). #bottle-fizz: the bubbles over the cap (may rise and fade, loop). Clip id item-fizzy-water-clip. -->
+  <defs>
+    <clipPath id="item-fizzy-water-clip"><path d="M178 110 H222 V138 Q262 154 262 198 V330 Q262 360 232 360 H168 Q138 360 138 330 V198 Q138 154 178 138 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="80" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M178 110 H222 V138 Q262 154 262 198 V330 Q262 360 232 360 H168 Q138 360 138 330 V198 Q138 154 178 138 Z" fill="#eef8fd"/>
+    <g clip-path="url(#item-fizzy-water-clip)" stroke="none">
+      <g id="bottle-liquid">
+        <rect x="120" y="176" width="160" height="190" fill="#c4e2f7"/>
+        <rect x="120" y="176" width="160" height="14" fill="#ffffff" opacity="0.3"/>
+        <g fill="#ffffff" opacity="0.75">
+          <circle cx="186" cy="214" r="6"/><circle cx="226" cy="232" r="5"/><circle cx="204" cy="286" r="6"/><circle cx="240" cy="300" r="4"/>
+          <circle cx="178" cy="318" r="5"/><circle cx="222" cy="336" r="6"/><circle cx="196" cy="246" r="4"/><circle cx="238" cy="262" r="5"/>
+        </g>
+      </g>
+    </g>
+    <path d="M178 110 H222 V138 Q262 154 262 198 V330 Q262 360 232 360 H168 Q138 360 138 330 V198 Q138 154 178 138 Z" fill="none"/>
+    <path d="M140 266 H260" stroke-width="6" fill="none"/>
+    <rect x="170" y="84" width="60" height="36" rx="12" fill="#4aa3e6"/>
+    <path d="M160 206 V246 M160 284 V320" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <g id="bottle-fizz" fill="#ffffff" stroke-width="5">
+      <circle cx="252" cy="88" r="10"/><circle cx="270" cy="56" r="7"/><circle cx="238" cy="52" r="6"/><circle cx="150" cy="72" r="7"/>
+    </g>
+  </g>
+</svg>

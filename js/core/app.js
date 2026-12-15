@@ -20,6 +20,7 @@ import * as screens from './screens.js';
 import * as update from './update.js';
 import '../games/demo.js';
 import '../games/dino.js';
+import '../games/lab.js';
 
 const MIN_LOADING_MS = 500;
 

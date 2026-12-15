@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "rainbow": sunlight through the prism paints a big rainbow across the lab wall. Original art for
+       play-and-learn (style: docs/spikes/lab-art/style.md). Light has no outline.
+       #reveal-move: the rainbow (fade/grow in; it starts at the prism). The free wall at the lower right
+       (x 640-1120, y 430-620) leaves room for the kitten. #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-rainbow-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-rainbow-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+
+      <!-- the rainbow on the wall -->
+      <g id="reveal-move" fill="none" stroke-linecap="butt">
+        <path d="M393 640 A367 367 0 0 1 1127 640" stroke="#e5484d" stroke-width="27"/>
+        <path d="M419 640 A341 341 0 0 1 1101 640" stroke="#f7821b" stroke-width="27"/>
+        <path d="M445 640 A315 315 0 0 1 1075 640" stroke="#f7c21b" stroke-width="27"/>
+        <path d="M471 640 A289 289 0 0 1 1049 640" stroke="#3cae6c" stroke-width="27"/>
+        <path d="M497 640 A263 263 0 0 1 1023 640" stroke="#3e7bfa" stroke-width="27"/>
+        <path d="M523 640 A237 237 0 0 1 997 640" stroke="#8e4ec6" stroke-width="27"/>
+      </g>
+
+      <!-- sunbeam from the left -->
+      <path d="M-10 300 L280 404 L300 470 L-10 450 Z" fill="#fff0b8" stroke="none"/>
+      <g fill="none">
+        <path d="M84 268 L98 256 M110 370 H128 M84 470 L98 482" stroke-width="22"/>
+        <path d="M84 268 L98 256 M110 370 H128 M84 470 L98 482" stroke="#ffc83a" stroke-width="8"/>
+      </g>
+      <circle cx="10" cy="370" r="76" fill="#ffc83a"/>
+
+      <!-- bench -->
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- stand with the prism -->
+    <ellipse cx="290" cy="648" rx="96" ry="10" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="264" y="512" width="52" height="100" rx="14" fill="#f0c08a"/>
+    <rect x="218" y="604" width="144" height="36" rx="16" fill="#e7ac70"/>
+    <rect x="200" y="486" width="180" height="28" rx="14" fill="#e7ac70"/>
+    <path d="M276 334 Q280 320 296 316 L316 312 Q326 312 330 320 L382 450 Q386 462 374 466 L336 486 Z" fill="#dff1ff"/>
+    <path d="M272 340 Q282 318 292 340 L338 462 Q346 486 322 486 H238 Q214 486 222 462 Z" fill="#eef8fd"/>
+    <path d="M268 380 L246 440" fill="none" stroke="#ffffff" stroke-width="12"/>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M500 140 Q505 164 528 170 Q505 176 500 200 Q495 176 472 170 Q495 164 500 140 Z"/>
+    <path d="M1100 160 Q1104 178 1122 182 Q1104 186 1100 204 Q1096 186 1078 182 Q1096 178 1100 160 Z"/>
+    <path d="M760 380 Q763 394 776 397 Q763 400 760 414 Q757 400 744 397 Q757 394 760 380 Z"/>
+  </g>
+</svg>

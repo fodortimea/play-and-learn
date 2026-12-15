@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A glass jug of red water. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Stands on y 360. Same jug as water.svg, blue-water.svg and coloured-water.svg; only the water colour differs.
+       #jug-water: the water (lower it to pour, translateY 0 to 120; it is clipped). Clip id item-red-water-clip. -->
+  <defs>
+    <clipPath id="item-red-water-clip"><path d="M136 150 H264 L274 330 Q276 360 246 360 H154 Q124 360 126 330 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="96" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M264 188 Q302 192 302 246 Q300 296 270 300" stroke-width="32" fill="none"/>
+    <path d="M264 188 Q302 192 302 246 Q300 296 270 300" stroke="#eef8fd" stroke-width="16" fill="none"/>
+    <path d="M136 150 H264 L274 330 Q276 360 246 360 H154 Q124 360 126 330 Z" fill="#eef8fd"/>
+    <g clip-path="url(#item-red-water-clip)" stroke="none">
+      <g id="jug-water" fill="#e5484d">
+        <rect x="110" y="206" width="180" height="160"/>
+        <rect x="110" y="206" width="180" height="14" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <path d="M136 150 H264 L274 330 Q276 360 246 360 H154 Q124 360 126 330 Z" fill="none"/>
+    <path d="M150 142 Q118 136 100 120 Q128 112 154 130" fill="#ffffff"/>
+    <rect x="130" y="138" width="140" height="22" rx="11" fill="#ffffff"/>
+    <path d="M158 182 V300" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <circle cx="158" cy="326" r="7" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "chocolate": a shiny chocolate heart on a white plate on the lab bench. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #reveal-move: the heart (a small happy bounce, pivot at its base 600 594).
+       #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-chocolate-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-chocolate-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <ellipse cx="600" cy="628" rx="300" ry="14" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M320 596 Q330 626 420 628 H780 Q870 626 880 596 Z" fill="#e6ecf4"/>
+    <ellipse cx="600" cy="594" rx="282" ry="50" fill="#ffffff"/>
+    <ellipse cx="600" cy="594" rx="200" ry="30" fill="none" stroke="#e6ecf4" stroke-width="8"/>
+    <g id="reveal-move">
+      <g transform="translate(0 22)">
+        <path d="M600 556.8 C582 545.6 450 475.6 450 408.4 C450 358 507 335.6 552 349.6 C576 358 591 372 600 388.8 C609 372 624 358 648 349.6 C693 335.6 750 358 750 408.4 C750 475.6 618 545.6 600 556.8 Z" fill="#6f4630"/>
+      </g>
+      <path d="M600 556.8 C582 545.6 450 475.6 450 408.4 C450 358 507 335.6 552 349.6 C576 358 591 372 600 388.8 C609 372 624 358 648 349.6 C693 335.6 750 358 750 408.4 C750 475.6 618 545.6 600 556.8 Z" fill="#8a5a3c"/>
+      <path d="M484 410 Q486 378 516 368" stroke="#ffffff" stroke-width="14" fill="none"/>
+      <path d="M690 380 Q712 386 722 404" stroke="#ffffff" stroke-width="9" fill="none"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M380 220 Q385 244 408 250 Q385 256 380 280 Q375 256 352 250 Q375 244 380 220 Z"/>
+    <path d="M820 230 Q824 248 842 252 Q824 256 820 274 Q816 256 798 252 Q816 248 820 230 Z"/>
+    <path d="M860 450 Q863 464 876 467 Q863 470 860 484 Q857 470 844 467 Q857 464 860 450 Z"/>
+  </g>
+</svg>

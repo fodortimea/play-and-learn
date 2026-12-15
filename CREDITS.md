@@ -82,6 +82,14 @@ Skeleton art is made by the scripts in `tools/skeleton/` from licensed reference
 | `assets/dino/photos/smilodon.webp` | https://commons.wikimedia.org/wiki/File:Smilodon_fatalis_skeleton_(white_background).jpg | Momotarou2012 | CC BY-SA 3.0 | resized to 1600 px, WebP; ShareAlike applies |
 | `assets/dino/previews/smilodon.png` | check sheet made by `tools/skeleton/sheet.py` (not loaded by the game) | project author, showing the reference and photo credited above | CC BY-SA 4.0 and CC BY-SA 3.0 | developer preview only |
 
+## assets/lab/ (Magic Laboratory art)
+
+Own work: original, hand-drawn SVG made for play-and-learn (no third-party art, no tracing). Style: `docs/spikes/lab-art/style.md`. The PNGs in `assets/lab/previews/` are check sheets rendered from these SVGs and are never loaded by the game.
+
+| File | Source | Author | License | Changes |
+|---|---|---|---|---|
+| `assets/lab/` | original work for play-and-learn | project author | CC0 | none |
+
 ## assets/voice/
 
 Not third-party. The Hungarian voice clips are generated from `lang/hu.json` with macOS `say` (voice Tünde) by `tools/make-voice.sh`.

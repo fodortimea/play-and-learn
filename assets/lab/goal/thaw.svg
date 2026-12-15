@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "thaw": a puppy sitting by its red bowl, the water in it frozen to ice. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-dog: the puppy (may tilt its head a little, pivot 120 196).
+       #goal-ice: the ice in the bowl. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g id="goal-dog">
+      <path d="M170 250 Q206 240 200 206" fill="none" stroke-width="22"/>
+      <path d="M170 250 Q206 240 200 206" fill="none" stroke="#f0c08a" stroke-width="8"/>
+      <ellipse cx="120" cy="236" rx="58" ry="50" fill="#f0c08a"/>
+      <ellipse cx="120" cy="250" rx="30" ry="28" fill="#fff1dc" stroke="none"/>
+      <ellipse cx="98" cy="282" rx="20" ry="11" fill="#fff1dc"/><ellipse cx="142" cy="282" rx="20" ry="11" fill="#fff1dc"/>
+      <circle cx="120" cy="138" r="56" fill="#f0c08a"/>
+      <ellipse cx="68" cy="140" rx="18" ry="36" transform="rotate(18 68 140)" fill="#d49660"/>
+      <ellipse cx="172" cy="140" rx="18" ry="36" transform="rotate(-18 172 140)" fill="#d49660"/>
+      <ellipse cx="120" cy="166" rx="30" ry="22" fill="#fff1dc" stroke="none"/>
+      <ellipse cx="98" cy="134" rx="8" ry="10" fill="#3b2f2c" stroke="none"/><ellipse cx="142" cy="134" rx="8" ry="10" fill="#3b2f2c" stroke="none"/>
+      <circle cx="95" cy="130" r="3" fill="#ffffff" stroke="none"/><circle cx="139" cy="130" r="3" fill="#ffffff" stroke="none"/>
+      <ellipse cx="120" cy="156" rx="10" ry="7" fill="#3b2f2c" stroke="none"/>
+      <path d="M110 172 Q120 180 130 172" fill="none" stroke-width="5"/>
+      <ellipse cx="84" cy="160" rx="10" ry="6" fill="#ffb3c0" stroke="none"/><ellipse cx="156" cy="160" rx="10" ry="6" fill="#ffb3c0" stroke="none"/>
+    </g>
+    <!-- bowl with ice -->
+    <path d="M240 232 L226 264 Q222 282 242 282 H358 Q378 282 374 264 L360 232 Z" fill="#e5484d"/>
+    <path d="M248 252 L244 264" stroke="#ffffff" stroke-width="9" fill="none"/>
+    <ellipse cx="300" cy="232" rx="64" ry="16" fill="#e5484d"/>
+    <g id="goal-ice" stroke-width="6">
+      <ellipse cx="300" cy="233" rx="52" ry="10" fill="#dff1ff"/>
+      <rect x="276" y="198" width="50" height="40" rx="14" fill="#dff1ff"/>
+      <path d="M288 210 V224" stroke="#ffffff" stroke-width="7" fill="none"/>
+    </g>
+  </g>
+</svg>

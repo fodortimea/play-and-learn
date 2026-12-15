@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- String: a wooden spool wound with cream string, the loose end curling down to the bench.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360. No ids. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="210" cy="364" rx="100" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="138" y="172" width="124" height="164" fill="#fff1dc"/>
+    <g stroke="#f0cf9f" stroke-width="6" fill="none"><path d="M144 200 L256 220 M144 236 L256 256 M144 272 L256 292 M144 308 L256 326"/></g>
+    <rect x="138" y="172" width="124" height="164" fill="none"/>
+    <path d="M262 250 Q298 254 302 292 Q306 334 326 350 Q338 358 354 354" stroke-width="20" fill="none"/>
+    <path d="M262 250 Q298 254 302 292 Q306 334 326 350 Q338 358 354 354" stroke="#fff1dc" stroke-width="8" fill="none"/>
+    <rect x="114" y="148" width="172" height="32" rx="16" fill="#f0c08a"/>
+    <rect x="114" y="328" width="172" height="32" rx="16" fill="#f0c08a"/>
+    <path d="M136 160 H168 M136 340 H168" stroke="#ffffff" stroke-width="8" fill="none"/>
+  </g>
+</svg>

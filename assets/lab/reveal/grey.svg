@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "grey": the grey elephant raises its trunk and sprinkles a little water. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #reveal-move: the water drops above the trunk (rise and fade, loop slowly).
+       #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-grey-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-grey-clip)">
+      <rect width="1200" height="800" fill="#dff1ff" stroke="none"/>
+      <path d="M-10 580 Q300 556 620 570 Q920 584 1210 560 V810 H-10 Z" fill="#e0f6e8"/>
+      <path transform="translate(220 150)" d="M-66 45 Q-96 45 -93 18 Q-90 -9 -60 -9 Q-54 -45 -15 -48 Q18 -51 33 -24 Q51 -39 72 -27 Q96 -12 84 15 Q102 27 93 39 Q87 48 69 45 Z" fill="#ffffff"/>
+    </g>
+    <ellipse cx="540" cy="652" rx="250" ry="16" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+
+    <g transform="translate(520 492)">
+      <!-- tail -->
+      <path d="M-140 0 Q-176 16 -172 52" fill="none" stroke-width="22"/>
+      <path d="M-140 0 Q-176 16 -172 52" fill="none" stroke="#a8a19d" stroke-width="8"/>
+      <!-- legs and body -->
+      <rect x="-120" y="40" width="58" height="118" rx="24" fill="#918985"/>
+      <rect x="60" y="40" width="58" height="118" rx="24" fill="#918985"/>
+      <ellipse cx="-14" cy="10" rx="150" ry="110" fill="#a8a19d"/>
+      <rect x="-70" y="60" width="62" height="100" rx="26" fill="#a8a19d"/>
+      <rect x="10" y="60" width="62" height="100" rx="26" fill="#a8a19d"/>
+      <!-- raised trunk -->
+      <path d="M160 -60 Q230 -70 236 -150 Q238 -176 262 -178" fill="none" stroke-width="56"/>
+      <path d="M160 -60 Q230 -70 236 -150 Q238 -176 262 -178" fill="none" stroke="#a8a19d" stroke-width="40"/>
+      <!-- head and ear -->
+      <circle cx="110" cy="-70" r="98" fill="#a8a19d"/>
+      <ellipse cx="54" cy="-50" rx="62" ry="82" fill="#918985"/>
+      <path d="M34 -100 Q40 -120 60 -126" fill="none" stroke="#ffffff" stroke-width="10"/>
+      <g stroke="none">
+        <ellipse cx="150" cy="-96" rx="17" ry="20" fill="#3b2f2c"/>
+        <circle cx="144" cy="-103" r="6.5" fill="#ffffff"/>
+        <circle cx="156" cy="-89" r="3" fill="#ffffff"/>
+      </g>
+      <path d="M140 -40 Q156 -30 172 -38" fill="none" stroke-width="6"/>
+      <path d="M-120 -40 Q-104 -80 -64 -94" fill="none" stroke="#ffffff" stroke-width="12"/>
+    </g>
+    <!-- water sprinkles from the trunk -->
+    <g id="reveal-move" fill="#c4e2f7">
+      <path d="M780 230 Q800 256 798 268 Q796 284 780 284 Q764 284 762 268 Q760 256 780 230 Z"/>
+      <path d="M840 196 Q858 220 856 232 Q854 246 840 246 Q826 246 824 232 Q822 220 840 196 Z"/>
+      <path d="M900 236 Q918 260 916 272 Q914 286 900 286 Q886 286 884 272 Q882 260 900 236 Z"/>
+      <path d="M836 290 Q850 308 848 318 Q846 328 836 328 Q826 328 824 318 Q822 308 836 290 Z"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M330 270 Q335 294 358 300 Q335 306 330 330 Q325 306 302 300 Q325 294 330 270 Z"/>
+    <path d="M980 360 Q984 378 1002 382 Q984 386 980 404 Q976 386 958 382 Q976 378 980 360 Z"/>
+    <path d="M1000 180 Q1003 194 1016 197 Q1003 200 1000 214 Q997 200 984 197 Q997 194 1000 180 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400">
+  <!-- The recipe card (level 3): a wooden clipboard with a white sheet, three empty picture slots in a row with small
+       arrows between them. Code places the step item pictures in the slots, moves the highlight ring to the current step
+       and shows a tick on finished steps. No text. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Drawn to be shown at about half size (440 x 200; in the order bubble 420 x 191): outlines are 16 units and fine
+       lines 12, so on screen they match the 8-unit outline of the rest of the set.
+       Slots (rounded squares 200 x 248, radius 40): slot 1 x 56-256, slot 2 x 340-540, slot 3 x 624-824, all y 92-340;
+       centres x 156, 440, 724, y 216. Item pictures (400 x 400 item files): draw each at 280 x 280 (scale 0.7) with its
+       top-left at (centre x - 140, 68), so the item baseline (y 360) lands on y 320.
+       #recipe-current: the sun-yellow highlight ring, around slot 1 here. Move it with translateX(284) per slot
+       (slot 2: 284, slot 3: 568); a slow gentle pulse (scale 0.98 to 1) is fine, never flashing.
+       #recipe-done-1, #recipe-done-2, #recipe-done-3: a green tick badge on the top right of each slot, hidden
+       (opacity 0); fade/pop in when that step is done. #recipe-arrows: the two arrows (static).
+       Clip id recipe-card-board-clip. -->
+  <defs>
+    <clipPath id="recipe-card-board-clip"><rect x="8" y="40" width="864" height="352" rx="60"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8" y="40" width="864" height="352" rx="60" fill="#e7ac70"/>
+    <g clip-path="url(#recipe-card-board-clip)"><rect x="8" y="40" width="864" height="352" rx="60" transform="translate(-14 -14)" fill="#f0c08a" stroke="none"/></g>
+    <rect x="8" y="40" width="864" height="352" rx="60" fill="none"/>
+    <rect x="40" y="72" width="800" height="288" rx="36" fill="#ffffff" stroke-width="12"/>
+    <g fill="#fdebd0" stroke="none">
+      <rect x="56" y="92" width="200" height="248" rx="40"/>
+      <rect x="340" y="92" width="200" height="248" rx="40"/>
+      <rect x="624" y="92" width="200" height="248" rx="40"/>
+    </g>
+    <g id="recipe-arrows" fill="none" stroke-width="14">
+      <path d="M278 216 H316 M300 198 L318 216 L300 234"/>
+      <path d="M562 216 H600 M584 198 L602 216 L584 234"/>
+    </g>
+    <rect x="350" y="8" width="180" height="66" rx="26" fill="#c9d1da"/>
+    <rect x="404" y="28" width="72" height="16" rx="8" fill="#aab4c0" stroke="none"/>
+    <g id="recipe-current" fill="none">
+      <rect x="56" y="92" width="200" height="248" rx="40" stroke-width="30"/>
+      <rect x="56" y="92" width="200" height="248" rx="40" stroke="#ffc83a" stroke-width="16"/>
+    </g>
+    <g id="recipe-done-1" opacity="0">
+      <circle cx="238" cy="110" r="34" fill="#2fa66b" stroke-width="12"/>
+      <path d="M222 110 L234 122 L254 100" stroke="#ffffff" stroke-width="12" fill="none"/>
+    </g>
+    <g id="recipe-done-2" opacity="0">
+      <circle cx="522" cy="110" r="34" fill="#2fa66b" stroke-width="12"/>
+      <path d="M506 110 L518 122 L538 100" stroke="#ffffff" stroke-width="12" fill="none"/>
+    </g>
+    <g id="recipe-done-3" opacity="0">
+      <circle cx="806" cy="110" r="34" fill="#2fa66b" stroke-width="12"/>
+      <path d="M790 110 L802 122 L822 100" stroke="#ffffff" stroke-width="12" fill="none"/>
+    </g>
+  </g>
+</svg>

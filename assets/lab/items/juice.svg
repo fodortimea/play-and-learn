@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A juice carton: yellow box, white gable top, a drawn orange with a leaf on the front, a sky-blue straw (no text).
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360. No ids.
+       Clip id item-juice-clip. -->
+  <defs>
+    <clipPath id="item-juice-clip"><rect x="128" y="168" width="144" height="192" rx="22"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="92" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M232 128 L246 60 Q248 50 262 50 H286" stroke-width="22" fill="none"/>
+    <path d="M232 128 L246 60 Q248 50 262 50 H286" stroke="#4aa3e6" stroke-width="10" fill="none"/>
+    <path d="M136 174 L164 126 Q168 118 178 118 H222 Q232 118 236 126 L264 174 Z" fill="#ffffff"/>
+    <rect x="128" y="168" width="144" height="192" rx="22" fill="#e59a00"/>
+    <g clip-path="url(#item-juice-clip)" stroke="none">
+      <rect x="128" y="168" width="144" height="192" rx="22" transform="translate(-14 -10)" fill="#f7c21b"/>
+    </g>
+    <rect x="128" y="168" width="144" height="192" rx="22" fill="none"/>
+    <!-- the orange -->
+    <circle cx="200" cy="268" r="44" fill="#f7821b"/>
+    <path d="M178 254 Q184 240 198 236" stroke="#ffffff" stroke-width="8" fill="none"/>
+    <path d="M200 224 C210 206 232 204 242 214 C230 226 214 230 200 224 Z" fill="#3cae6c" stroke-width="6"/>
+  </g>
+</svg>

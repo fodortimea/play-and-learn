@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Vinegar: a round-shouldered bottle of pale yellow vinegar with a green cap and a round label showing an apple
+       (apple vinegar; no text). Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360.
+       #bottle-liquid: the vinegar (translateY 0 to 160 to pour; it is clipped). Clip id item-vinegar-clip. -->
+  <defs>
+    <clipPath id="item-vinegar-clip"><path d="M180 104 H220 V150 Q268 170 268 228 V330 Q268 360 238 360 H162 Q132 360 132 330 V228 Q132 170 180 150 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="84" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M180 104 H220 V150 Q268 170 268 228 V330 Q268 360 238 360 H162 Q132 360 132 330 V228 Q132 170 180 150 Z" fill="#eef8fd"/>
+    <g clip-path="url(#item-vinegar-clip)" stroke="none">
+      <g id="bottle-liquid" fill="#fbe38a">
+        <rect x="120" y="190" width="160" height="180"/>
+        <rect x="120" y="190" width="160" height="14" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <path d="M180 104 H220 V150 Q268 170 268 228 V330 Q268 360 238 360 H162 Q132 360 132 330 V228 Q132 170 180 150 Z" fill="none"/>
+    <circle cx="212" cy="280" r="44" fill="#ffffff" stroke-width="6"/>
+    <circle cx="212" cy="288" r="22" fill="#e5484d" stroke-width="5"/>
+    <path d="M212 266 Q212 256 206 250" stroke-width="5" fill="none"/>
+    <path d="M214 262 C218 248 232 244 240 248 C236 260 226 264 214 262 Z" fill="#3cae6c" stroke-width="5"/>
+    <path d="M204 282 Q206 276 210 274" stroke="#ffffff" stroke-width="5" fill="none"/>
+    <rect x="172" y="76" width="56" height="38" rx="12" fill="#3cae6c"/>
+    <path d="M152 226 V316" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <path d="M192 126 V146" stroke="#ffffff" stroke-width="8" fill="none"/>
+  </g>
+</svg>

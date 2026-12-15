@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the play volcano bubbling over: a soft mound of red foam covers the top and runs a little way down
+       the slopes in three round drips (a friendly fizz, not an explosion). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as volcano-bottle.svg.
+       #work-foam: the foam (grow from scale ~0.2 around the mouth (400, 150), then a slow gentle pulse 0.97 to 1).
+       #work-foam-bubbles: the bubbles in it (slow twinkle, or rise a little and fade). Clip id work-volcano-bottle-foam-clip. -->
+  <defs>
+    <clipPath id="work-volcano-bottle-foam-clip"><path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="260" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" fill="#e7ac70"/>
+    <g clip-path="url(#work-volcano-bottle-foam-clip)"><path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" transform="translate(-18 -10)" fill="#f0c08a" stroke="none"/></g>
+    <path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" fill="none"/>
+    <path d="M272 420 Q294 410 316 420 M476 352 Q498 342 520 352 M400 470 Q422 460 444 470" stroke="#d49660" stroke-width="6" fill="none"/>
+    <ellipse cx="226" cy="536" rx="38" ry="22" fill="#3cae6c"/>
+    <ellipse cx="586" cy="540" rx="30" ry="18" fill="#3cae6c"/>
+    <g id="work-foam">
+      <path d="M288 300 Q262 282 270 256 Q278 226 306 222 Q306 186 340 176 Q352 140 390 142 Q408 114 444 126 Q478 132 480 170 Q512 176 514 212 Q540 224 532 254 Q526 278 510 292 L522 336 Q534 376 518 392 Q498 404 488 380 L476 332 Q456 312 436 320 L434 352 Q432 374 414 374 Q396 374 396 352 L396 322 Q368 308 346 322 L318 374 Q304 400 284 392 Q264 382 278 352 Z" fill="#e5484d"/>
+      <path d="M290 266 Q292 250 306 242" stroke="#ffffff" stroke-width="10" fill="none"/>
+      <g id="work-foam-bubbles" stroke="none">
+        <g fill="#f7a1c0"><circle cx="384" cy="176" r="15"/><circle cx="446" cy="160" r="11"/><circle cx="484" cy="222" r="10"/><circle cx="330" cy="240" r="9"/><circle cx="420" cy="230" r="8"/><circle cx="284" cy="364" r="7"/><circle cx="494" cy="380" r="8"/></g>
+        <g fill="#ffffff" opacity="0.75"><circle cx="410" cy="196" r="6"/><circle cx="364" cy="148" r="5"/><circle cx="462" cy="196" r="5"/><circle cx="356" cy="226" r="5"/><circle cx="400" cy="306" r="5"/><circle cx="314" cy="300" r="4"/><circle cx="476" cy="300" r="4"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

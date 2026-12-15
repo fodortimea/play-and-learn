@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SubagentStop (matcher: implementer|skeleton-artist) — owned-files audit + syntax check before the implementer may report.
+# SubagentStop (matcher: implementer|skeleton-artist|illustrator) — owned-files audit + syntax check before the implementer may report.
 # Blocks the stop once, with instructions delivered to the subagent, when:
 #   - a changed product file is not owned by an in-flight task, or
 #   - a coordinator-path file (harness, ledger, docs, scripts, CLAUDE.md) changed since the coordinator's
@@ -14,7 +14,7 @@ cd "$ROOT" || exit 0
 git rev-parse --git-dir >/dev/null 2>&1 || exit 0
 
 # files of tasks still in flight (dispatched or awaiting review/commit) are legitimately changed
-OWNS="$(active_owns '^(implementer|skeleton-artist)$' '^(dispatched|review)$')"
+OWNS="$(active_owns '^(implementer|skeleton-artist|illustrator)$' '^(dispatched|review)$')"
 STRAY=""; JSFILES=""
 while IFS= read -r line; do
     [ -n "$line" ] || continue

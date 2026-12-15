@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a tall glass of water with a brown egg lying on the bottom. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       #egg-glass-egg: the egg. Down (on the bottom) = no transform; up (floating, its top just out of the water)
+       = translateY(-222). A gentle bob of ±6 units at the top is fine.
+       #work-liquid: the water (fixed colour; surface top y 230). #work-salt (hidden): a little heap of salt on the
+       bottom (show while the egg rises). #work-ice (hidden): an ice cube floating at the surface (the ice discovery).
+       Clip id work-egg-glass-clip. -->
+  <defs>
+    <clipPath id="work-egg-glass-clip"><path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="120" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-egg-glass-clip)" stroke="none">
+      <g id="work-liquid" fill="#c4e2f7">
+        <rect x="280" y="230" width="240" height="340"/>
+        <rect x="280" y="230" width="240" height="16" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <g id="work-salt" opacity="0" fill="#ffffff" stroke-width="5">
+      <path d="M424 550 Q428 512 452 510 Q476 512 480 550 Z"/>
+      <rect x="436" y="478" width="14" height="14" rx="4"/><rect x="462" y="452" width="12" height="12" rx="4"/>
+    </g>
+    <g id="egg-glass-egg">
+      <ellipse cx="392" cy="484" rx="50" ry="62" fill="#e7ac70"/>
+      <ellipse cx="386" cy="478" rx="42" ry="54" fill="#f0c08a" stroke="none"/>
+      <ellipse cx="392" cy="484" rx="50" ry="62" fill="none"/>
+      <path d="M366 452 Q370 438 382 432" stroke="#ffffff" stroke-width="10" fill="none"/>
+    </g>
+    <g id="work-ice" opacity="0" stroke-width="6">
+      <rect x="406" y="200" width="72" height="62" rx="18" fill="#c4e2f7"/>
+      <rect x="406" y="200" width="64" height="54" rx="16" fill="#dff1ff" stroke="none"/>
+      <rect x="406" y="200" width="72" height="62" rx="18" fill="none"/>
+      <path d="M422 214 V236" stroke="#ffffff" stroke-width="8" fill="none"/>
+    </g>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="none"/>
+    <rect x="280" y="138" width="240" height="24" rx="12" fill="#ffffff"/>
+    <path d="M318 186 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="320" cy="500" r="8" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

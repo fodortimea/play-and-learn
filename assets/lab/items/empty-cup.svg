@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- An empty white teacup on a saucer (the inside shows it is empty). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 360. No ids. Clip id item-empty-cup-clip. -->
+  <defs>
+    <clipPath id="item-empty-cup-clip"><path d="M112 210 H268 Q270 330 190 334 Q110 330 112 210 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="100" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <ellipse cx="196" cy="340" rx="104" ry="18" fill="#ffffff"/>
+    <path d="M262 236 Q300 232 298 266 Q296 296 254 294" stroke-width="30" fill="none"/>
+    <path d="M262 236 Q300 232 298 266 Q296 296 254 294" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <path d="M112 210 H268 Q270 330 190 334 Q110 330 112 210 Z" fill="#e6ecf4" stroke="none"/>
+    <g clip-path="url(#item-empty-cup-clip)" stroke="none">
+      <path d="M112 210 H268 Q270 330 190 334 Q110 330 112 210 Z" transform="translate(-14 -10)" fill="#ffffff"/>
+    </g>
+    <path d="M116 262 Q190 282 264 262" stroke="#4aa3e6" stroke-width="12" fill="none"/>
+    <path d="M112 210 H268 Q270 330 190 334 Q110 330 112 210 Z" fill="none"/>
+    <ellipse cx="190" cy="210" rx="78" ry="22" fill="#ffffff"/>
+    <ellipse cx="190" cy="214" rx="62" ry="13" fill="#e6ecf4" stroke-width="6"/>
+  </g>
+</svg>

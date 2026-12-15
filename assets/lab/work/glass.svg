@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a tall glass half full of water (oil and water). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same glass as egg-glass.svg.
+       #work-liquid: the water, surface top y 330. Code may set fill on the group for "mix-in" (the band keeps its white):
+       milk mixed in #ffffff, juice mixed in #fcc58e (see batch-2.md). It may also rise (translateY up to -40) as more is poured.
+       #work-oil (hidden, opacity 0): the golden oil layer floating on the water, y 262-330, with two oil droplets.
+       Fade it in (optionally slide it down from y -60 to 0). Clip id work-glass-clip. -->
+  <defs>
+    <clipPath id="work-glass-clip"><path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="120" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-glass-clip)" stroke="none">
+      <g id="work-liquid" fill="#c4e2f7">
+        <rect x="280" y="330" width="240" height="240"/>
+        <rect x="280" y="330" width="240" height="16" fill="#ffffff" opacity="0.3"/>
+      </g>
+      <g id="work-oil" opacity="0">
+        <rect x="280" y="262" width="240" height="68" fill="#f7c21b"/>
+        <rect x="280" y="262" width="240" height="16" fill="#ffffff" opacity="0.3"/>
+        <path d="M280 330 H520" stroke="#e59a00" stroke-width="6"/>
+        <ellipse cx="430" cy="308" rx="12" ry="9" fill="#fbe38a"/><ellipse cx="370" cy="298" rx="8" ry="6" fill="#fbe38a"/>
+      </g>
+    </g>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="none"/>
+    <rect x="280" y="138" width="240" height="24" rx="12" fill="#ffffff"/>
+    <path d="M318 186 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="320" cy="500" r="8" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

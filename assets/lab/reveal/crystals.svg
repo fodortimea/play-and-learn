@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "crystals": the jar on the bench with a string hanging from a pencil, covered in big white salt crystals;
+       the salt shaker beside it. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Same jar as work/crystal-jar-string.svg, at (200, 60).
+       #reveal-move: the crystals (slow twinkle, or grow 0.95 to 1 around (600, 460)). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-crystals-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-crystals-jar-clip"><path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z"/></clipPath>
+    <clipPath id="reveal-crystals-salt-clip"><rect x="134" y="162" width="132" height="198" rx="44"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-crystals-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- salt shaker -->
+    <g transform="translate(820 260)">
+      <ellipse cx="200" cy="364" rx="80" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <rect x="134" y="162" width="132" height="198" rx="44" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-crystals-salt-clip)" stroke="none"><rect x="120" y="236" width="160" height="130" fill="#ffffff"/></g>
+      <path d="M134 236 H266" stroke-width="6" fill="none"/>
+      <rect x="134" y="162" width="132" height="198" rx="44" fill="none"/>
+      <path d="M156 196 V222" stroke="#ffffff" stroke-width="12" fill="none"/>
+      <path d="M138 172 Q138 104 200 100 Q262 104 262 172 Z" fill="#c9d1da"/>
+      <g fill="#3b2f2c" stroke="none"><circle cx="200" cy="126" r="6"/><circle cx="222" cy="140" r="6"/><circle cx="178" cy="148" r="6"/></g>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="160" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-crystals-jar-clip)" stroke="none">
+        <rect x="260" y="330" width="280" height="240" fill="#c4e2f7"/><rect x="260" y="330" width="280" height="16" fill="#ffffff" opacity="0.3"/>
+      </g>
+      <path d="M400 190 V478" stroke-width="16" fill="none"/>
+      <path d="M400 190 V478" stroke="#fff1dc" stroke-width="6" fill="none"/>
+      <g id="reveal-move">
+        <g fill="#ffffff" stroke-width="5">
+          <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(386 284) scale(1.2)"/>
+          <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(420 330) scale(1.4) rotate(20)"/>
+          <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(380 380) scale(1.5) rotate(-14)"/>
+          <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(420 428) scale(1.3) rotate(30)"/>
+          <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(396 474) scale(1.7)"/>
+          <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(330 534) scale(1.2) rotate(-20)"/>
+          <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(470 536) scale(1.1) rotate(16)"/>
+        </g>
+        <path d="M380 276 L386 292 M414 322 L422 340 M374 372 L380 390 M394 466 L396 486" stroke="#c4e2f7" stroke-width="5" fill="none"/>
+      </g>
+      <path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z" fill="none"/>
+      <rect x="256" y="196" width="288" height="28" rx="14" fill="#ffffff"/>
+      <path d="M298 250 V500" stroke="#ffffff" stroke-width="16" fill="none"/>
+      <path d="M560 168 L612 183 L560 198 Z" fill="#fff1dc"/>
+      <path d="M596 178 L612 183 L596 188 Z" fill="#3b2f2c" stroke-width="5"/>
+      <rect x="216" y="168" width="350" height="30" rx="12" fill="#f7c21b"/>
+      <rect x="200" y="168" width="40" height="30" rx="12" fill="#e8637a"/>
+      <path d="M260 176 H330" stroke="#ffffff" stroke-width="6" fill="none"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M700 300 Q705 324 728 330 Q705 336 700 360 Q695 336 672 330 Q695 324 700 300 Z"/>
+    <path d="M330 300 Q334 318 352 322 Q334 326 330 344 Q326 326 308 322 Q326 318 330 300 Z"/>
+    <path d="M720 140 Q723 154 736 157 Q723 160 720 174 Q717 160 704 157 Q717 154 720 140 Z"/>
+  </g>
+</svg>

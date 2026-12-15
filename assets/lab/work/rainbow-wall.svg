@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Overlay for sunbeam.svg (same frame): the soft rainbow fan the prism throws onto the wall.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Light, so no outline.
+       #rainbow-fan: fade/grow it in from its start near (360, 352). -->
+  <g id="rainbow-fan" stroke="none">
+    <path d="M414 307 L689 76 A430 430 0 0 1 712 105 L417 312 A70 70 0 0 0 414 307 Z" fill="#e5484d"/>
+    <path d="M417 312 L712 105 A430 430 0 0 1 732 137 L421 317 A70 70 0 0 0 417 312 Z" fill="#f7821b"/>
+    <path d="M421 317 L732 137 A430 430 0 0 1 750 170 L423 322 A70 70 0 0 0 421 317 Z" fill="#f7c21b"/>
+    <path d="M423 322 L750 170 A430 430 0 0 1 764 205 L426 328 A70 70 0 0 0 423 322 Z" fill="#3cae6c"/>
+    <path d="M426 328 L764 205 A430 430 0 0 1 775 241 L428 334 A70 70 0 0 0 426 328 Z" fill="#3e7bfa"/>
+    <path d="M428 334 L775 241 A430 430 0 0 1 783 277 L429 340 A70 70 0 0 0 428 334 Z" fill="#8e4ec6"/>
+  </g>
+</svg>

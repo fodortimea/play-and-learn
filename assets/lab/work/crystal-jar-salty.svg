@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the jar of warm water with lots of salt stirred in: grains drifting down, a little heap on the bottom
+       (crystals step 2). Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       Same geometry as crystal-jar.svg. #work-liquid. #work-salt: the grains and the heap (grains may drift down ~40
+       and fade; the heap may shrink as it dissolves, scale around its base (400, 556)). Clip id work-crystal-jar-salty-clip. -->
+  <defs>
+    <clipPath id="work-crystal-jar-salty-clip"><path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="160" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-crystal-jar-salty-clip)">
+      <g id="work-liquid" fill="#c4e2f7" stroke="none"><rect x="260" y="290" width="280" height="280"/><rect x="260" y="290" width="280" height="16" fill="#ffffff" opacity="0.3"/></g>
+      <g id="work-salt">
+        <path d="M330 560 Q350 520 400 516 Q450 520 470 560 Z" fill="#ffffff" stroke-width="6"/>
+        <g fill="#e6ecf4" stroke="none"><circle cx="384" cy="538" r="5"/><circle cx="420" cy="544" r="5"/></g>
+        <g fill="#ffffff" stroke="none">
+          <circle cx="352" cy="340" r="6"/><circle cx="420" cy="320" r="5"/><circle cx="460" cy="372" r="6"/><circle cx="380" cy="400" r="5"/>
+          <circle cx="440" cy="440" r="6"/><circle cx="340" cy="460" r="5"/><circle cx="400" cy="470" r="4"/><circle cx="476" cy="490" r="5"/>
+        </g>
+      </g>
+    </g>
+    <path d="M270 210 H530 V516 Q530 556 490 556 H310 Q270 556 270 516 Z" fill="none"/>
+    <rect x="256" y="196" width="288" height="28" rx="14" fill="#ffffff"/>
+    <path d="M298 250 V500" stroke="#ffffff" stroke-width="16" fill="none"/>
+  </g>
+</svg>

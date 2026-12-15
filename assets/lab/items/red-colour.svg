@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Red food colour: a round dropper bottle of red colour with a red rubber bulb, one red drop beside it.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360.
+       #bottle-liquid: the colour (translateY 0 to 110 to empty it; it is clipped). Clip id item-red-colour-clip. -->
+  <defs>
+    <clipPath id="item-red-colour-clip"><rect x="130" y="200" width="140" height="160" rx="44"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="84" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="130" y="200" width="140" height="160" rx="44" fill="#eef8fd"/>
+    <g clip-path="url(#item-red-colour-clip)" stroke="none">
+      <g id="bottle-liquid" fill="#e5484d">
+        <rect x="120" y="236" width="160" height="130"/>
+        <rect x="120" y="236" width="160" height="14" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <rect x="130" y="200" width="140" height="160" rx="44" fill="none"/>
+    <path d="M152 254 V320" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <path d="M178 182 V142 Q178 104 200 104 Q222 104 222 142 V182 Z" fill="#e5484d"/>
+    <rect x="166" y="176" width="68" height="34" rx="12" fill="#ffffff"/>
+    <path d="M192 126 V148" stroke="#ffffff" stroke-width="7" fill="none"/>
+    <path d="M302 118 Q324 148 323 162 Q322 182 302 182 Q282 182 281 162 Q280 148 302 118 Z" fill="#e5484d"/>
+    <path d="M292 162 Q292 152 298 146" stroke="#ffffff" stroke-width="6" fill="none"/>
+  </g>
+</svg>

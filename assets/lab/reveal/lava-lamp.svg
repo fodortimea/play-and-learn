@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "lava-lamp": the lava-lamp bottle on the bench, purple blobs rising and falling through the golden oil;
+       the oil bottle and the fizzy tablets beside it. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Same bottle as work/lava-bottle-blobs.svg, at (200, 60).
+       #reveal-move: the blobs (rise ~160 and sink back slowly, out of step if animated one by one: #reveal-blob-1..4).
+       #reveal-bubbles: white bubbles (rise and fade, loop). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-lava-lamp-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-lava-lamp-bottle-clip"><path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z"/></clipPath>
+    <clipPath id="reveal-lava-lamp-oil-clip"><path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-lava-lamp-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- oil bottle -->
+    <g transform="translate(20 260)">
+      <ellipse cx="200" cy="364" rx="80" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-lava-lamp-oil-clip)" stroke="none"><rect x="120" y="250" width="160" height="120" fill="#f7c21b"/><rect x="120" y="250" width="160" height="14" fill="#ffffff" opacity="0.3"/></g>
+      <path d="M180 100 H220 V164 Q264 184 264 236 V330 Q264 360 234 360 H166 Q136 360 136 330 V236 Q136 184 180 164 Z" fill="none"/>
+      <rect x="174" y="76" width="52" height="34" rx="12" fill="#f0c08a"/>
+      <path d="M158 236 V318" stroke="#ffffff" stroke-width="14" fill="none"/>
+    </g>
+    <!-- fizzy tablets -->
+    <g transform="translate(830 260)">
+      <ellipse cx="216" cy="364" rx="112" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <circle cx="190" cy="288" r="70" fill="#e6ecf4"/>
+      <circle cx="176" cy="284" r="70" fill="#ffffff"/>
+      <path d="M176 230 V338" stroke-width="6" fill="none"/>
+      <circle cx="284" cy="318" r="42" fill="#e6ecf4"/>
+      <circle cx="274" cy="314" r="42" fill="#ffffff"/>
+      <path d="M274 284 V344" stroke-width="6" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="160" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-lava-lamp-bottle-clip)" stroke="none">
+        <rect x="250" y="230" width="300" height="250" fill="#f7c21b"/><rect x="250" y="230" width="300" height="16" fill="#ffffff" opacity="0.3"/>
+        <path d="M250 470 H350 Q372 446 396 470 H550 V570 H250 Z" fill="#8e4ec6"/>
+        <g id="reveal-move" fill="#8e4ec6">
+          <ellipse id="reveal-blob-1" cx="356" cy="300" rx="30" ry="38"/>
+          <ellipse id="reveal-blob-2" cx="452" cy="364" rx="26" ry="32"/>
+          <ellipse id="reveal-blob-3" cx="384" cy="420" rx="20" ry="24"/>
+          <ellipse id="reveal-blob-4" cx="458" cy="270" rx="16" ry="20"/>
+        </g>
+        <g id="reveal-bubbles" fill="#ffffff" opacity="0.75">
+          <circle cx="346" cy="288" r="6"/><circle cx="444" cy="352" r="5"/><circle cx="380" cy="412" r="4"/><circle cx="420" cy="300" r="5"/>
+          <circle cx="396" cy="250" r="4"/><circle cx="480" cy="420" r="4"/><circle cx="330" cy="380" r="5"/>
+        </g>
+      </g>
+      <path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z" fill="none"/>
+      <rect x="328" y="106" width="144" height="26" rx="13" fill="#ffffff"/>
+      <path d="M288 290 V500" stroke="#ffffff" stroke-width="16" fill="none"/>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M360 160 Q365 184 388 190 Q365 196 360 220 Q355 196 332 190 Q355 184 360 160 Z"/>
+    <path d="M840 150 Q844 168 862 172 Q844 176 840 194 Q836 176 818 172 Q836 168 840 150 Z"/>
+    <path d="M880 380 Q883 394 896 397 Q883 400 880 414 Q877 400 864 397 Q877 394 880 380 Z"/>
+  </g>
+</svg>

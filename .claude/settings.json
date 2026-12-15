@@ -65,7 +65,7 @@
     ],
     "SubagentStop": [
       {
-        "matcher": "implementer|skeleton-artist",
+        "matcher": "implementer|skeleton-artist|illustrator",
         "hooks": [
           { "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/subagent-stop.sh", "timeout": 120 }
         ]

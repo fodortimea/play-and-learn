@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "magnet": a horseshoe magnet with a mystery ball ("?", a drawn symbol) stuck to it.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). #goal-mystery: may wiggle gently. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 148 V96 A50 50 0 0 1 250 96 V148" fill="none" stroke-width="64"/>
+    <path d="M150 148 V96 A50 50 0 0 1 250 96 V148" fill="none" stroke="#e5484d" stroke-width="48"/>
+    <path d="M150 130 V148 M250 130 V148" fill="none" stroke="#c9d1da" stroke-width="48"/>
+    <path d="M126 114 H174 M226 114 H274" fill="none" stroke-width="6"/>
+    <path d="M140 108 Q144 70 172 54" fill="none" stroke="#ffffff" stroke-width="10"/>
+    <g id="goal-mystery">
+      <circle cx="200" cy="224" r="42" fill="#ffffff"/>
+      <path d="M186 214 Q186 196 202 196 Q218 196 218 212 Q218 222 204 228 V234" fill="none" stroke-width="9"/>
+      <circle cx="204" cy="250" r="6" fill="#3b2f2c" stroke="none"/>
+    </g>
+    <path d="M126 206 Q114 224 126 242 M274 206 Q286 224 274 242" fill="none" stroke-width="6"/>
+  </g>
+</svg>

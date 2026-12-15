@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Lab burner with a calm flame (heat). Original art for play-and-learn (style: docs/spikes/lab-art/style.md,
+       same look as the spike's burner). Stands on y 360. #burner-flame: the flame (slow, gentle sway or scale; no flicker). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="96" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="114" y="312" width="172" height="48" rx="22" fill="#e8637a"/>
+    <circle cx="252" cy="336" r="9" fill="#fff9ee" stroke-width="6"/>
+    <rect x="176" y="198" width="48" height="120" rx="16" fill="#fff9ee"/>
+    <path d="M190 220 V290" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <rect x="162" y="182" width="76" height="28" rx="13" fill="#e8637a"/>
+    <g id="burner-flame" transform="translate(200 180) scale(1.3)" stroke-width="6.2">
+      <path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/>
+      <path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/>
+    </g>
+  </g>
+</svg>

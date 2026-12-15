@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a clear water tank. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Stands on y 560. Inside: x 134-666. Water surface y 300 (floating things settle with their middle here);
+       inner floor y 552 (sinking things settle with their base here). #tank-water: the water (fixed colour). -->
+  <defs>
+    <clipPath id="work-tank-clip"><rect x="130" y="204" width="540" height="356" rx="40"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="300" ry="14" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="130" y="204" width="540" height="356" rx="40" fill="#eef8fd"/>
+    <g clip-path="url(#work-tank-clip)" stroke="none">
+      <g id="tank-water" fill="#c4e2f7">
+        <rect x="120" y="300" width="560" height="270"/>
+        <rect x="120" y="300" width="560" height="16" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <rect x="130" y="204" width="540" height="356" rx="40" fill="none"/>
+    <rect x="114" y="190" width="572" height="28" rx="14" fill="#ffffff"/>
+    <path d="M168 252 V470" stroke="#ffffff" stroke-width="18" fill="none"/>
+    <circle cx="168" cy="506" r="9" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

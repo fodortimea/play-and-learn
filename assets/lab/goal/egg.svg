@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "egg": a whole brown egg, arrow, a fried egg on a plate. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-egg: the fried egg. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="84" cy="168" rx="46" ry="58" fill="#f0c08a"/>
+    <path d="M60 136 Q64 122 76 116" stroke="#ffffff" stroke-width="9" fill="none"/>
+
+    <path d="M156 170 H194 M174 150 L196 170 L174 190" fill="none" stroke-width="10"/>
+
+    <ellipse cx="300" cy="182" rx="94" ry="50" fill="#ffffff"/>
+    <ellipse cx="300" cy="182" rx="66" ry="32" fill="none" stroke="#e6ecf4" stroke-width="6"/>
+    <g id="goal-egg" stroke-width="6">
+      <path d="M244 180 Q240 154 270 150 Q288 136 312 144 Q340 138 352 158 Q366 176 348 192 Q336 210 306 206 Q280 214 262 202 Q244 198 244 180 Z" fill="#f0c08a"/>
+      <path d="M252 180 Q250 160 274 157 Q290 145 312 152 Q336 147 345 162 Q356 176 342 188 Q332 202 306 199 Q282 206 266 196 Q252 193 252 180 Z" fill="#ffffff" stroke="none"/>
+      <circle cx="300" cy="172" r="22" fill="#ffc83a"/>
+      <path d="M288 166 Q292 158 300 158" stroke="#ffffff" stroke-width="5" fill="none"/>
+    </g>
+  </g>
+</svg>

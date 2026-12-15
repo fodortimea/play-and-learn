@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the lava-lamp bottle filled with golden oil (lava-lamp step 1). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as lava-bottle.svg.
+       #work-oil: the oil, surface y 230 (may rise from translateY 330 to 0 while pouring). Clip id work-lava-bottle-oil-clip. -->
+  <defs>
+    <clipPath id="work-lava-bottle-oil-clip"><path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="160" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-lava-bottle-oil-clip)" stroke="none">
+      <g id="work-oil"><rect x="250" y="230" width="300" height="340" fill="#f7c21b"/><rect x="250" y="230" width="300" height="16" fill="#ffffff" opacity="0.3"/></g>
+    </g>
+    <path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z" fill="none"/>
+    <rect x="328" y="106" width="144" height="26" rx="13" fill="#ffffff"/>
+    <path d="M288 290 V500" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <path d="M360 150 V176" stroke="#ffffff" stroke-width="10" fill="none"/>
+  </g>
+</svg>

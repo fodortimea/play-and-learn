@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a small saucepan with hard chocolate pieces, standing on the burner. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as chocolate-pot-melted.svg (melt: crossfade).
+       #work-chocolate: the pieces (may sink a little before the crossfade). #work-flame (hidden): burner flames.
+       #work-frost (hidden): snowflakes (the freezer discovery: it stays hard). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- burner stand (same in every heated work file) -->
+    <ellipse cx="400" cy="564" rx="170" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="250" y="512" width="300" height="48" rx="22" fill="#e8637a"/>
+    <rect x="352" y="498" width="96" height="22" rx="11" fill="#fff9ee"/>
+    <g id="work-flame" opacity="0" stroke-width="12">
+      <g transform="translate(346 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      <g transform="translate(400 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      <g transform="translate(454 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+    </g>
+    <rect x="282" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+    <rect x="490" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+    <rect x="256" y="440" width="288" height="20" rx="10" fill="#fff9ee"/>
+
+    <!-- handle -->
+    <path d="M520 332 L668 300" stroke-width="36" fill="none"/>
+    <path d="M520 332 L668 300" stroke="#f0c08a" stroke-width="20" fill="none"/>
+    <!-- rim and inside -->
+    <ellipse cx="400" cy="336" rx="126" ry="30" fill="#c9d1da"/>
+    <ellipse cx="400" cy="336" rx="106" ry="21" fill="#aab4c0" stroke-width="6"/>
+    <!-- hard chocolate pieces -->
+    <g id="work-chocolate" stroke-width="6">
+      <g transform="rotate(-14 352 318)"><rect x="318" y="290" width="68" height="52" rx="14" fill="#6f4630"/><rect x="318" y="290" width="62" height="46" rx="13" fill="#8a5a3c" stroke="none"/><rect x="318" y="290" width="68" height="52" rx="14" fill="none"/><path d="M352 298 V334" stroke="#6f4630" fill="none"/><path d="M330 300 H342" stroke="#ffffff" fill="none"/></g>
+      <g transform="rotate(12 448 316)"><rect x="414" y="290" width="68" height="52" rx="14" fill="#6f4630"/><rect x="414" y="290" width="62" height="46" rx="13" fill="#8a5a3c" stroke="none"/><rect x="414" y="290" width="68" height="52" rx="14" fill="none"/><path d="M448 298 V334" stroke="#6f4630" fill="none"/><path d="M426 300 H438" stroke="#ffffff" fill="none"/></g>
+      <g transform="rotate(4 400 300)"><rect x="366" y="272" width="68" height="52" rx="14" fill="#6f4630"/><rect x="366" y="272" width="62" height="46" rx="13" fill="#8a5a3c" stroke="none"/><rect x="366" y="272" width="68" height="52" rx="14" fill="none"/><path d="M400 280 V316" stroke="#6f4630" fill="none"/><path d="M378 282 H390" stroke="#ffffff" fill="none"/></g>
+    </g>
+    <!-- front wall -->
+    <path d="M274 336 A126 30 0 0 0 526 336 V404 Q526 444 486 444 H314 Q274 444 274 404 Z" fill="#aab4c0"/>
+    <path d="M274 336 A126 30 0 0 0 526 336 V396 Q514 428 476 428 H306 Q274 424 274 396 Z" fill="#c9d1da" stroke="none"/>
+    <path d="M274 336 A126 30 0 0 0 526 336 V404 Q526 444 486 444 H314 Q274 444 274 404 Z" fill="none"/>
+    <path d="M298 372 V406" stroke="#ffffff" stroke-width="12" fill="none"/>
+
+    <g id="work-frost" opacity="0" fill="none" stroke="#4aa3e6" stroke-width="12">
+      <g transform="translate(220 250)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(560 210) scale(0.8)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(400 200) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+    </g>
+  </g>
+</svg>

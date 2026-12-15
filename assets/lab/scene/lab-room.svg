@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <!-- Magic Laboratory room: wall, wall shelf (decoration only), bench, floor. Original art for play-and-learn.
+       Style: docs/spikes/lab-art/style.md. Nothing here is a choice. Bench top surface: things stand on y 822.
+       Free areas: work area left-centre (x 0-820, y 260-822), choices on the bench (x 760-1480), kitten at translate(1500 440),
+       order bubble top right (x 1100-1540, y 60-460). -->
+  <rect id="wall" width="1920" height="1080" fill="#fdebd0"/>
+  <rect id="wall-low" y="600" width="1920" height="400" fill="#f9e2c0"/>
+  <path d="M0 600 H1920" stroke="#f0cf9f" stroke-width="8"/>
+  <rect id="floor" y="990" width="1920" height="90" fill="#f3d6ab"/>
+
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- wall shelf, high on the left, with a few calm things -->
+    <g id="shelf">
+      <path d="M140 234 v34 h40 M480 234 v34 h-40" fill="none" stroke-width="6"/>
+      <rect x="96" y="212" width="424" height="28" rx="14" fill="#f0c08a"/>
+      <rect x="136" y="108" width="34" height="104" rx="10" fill="#ffe4e9"/>
+      <rect x="170" y="122" width="34" height="90" rx="10" fill="#dff1ff"/>
+      <g>
+        <rect x="274" y="82" width="28" height="50" rx="8" fill="#eef8fd"/>
+        <circle cx="288" cy="170" r="44" fill="#eef8fd"/>
+        <path d="M250 182 Q288 166 326 182 Q322 214 288 214 Q254 214 250 182 Z" fill="#f0e4fc" stroke="none"/>
+        <circle cx="288" cy="170" r="44" fill="none"/>
+        <rect x="268" y="74" width="40" height="16" rx="8" fill="#ffffff"/>
+        <path d="M262 160 Q264 144 276 136" fill="none" stroke="#ffffff" stroke-width="8"/>
+      </g>
+      <g>
+        <path d="M396 152 h80 l-8 52 a10 10 0 0 1 -10 8 h-44 a10 10 0 0 1 -10 -8 Z" fill="#e8637a"/>
+        <path d="M436 152 C420 118 396 112 388 118 C396 136 416 148 436 152 Z" fill="#3cae6c"/>
+        <path d="M436 152 C448 112 474 104 482 110 C476 132 456 146 436 152 Z" fill="#3cae6c"/>
+      </g>
+    </g>
+
+    <!-- bench: top, front edge, calm cabinet front; runs off both sides of the screen -->
+    <g id="bench">
+      <rect x="-40" y="790" width="2000" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="846" width="2000" height="150" fill="#e7ac70"/>
+      <path d="M-40 868 H1960" stroke="#d49660" stroke-width="10" fill="none"/>
+      <path d="M-40 996 H1960" fill="none"/>
+      <rect x="-40" y="790" width="2000" height="56" rx="20" fill="none"/>
+    </g>
+  </g>
+</svg>

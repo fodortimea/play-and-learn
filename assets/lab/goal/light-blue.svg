@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "light-blue": a white sky (a window of sky) behind a cloud, arrow, the light-blue goal drop.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       #goal-fill: the white sky (code may set fill at the reveal). #goal-drop: the goal colour. -->
+  <defs>
+    <clipPath id="goal-sky-clip"><rect x="20" y="62" width="186" height="196" rx="40"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect id="goal-fill" x="20" y="62" width="186" height="196" rx="40" fill="#ffffff"/>
+    <g clip-path="url(#goal-sky-clip)">
+      <circle cx="160" cy="108" r="24" fill="#ffc83a"/>
+      <path d="M50 226 Q26 226 28 204 Q30 182 54 182 Q56 152 88 146 Q116 142 128 164 Q142 152 160 162 Q180 174 172 196 Q188 206 180 220 Q172 228 158 226 Z" fill="#ffffff"/>
+      <path d="M60 196 Q66 178 84 172" fill="none" stroke="#e6ecf4" stroke-width="10"/>
+    </g>
+    <rect x="20" y="62" width="186" height="196" rx="40" fill="none"/>
+    <path d="M224 160 H270 M250 140 L272 160 L250 180" fill="none" stroke-width="10"/>
+    <g id="goal-drop" transform="translate(338 168)">
+      <path d="M0 -62 Q42 -10 40 16 Q36 52 0 52 Q-36 52 -40 16 Q-42 -10 0 -62 Z" fill="#9fd3f5"/>
+      <path d="M-20 4 Q-20 -12 -8 -26" fill="none" stroke="#ffffff" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

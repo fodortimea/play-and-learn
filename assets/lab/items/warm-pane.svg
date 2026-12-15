@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A warm glass pane (from the sunny side), standing in a wooden foot: warm yellow glass with a little sun.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360. Same pane as cold-pane.svg.
+       #pane-sun: the little sun (may turn slowly). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="100" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="122" y="86" width="156" height="236" rx="28" fill="#fff0b8"/>
+    <path d="M150 140 V240" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <g id="pane-sun" transform="translate(212 196)">
+      <g stroke-width="7"><path d="M0 -52 V-42 M0 42 V52 M-52 0 H-42 M42 0 H52 M-37 -37 L-30 -30 M30 30 L37 37 M-37 37 L-30 30 M30 -30 L37 -37"/></g>
+      <circle r="28" fill="#ffc83a"/>
+      <path d="M-14 -10 Q-10 -18 -2 -20" stroke="#ffffff" stroke-width="6" fill="none"/>
+    </g>
+    <rect x="104" y="314" width="192" height="46" rx="20" fill="#f0c08a"/>
+    <path d="M150 330 H250" stroke="#d49660" stroke-width="6" fill="none"/>
+  </g>
+</svg>

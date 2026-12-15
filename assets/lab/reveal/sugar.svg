@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "sugar": a sweet, clear lemonade with a straw and a lemon slice on the bench (all the sugar dissolved),
+       half a lemon beside it. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Same glass as work/lemonade-glass.svg, at (200, 60).
+       #reveal-move: the little bubbles in the lemonade (rise ~60 units and fade, loop; as if the kitten sips).
+       #reveal-sparkles: slow twinkle. The kitten is shown next to the card by code. -->
+  <defs>
+    <clipPath id="reveal-sugar-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-sugar-glass-clip"><path d="M252 240 H548 L534 516 Q532 556 494 556 H306 Q268 556 266 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-sugar-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="150" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <!-- straw -->
+      <path d="M440 500 L476 120 Q478 100 498 100 H540" stroke-width="30" fill="none"/>
+      <path d="M440 500 L476 120 Q478 100 498 100 H540" stroke="#e8637a" stroke-width="16" fill="none"/>
+      <g clip-path="url(#reveal-sugar-glass-clip)" stroke="none">
+        <rect x="240" y="240" width="320" height="330" fill="#eef8fd"/>
+        <rect x="240" y="300" width="320" height="270" fill="#fbe38a"/>
+        <rect x="240" y="300" width="320" height="16" fill="#ffffff" opacity="0.3"/>
+        <path d="M444 300 L440 500" stroke="#e8637a" stroke-width="16"/>
+        <g id="reveal-move" fill="#ffffff" opacity="0.75">
+          <circle cx="330" cy="480" r="6"/><circle cx="352" cy="420" r="5"/><circle cx="392" cy="460" r="4"/>
+          <circle cx="478" cy="440" r="6"/><circle cx="500" cy="380" r="4"/><circle cx="410" cy="360" r="5"/>
+        </g>
+      </g>
+      <path d="M252 240 H548 L534 516 Q532 556 494 556 H306 Q268 556 266 516 Z" fill="none"/>
+      <rect x="242" y="228" width="316" height="24" rx="12" fill="#ffffff"/>
+      <path d="M280 276 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+      <circle cx="282" cy="500" r="8" fill="#ffffff" stroke="none"/>
+      <g transform="translate(260 214)">
+        <circle r="50" fill="#f7c21b"/><circle r="36" fill="#fbe38a" stroke="none"/>
+        <path d="M0 -32 V32 M-28 -16 L28 16 M-28 16 L28 -16" stroke="#f7c21b" stroke-width="6" fill="none"/>
+        <circle r="8" fill="#fbe38a" stroke="none"/>
+      </g>
+    </g>
+
+    <!-- a whole lemon with a leaf on the bench -->
+    <ellipse cx="930" cy="626" rx="100" ry="10" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <circle cx="844" cy="566" r="14" fill="#f7c21b"/>
+    <circle cx="1016" cy="566" r="14" fill="#f7c21b"/>
+    <ellipse cx="930" cy="566" rx="84" ry="54" fill="#f7c21b"/>
+    <path d="M876 546 Q888 526 914 520" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <path d="M960 516 C968 488 998 478 1018 486 C1010 508 986 520 960 516 Z" fill="#3cae6c" stroke-width="6"/>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M300 200 Q305 224 328 230 Q305 236 300 260 Q295 236 272 230 Q295 224 300 200 Z"/>
+    <path d="M880 200 Q884 218 902 222 Q884 226 880 244 Q876 226 858 222 Q876 218 880 200 Z"/>
+    <path d="M300 480 Q303 494 316 497 Q303 500 300 514 Q297 500 284 497 Q297 494 300 480 Z"/>
+  </g>
+</svg>

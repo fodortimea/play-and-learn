@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A big iron nail lying on the bench (a magnet pulls it). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Rests on y 360. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="362" rx="150" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- shaft with a soft round point -->
+    <path d="M100 286 H296 L336 302 Q348 312 336 322 L296 338 H100 Z" fill="#aab4c0"/>
+    <path d="M100 286 H296 L330 300 Q306 304 300 312 H100 Z" fill="#c9d1da" stroke="none"/>
+    <path d="M100 286 H296 L336 302 Q348 312 336 322 L296 338 H100 Z" fill="none"/>
+    <path d="M150 300 H270" fill="none" stroke="#ffffff" stroke-width="10"/>
+    <!-- head -->
+    <rect x="58" y="240" width="50" height="120" rx="20" fill="#aab4c0"/>
+    <rect x="58" y="240" width="38" height="108" rx="18" fill="#c9d1da" stroke="none"/>
+    <rect x="58" y="240" width="50" height="120" rx="20" fill="none"/>
+    <path d="M74 262 V300" fill="none" stroke="#ffffff" stroke-width="10"/>
+  </g>
+</svg>

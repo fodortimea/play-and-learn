@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Stone (sinks). Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360. -->
+  <defs>
+    <clipPath id="stone-clip"><path d="M92 318 C80 260 126 200 204 196 C282 192 326 240 316 304 C310 346 270 358 200 358 C132 358 98 348 92 318 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="204" cy="362" rx="118" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M92 318 C80 260 126 200 204 196 C282 192 326 240 316 304 C310 346 270 358 200 358 C132 358 98 348 92 318 Z" fill="#978d87" stroke="none"/>
+    <g clip-path="url(#stone-clip)" stroke="none">
+      <path d="M92 318 C80 260 126 200 204 196 C282 192 326 240 316 304 C310 346 270 358 200 358 C132 358 98 348 92 318 Z" transform="translate(-16 -14)" fill="#b3aaa4"/>
+      <circle cx="236" cy="262" r="8" fill="#978d87"/>
+      <circle cx="262" cy="292" r="6" fill="#978d87"/>
+      <circle cx="160" cy="300" r="7" fill="#978d87"/>
+    </g>
+    <path d="M92 318 C80 260 126 200 204 196 C282 192 326 240 316 304 C310 346 270 358 200 358 C132 358 98 348 92 318 Z" fill="none"/>
+    <path d="M128 262 Q144 228 184 218" fill="none" stroke="#ffffff" stroke-width="14"/>
+  </g>
+</svg>

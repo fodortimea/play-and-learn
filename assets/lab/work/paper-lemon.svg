@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a star painted on the paper with lemon juice: almost invisible (a faint cream shine)
+       (secret-ink steps 1 and 2). Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       Same geometry as paper.svg. #work-ink: the faint star (may "paint in": fade in, or stroke-dash along its outline).
+       #work-glow (hidden): warm lamp rays (fade in for the lamp, then crossfade to paper-star.svg). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="220" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M300 150 L232 552 M500 150 L568 552" stroke-width="28" fill="none"/>
+    <path d="M300 150 L232 552 M500 150 L568 552" stroke="#f0c08a" stroke-width="12" fill="none"/>
+    <rect x="240" y="130" width="320" height="320" rx="18" fill="#ffffff"/>
+    <path d="M262 160 V200" stroke="#e6ecf4" stroke-width="10" fill="none"/>
+    <path id="work-ink" d="M400 190 L427 253 L495 259 L444 304 L459 371 L400 336 L341 371 L356 304 L305 259 L373 253 Z" fill="#fff1dc" stroke="#fff1dc" stroke-width="20"/>
+    <rect x="370" y="112" width="60" height="34" rx="12" fill="#c9d1da"/>
+    <rect x="200" y="446" width="400" height="30" rx="15" fill="#f0c08a"/>
+    <path d="M222 456 H270" stroke="#ffffff" stroke-width="8" fill="none"/>
+    <g id="work-glow" opacity="0" stroke="#ffc83a" stroke-width="14" fill="none">
+      <path d="M600 150 L640 124"/><path d="M612 204 L660 204"/><path d="M590 100 L614 62"/>
+    </g>
+  </g>
+</svg>

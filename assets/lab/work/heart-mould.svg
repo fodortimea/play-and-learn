@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: a rose heart-shaped mould filled with runny, shiny melted chocolate (step 2 of chocolate).
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       Same geometry as heart-mould-hard.svg (harden: crossfade to it).
+       #work-chocolate: the runny chocolate (its ripple lines may drift slowly).
+       #work-frost (hidden): snowflakes (fade in while it cools). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="200" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <g transform="translate(0 26)">
+      <!-- side wall, then top face -->
+      <path d="M400 529.3 C377.2 520.1 210 462.6 210 407.4 V379.4 H590 V407.4 C590 462.6 422.8 520.1 400 529.3 Z" fill="#e8637a"/>
+      <path d="M400 501.3 C377.2 492.1 210 434.6 210 379.4 C210 338 282.2 319.6 339.2 331.1 C369.6 338 388.6 349.5 400 363.3 C411.4 349.5 430.4 338 460.8 331.1 C517.8 319.6 590 338 590 379.4 C590 434.6 422.8 492.1 400 501.3 Z" fill="#ffe4e9"/>
+      <g id="work-chocolate">
+        <path d="M400 478.6 C381.4 471.5 245 427.5 245 385.3 C245 353.6 303.9 339.5 350.4 348.3 C375.2 353.6 390.7 362.4 400 373 C409.3 362.4 424.8 353.6 449.6 348.3 C496.1 339.5 555 353.6 555 385.3 C555 427.5 418.6 471.5 400 478.6 Z" fill="#8a5a3c" stroke-width="6"/>
+        <g fill="none" stroke="#6f4630" stroke-width="6">
+          <path d="M330 404 Q364 392 400 404 Q436 416 470 404"/><path d="M366 436 Q384 430 400 436 Q416 442 434 436"/>
+        </g>
+        <path d="M282 370 Q296 356 326 356" stroke="#ffffff" stroke-width="8" fill="none"/>
+      </g>
+    </g>
+    <g id="work-frost" opacity="0" fill="none" stroke="#4aa3e6" stroke-width="12">
+      <g transform="translate(190 260)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(400 250) scale(0.8)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(610 270) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+    </g>
+  </g>
+</svg>

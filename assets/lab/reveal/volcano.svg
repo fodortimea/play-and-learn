@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "volcano": the play volcano on the lab bench, fizzing over with friendly red foam; the baking soda box and
+       the vinegar bottle beside it. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Same volcano as work/volcano-bottle-foam.svg, at (200, 60).
+       #reveal-move: the foam (slow gentle pulse 0.97 to 1, pivot at the top of the volcano (600, 300)).
+       #reveal-sparkles: slow twinkle. The kitten is shown next to the card by code. -->
+  <defs>
+    <clipPath id="reveal-volcano-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-volcano-cone-clip"><path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z"/></clipPath>
+    <clipPath id="reveal-volcano-vinegar-clip"><path d="M180 104 H220 V150 Q268 170 268 228 V330 Q268 360 238 360 H162 Q132 360 132 330 V228 Q132 170 180 150 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-volcano-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- baking soda box -->
+    <g transform="translate(-10 260)">
+      <ellipse cx="200" cy="364" rx="92" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M142 160 Q152 108 200 104 Q248 108 258 160 Z" fill="#ffffff"/>
+      <rect x="120" y="150" width="160" height="210" rx="32" fill="#4aa3e6"/>
+      <rect x="146" y="196" width="108" height="130" rx="34" fill="#ffffff" stroke-width="6"/>
+      <g fill="#dff1ff" stroke-width="5"><circle cx="184" cy="286" r="21"/><circle cx="224" cy="254" r="16"/><circle cx="224" cy="298" r="10"/><circle cx="180" cy="236" r="10"/></g>
+      <rect x="112" y="142" width="176" height="24" rx="12" fill="#4aa3e6"/>
+    </g>
+    <!-- vinegar -->
+    <g transform="translate(810 260)">
+      <ellipse cx="200" cy="364" rx="84" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M180 104 H220 V150 Q268 170 268 228 V330 Q268 360 238 360 H162 Q132 360 132 330 V228 Q132 170 180 150 Z" fill="#eef8fd"/>
+      <g clip-path="url(#reveal-volcano-vinegar-clip)" stroke="none"><rect x="120" y="250" width="160" height="120" fill="#fbe38a"/></g>
+      <path d="M180 104 H220 V150 Q268 170 268 228 V330 Q268 360 238 360 H162 Q132 360 132 330 V228 Q132 170 180 150 Z" fill="none"/>
+      <circle cx="212" cy="280" r="44" fill="#ffffff" stroke-width="6"/>
+      <circle cx="212" cy="288" r="22" fill="#e5484d" stroke-width="5"/>
+      <path d="M214 262 C218 248 232 244 240 248 C236 260 226 264 214 262 Z" fill="#3cae6c" stroke-width="5"/>
+      <rect x="172" y="76" width="56" height="38" rx="12" fill="#3cae6c"/>
+      <path d="M152 226 V316" stroke="#ffffff" stroke-width="14" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="260" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" fill="#e7ac70"/>
+      <g clip-path="url(#reveal-volcano-cone-clip)"><path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" transform="translate(-18 -10)" fill="#f0c08a" stroke="none"/></g>
+      <path d="M164 556 Q146 556 156 538 L318 246 Q326 232 344 232 H456 Q474 232 482 246 L644 538 Q654 556 636 556 Z" fill="none"/>
+      <path d="M272 420 Q294 410 316 420 M476 352 Q498 342 520 352 M400 470 Q422 460 444 470" stroke="#d49660" stroke-width="6" fill="none"/>
+      <ellipse cx="226" cy="536" rx="38" ry="22" fill="#3cae6c"/>
+      <ellipse cx="586" cy="540" rx="30" ry="18" fill="#3cae6c"/>
+      <g id="reveal-move">
+        <path d="M288 300 Q262 282 270 256 Q278 226 306 222 Q306 186 340 176 Q352 140 390 142 Q408 114 444 126 Q478 132 480 170 Q512 176 514 212 Q540 224 532 254 Q526 278 510 292 L522 336 Q534 376 518 392 Q498 404 488 380 L476 332 Q456 312 436 320 L434 352 Q432 374 414 374 Q396 374 396 352 L396 322 Q368 308 346 322 L318 374 Q304 400 284 392 Q264 382 278 352 Z" fill="#e5484d"/>
+        <path d="M290 266 Q292 250 306 242" stroke="#ffffff" stroke-width="10" fill="none"/>
+        <g stroke="none">
+          <g fill="#f7a1c0"><circle cx="384" cy="176" r="15"/><circle cx="446" cy="160" r="11"/><circle cx="484" cy="222" r="10"/><circle cx="330" cy="240" r="9"/><circle cx="420" cy="230" r="8"/><circle cx="284" cy="364" r="7"/><circle cx="494" cy="380" r="8"/></g>
+          <g fill="#ffffff" opacity="0.75"><circle cx="410" cy="196" r="6"/><circle cx="364" cy="148" r="5"/><circle cx="462" cy="196" r="5"/><circle cx="356" cy="226" r="5"/><circle cx="400" cy="306" r="5"/></g>
+        </g>
+        <g fill="#ffffff" stroke-width="5"><circle cx="372" cy="100" r="12"/><circle cx="430" cy="80" r="9"/><circle cx="400" cy="50" r="7"/></g>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M330 160 Q335 184 358 190 Q335 196 330 220 Q325 196 302 190 Q325 184 330 160 Z"/>
+    <path d="M880 150 Q884 168 902 172 Q884 176 880 194 Q876 176 858 172 Q876 168 880 150 Z"/>
+    <path d="M900 330 Q903 344 916 347 Q903 350 900 364 Q897 350 884 347 Q897 344 900 330 Z"/>
+  </g>
+</svg>

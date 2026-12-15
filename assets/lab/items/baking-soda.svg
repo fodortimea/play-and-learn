@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Baking soda: a sky-blue box, open at the top with white powder heaped in it. Its label is a picture of fizz
+       bubbles (no text). Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360.
+       No ids (code may tilt the whole file to sprinkle; the powder is at the top, around 200 130). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="92" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M142 160 Q152 108 200 104 Q248 108 258 160 Z" fill="#ffffff"/>
+    <g fill="#e6ecf4" stroke="none"><circle cx="184" cy="132" r="5"/><circle cx="214" cy="124" r="5"/><circle cx="230" cy="146" r="4"/><circle cx="168" cy="150" r="4"/></g>
+    <rect x="120" y="150" width="160" height="210" rx="32" fill="#4aa3e6"/>
+    <rect x="146" y="196" width="108" height="130" rx="34" fill="#ffffff" stroke-width="6"/>
+    <g fill="#dff1ff" stroke-width="5">
+      <circle cx="184" cy="286" r="21"/><circle cx="224" cy="254" r="16"/><circle cx="224" cy="298" r="10"/><circle cx="180" cy="236" r="10"/>
+    </g>
+    <g fill="#ffffff" stroke="none"><circle cx="177" cy="279" r="5"/><circle cx="219" cy="249" r="4"/></g>
+    <rect x="112" y="142" width="176" height="24" rx="12" fill="#4aa3e6"/>
+    <path d="M134 186 V206" stroke="#ffffff" stroke-width="8" fill="none"/>
+  </g>
+</svg>

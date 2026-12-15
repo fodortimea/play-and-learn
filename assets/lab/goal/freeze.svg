@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "freeze": a button mould with water, arrow, a snowman wearing two ice buttons. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-snowman: the snowman. #goal-buttons: its ice buttons
+       (code may hide them to show "the snowman has no buttons yet", then pop them in). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- button mould with water -->
+    <path d="M20 168 V184 Q20 208 46 208 H128 Q154 208 154 184 V168 Z" fill="#e6ecf4"/>
+    <rect x="20" y="132" width="134" height="60" rx="28" fill="#ffffff"/>
+    <g stroke-width="6">
+      <ellipse cx="57" cy="162" rx="24" ry="15" fill="#e6ecf4"/><ellipse cx="117" cy="162" rx="24" ry="15" fill="#e6ecf4"/>
+    </g>
+    <g fill="#c4e2f7" stroke="none"><ellipse cx="57" cy="165" rx="19" ry="10"/><ellipse cx="117" cy="165" rx="19" ry="10"/></g>
+
+    <path d="M168 170 H206 M186 150 L208 170 L186 190" fill="none" stroke-width="10"/>
+
+    <!-- snowman -->
+    <g id="goal-snowman">
+      <circle cx="310" cy="222" r="60" fill="#ffffff"/>
+      <path d="M276 196 Q282 180 296 174" stroke="#e6ecf4" stroke-width="10" fill="none"/>
+      <circle cx="310" cy="112" r="42" fill="#ffffff"/>
+      <circle cx="296" cy="106" r="6" fill="#3b2f2c" stroke="none"/><circle cx="324" cy="106" r="6" fill="#3b2f2c" stroke="none"/>
+      <circle cx="294" cy="104" r="2" fill="#ffffff" stroke="none"/><circle cx="322" cy="104" r="2" fill="#ffffff" stroke="none"/>
+      <path d="M308 118 L336 124 Q340 126 336 128 L308 132 Z" fill="#f7821b" stroke-width="6"/>
+      <path d="M298 138 Q308 142 318 138" fill="none" stroke-width="5"/>
+      <rect x="268" y="148" width="84" height="22" rx="11" fill="#e5484d"/>
+      <path d="M332 166 L340 196" stroke-width="22" fill="none"/><path d="M332 166 L340 196" stroke="#e5484d" stroke-width="8" fill="none"/>
+      <g id="goal-buttons" stroke-width="6">
+        <circle cx="310" cy="210" r="14" fill="#c4e2f7"/><circle cx="310" cy="250" r="14" fill="#c4e2f7"/>
+        <g fill="#3b2f2c" stroke="none"><circle cx="305" cy="205" r="2.5"/><circle cx="315" cy="205" r="2.5"/><circle cx="305" cy="215" r="2.5"/><circle cx="315" cy="215" r="2.5"/><circle cx="305" cy="245" r="2.5"/><circle cx="315" cy="245" r="2.5"/><circle cx="305" cy="255" r="2.5"/><circle cx="315" cy="255" r="2.5"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

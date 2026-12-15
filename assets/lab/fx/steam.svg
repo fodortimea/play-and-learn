@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+  <!-- A soft steam puff. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Shown at 200x160 scene units so the 8-unit outline matches. #fx-steam: rise, grow a little and fade. -->
+  <g id="fx-steam" stroke="#3b2f2c" stroke-width="8" stroke-linejoin="round">
+    <path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/>
+    <path d="M44 104 Q50 84 70 78" fill="none" stroke="#e6ecf4" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

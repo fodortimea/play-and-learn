@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "freeze": a happy snowman in the snow wearing three ice buttons. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #reveal-move: the snowman (a gentle happy sway, pivot at its base 600 616).
+       #reveal-buttons: the three ice buttons (may pop in one by one). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-freeze-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-freeze-body-clip"><circle cx="600" cy="480" r="136"/></clipPath>
+    <clipPath id="reveal-freeze-head-clip"><circle cx="600" cy="290" r="92"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-freeze-clip)">
+      <rect width="1200" height="800" fill="#dff1ff" stroke="none"/>
+      <path d="M-10 560 Q300 528 620 548 Q920 566 1210 536 V810 H-10 Z" fill="#ffffff"/>
+      <path d="M120 640 Q200 628 280 640 M860 660 Q960 646 1060 660" stroke="#c4e2f7" stroke-width="8" fill="none"/>
+      <g fill="#ffffff">
+        <path transform="translate(210 150)" d="M-66 45 Q-96 45 -93 18 Q-90 -9 -60 -9 Q-54 -45 -15 -48 Q18 -51 33 -24 Q51 -39 72 -27 Q96 -12 84 15 Q102 27 93 39 Q87 48 69 45 Z"/>
+        <path transform="translate(1000 130) scale(0.8)" d="M-66 45 Q-96 45 -93 18 Q-90 -9 -60 -9 Q-54 -45 -15 -48 Q18 -51 33 -24 Q51 -39 72 -27 Q96 -12 84 15 Q102 27 93 39 Q87 48 69 45 Z" stroke-width="10"/>
+      </g>
+      <g fill="none" stroke="#4aa3e6" stroke-width="10">
+        <g transform="translate(300 330) scale(0.8)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+        <g transform="translate(940 380) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      </g>
+    </g>
+
+    <ellipse cx="600" cy="616" rx="170" ry="16" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <g id="reveal-move">
+      <!-- stick arms -->
+      <path d="M486 430 L384 346 M418 374 L396 330" stroke-width="28" fill="none"/>
+      <path d="M486 430 L384 346 M418 374 L396 330" stroke="#d49660" stroke-width="12" fill="none"/>
+      <path d="M714 430 L816 346 M782 374 L804 330" stroke-width="28" fill="none"/>
+      <path d="M714 430 L816 346 M782 374 L804 330" stroke="#d49660" stroke-width="12" fill="none"/>
+      <!-- body -->
+      <circle cx="600" cy="480" r="136" fill="#e6ecf4" stroke="none"/>
+      <g clip-path="url(#reveal-freeze-body-clip)" stroke="none"><circle cx="586" cy="466" r="136" fill="#ffffff"/></g>
+      <circle cx="600" cy="480" r="136" fill="none"/>
+      <path d="M502 430 Q512 396 540 380" stroke="#ffffff" stroke-width="12" fill="none"/>
+      <!-- head -->
+      <circle cx="600" cy="290" r="92" fill="#e6ecf4" stroke="none"/>
+      <g clip-path="url(#reveal-freeze-head-clip)" stroke="none"><circle cx="588" cy="280" r="92" fill="#ffffff"/></g>
+      <circle cx="600" cy="290" r="92" fill="none"/>
+      <!-- hat -->
+      <path d="M522 236 Q520 168 600 164 Q680 168 678 236 Z" fill="#4aa3e6"/>
+      <rect x="508" y="222" width="184" height="32" rx="16" fill="#ffffff"/>
+      <circle cx="600" cy="158" r="22" fill="#ffffff"/>
+      <!-- face -->
+      <ellipse cx="566" cy="288" rx="12" ry="15" fill="#3b2f2c" stroke="none"/><ellipse cx="634" cy="288" rx="12" ry="15" fill="#3b2f2c" stroke="none"/>
+      <circle cx="562" cy="283" r="4.5" fill="#ffffff" stroke="none"/><circle cx="630" cy="283" r="4.5" fill="#ffffff" stroke="none"/>
+      <ellipse cx="544" cy="322" rx="15" ry="9" fill="#ffb3c0" stroke="none"/><ellipse cx="656" cy="322" rx="15" ry="9" fill="#ffb3c0" stroke="none"/>
+      <path d="M600 304 L652 316 Q660 320 652 324 L600 330 Z" fill="#f7821b" stroke-width="6"/>
+      <path d="M578 342 Q600 356 622 342" fill="none" stroke-width="6"/>
+      <!-- scarf -->
+      <path d="M656 386 L676 466" stroke-width="40" fill="none"/>
+      <path d="M656 386 L676 466" stroke="#e5484d" stroke-width="24" fill="none"/>
+      <rect x="512" y="362" width="176" height="42" rx="21" fill="#e5484d"/>
+      <!-- ice buttons -->
+      <g id="reveal-buttons" stroke-width="6">
+        <g transform="translate(600 448)"><circle r="23" fill="#c4e2f7"/><g fill="#3b2f2c" stroke="none"><circle cx="-6" cy="-5" r="3.5"/><circle cx="6" cy="-5" r="3.5"/><circle cx="-6" cy="6" r="3.5"/><circle cx="6" cy="6" r="3.5"/></g><path d="M-14 -8 Q-10 -14 -2 -15" stroke="#ffffff" stroke-width="5" fill="none"/></g>
+        <g transform="translate(600 510)"><circle r="23" fill="#c4e2f7"/><g fill="#3b2f2c" stroke="none"><circle cx="-6" cy="-5" r="3.5"/><circle cx="6" cy="-5" r="3.5"/><circle cx="-6" cy="6" r="3.5"/><circle cx="6" cy="6" r="3.5"/></g><path d="M-14 -8 Q-10 -14 -2 -15" stroke="#ffffff" stroke-width="5" fill="none"/></g>
+        <g transform="translate(600 572)"><circle r="23" fill="#c4e2f7"/><g fill="#3b2f2c" stroke="none"><circle cx="-6" cy="-5" r="3.5"/><circle cx="6" cy="-5" r="3.5"/><circle cx="-6" cy="6" r="3.5"/><circle cx="6" cy="6" r="3.5"/></g><path d="M-14 -8 Q-10 -14 -2 -15" stroke="#ffffff" stroke-width="5" fill="none"/></g>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M380 180 Q385 204 408 210 Q385 216 380 240 Q375 216 352 210 Q375 204 380 180 Z"/>
+    <path d="M840 190 Q844 208 862 212 Q844 216 840 234 Q836 216 818 212 Q836 208 840 190 Z"/>
+    <path d="M860 520 Q863 534 876 537 Q863 540 860 554 Q857 540 844 537 Q857 534 860 520 Z"/>
+  </g>
+</svg>

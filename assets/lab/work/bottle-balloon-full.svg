@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the bottle standing in a bowl of hot water; the warm air fills the red balloon, round and upright.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560. Same bottle as bottle-balloon.svg.
+       #work-balloon: the full balloon (grow in: scale from ~0.3 around the neck top 400 244; then a gentle wobble
+       ±4 deg around the same point). #work-bowl: the hot-water bowl. #work-steam: two small steam puffs (rise and fade). -->
+  <defs>
+    <clipPath id="work-bottle-balloon-full-clip"><ellipse cx="400" cy="128" rx="100" ry="110"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="200" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- bowl back and water surface -->
+    <g id="work-bowl">
+      <ellipse cx="400" cy="452" rx="194" ry="36" fill="#ffffff"/>
+      <ellipse cx="400" cy="456" rx="172" ry="26" fill="#c4e2f7" stroke-width="6"/>
+    </g>
+    <!-- bottle -->
+    <path d="M372 256 H428 V300 Q428 316 446 326 Q494 352 494 404 V520 Q494 556 458 556 H342 Q306 556 306 520 V404 Q306 352 354 326 Q372 316 372 300 Z" fill="#eef8fd"/>
+    <path d="M330 396 V440" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <!-- bowl front -->
+    <g>
+      <path d="M206 452 Q212 556 330 558 H470 Q588 556 594 452 A194 36 0 0 1 206 452 Z" fill="#ffffff"/>
+      <path d="M220 496 Q300 512 400 512 Q500 512 580 496" stroke="#e8637a" stroke-width="12" fill="none"/>
+      <path d="M244 470 Q256 526 304 540" stroke="#e6ecf4" stroke-width="10" fill="none"/>
+    </g>
+    <!-- full balloon -->
+    <g id="work-balloon">
+      <path d="M382 250 Q384 232 394 228 H406 Q416 232 418 250 Z" fill="#cc3a40"/>
+      <ellipse cx="400" cy="128" rx="100" ry="110" fill="#cc3a40"/>
+      <g clip-path="url(#work-bottle-balloon-full-clip)" stroke="none">
+        <ellipse cx="386" cy="114" rx="100" ry="110" fill="#e5484d"/>
+      </g>
+      <ellipse cx="400" cy="128" rx="100" ry="110" fill="none"/>
+      <path d="M340 92 Q348 58 380 44" stroke="#ffffff" stroke-width="14" fill="none"/>
+      <rect x="364" y="240" width="72" height="30" rx="12" fill="#e5484d"/>
+    </g>
+    <g id="work-steam" stroke-width="13">
+      <g transform="translate(170 340) scale(0.6)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/></g>
+      <g transform="translate(530 360) scale(0.5)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/></g>
+    </g>
+  </g>
+</svg>

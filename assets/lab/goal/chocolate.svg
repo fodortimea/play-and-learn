@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "chocolate": chocolate pieces, arrow, a chocolate heart on a plate. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). #goal-heart: the chocolate heart (may bounce a little, pivot 300 220). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- pieces -->
+    <g stroke-width="7">
+      <g transform="rotate(-10 70 140)"><rect x="34" y="110" width="76" height="60" rx="14" fill="#6f4630"/><rect x="34" y="110" width="70" height="54" rx="13" fill="#8a5a3c" stroke="none"/><rect x="34" y="110" width="76" height="60" rx="14" fill="none"/><path d="M72 118 V162" stroke="#6f4630" stroke-width="6" fill="none"/><path d="M46 122 H60" stroke="#ffffff" stroke-width="6" fill="none"/></g>
+      <g transform="rotate(8 92 210)"><rect x="56" y="180" width="76" height="60" rx="14" fill="#6f4630"/><rect x="56" y="180" width="70" height="54" rx="13" fill="#8a5a3c" stroke="none"/><rect x="56" y="180" width="76" height="60" rx="14" fill="none"/><path d="M94 188 V232" stroke="#6f4630" stroke-width="6" fill="none"/><path d="M68 192 H82" stroke="#ffffff" stroke-width="6" fill="none"/></g>
+    </g>
+
+    <path d="M160 170 H198 M178 150 L200 170 L178 190" fill="none" stroke-width="10"/>
+
+    <!-- plate and heart -->
+    <ellipse cx="300" cy="232" rx="90" ry="28" fill="#ffffff"/>
+    <ellipse cx="300" cy="230" rx="60" ry="16" fill="none" stroke="#e6ecf4" stroke-width="6"/>
+    <g id="goal-heart">
+      <path d="M300 208.6 C291.4 202.9 228 166.9 228 132.3 C228 106.4 255.4 94.9 277 102.1 C288.5 106.4 295.7 113.6 300 122.2 C304.3 113.6 311.5 106.4 323 102.1 C344.6 94.9 372 106.4 372 132.3 C372 166.9 308.6 202.9 300 208.6 Z" fill="#8a5a3c"/>
+      <path d="M244 132 Q246 116 262 112" stroke="#ffffff" stroke-width="9" fill="none"/>
+    </g>
+  </g>
+</svg>

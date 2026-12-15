@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "rainbow-jar": a tall jar with three stripes that stay apart: amber honey, purple water, golden oil.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). The jar of work/layer-jar-oil.svg at half
+       size (strokes doubled). #goal-layers: the three stripes (may fade in one by one, bottom first).
+       Clip id goal-rainbow-jar-clip. -->
+  <defs>
+    <clipPath id="goal-rainbow-jar-clip"><path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 -16) scale(0.5)" stroke="#3b2f2c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#goal-rainbow-jar-clip)" stroke="none">
+      <g id="goal-layers">
+        <rect x="280" y="460" width="240" height="110" fill="#e59a00"/>
+        <rect x="280" y="360" width="240" height="100" fill="#8e4ec6"/>
+        <rect x="280" y="270" width="240" height="90" fill="#f7c21b"/>
+        <rect x="280" y="270" width="240" height="24" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <path d="M290 160 H510 V516 Q510 556 470 556 H330 Q290 556 290 516 Z" fill="none"/>
+    <rect x="274" y="140" width="252" height="36" rx="18" fill="#ffffff"/>
+    <path d="M320 206 V496" stroke="#ffffff" stroke-width="24" fill="none"/>
+  </g>
+</svg>

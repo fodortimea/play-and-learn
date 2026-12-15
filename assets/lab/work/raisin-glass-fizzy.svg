@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the tall glass full of fizzy water, bubbles everywhere (raisins step 1). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as raisin-glass.svg.
+       #work-liquid: the water, surface y 230 (may rise from translateY 320 while pouring). #work-bubbles: the bubbles
+       (rise slowly and fade, loop). Clip id work-raisin-glass-fizzy-clip. -->
+  <defs>
+    <clipPath id="work-raisin-glass-fizzy-clip"><path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="120" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-raisin-glass-fizzy-clip)" stroke="none">
+      <g id="work-liquid" fill="#c4e2f7"><rect x="280" y="230" width="240" height="340"/><rect x="280" y="230" width="240" height="16" fill="#ffffff" opacity="0.3"/></g>
+      <g id="work-bubbles" fill="#ffffff" opacity="0.75">
+        <circle cx="352" cy="280" r="6"/><circle cx="430" cy="300" r="5"/><circle cx="470" cy="260" r="4"/><circle cx="380" cy="346" r="5"/>
+        <circle cx="452" cy="380" r="6"/><circle cx="348" cy="420" r="4"/><circle cx="410" cy="440" r="5"/><circle cx="466" cy="470" r="4"/>
+        <circle cx="372" cy="498" r="5"/><circle cx="430" cy="520" r="4"/>
+      </g>
+    </g>
+    <path d="M290 150 H510 L496 516 Q494 556 456 556 H344 Q306 556 304 516 Z" fill="none"/>
+    <rect x="280" y="138" width="240" height="24" rx="12" fill="#ffffff"/>
+    <path d="M318 186 V470" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="320" cy="500" r="8" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

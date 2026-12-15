@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- The sunny window (a warm place; ice melts there). Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Its sill stands on y 360. #window-sun may turn slowly. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="140" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <!-- frame and panes -->
+    <rect x="84" y="112" width="232" height="226" rx="40" fill="#f0c08a"/>
+    <g fill="#dff1ff">
+      <rect x="108" y="136" width="84" height="80" rx="18"/>
+      <rect x="208" y="136" width="84" height="80" rx="18"/>
+      <rect x="108" y="232" width="84" height="80" rx="18"/>
+      <rect x="208" y="232" width="84" height="80" rx="18"/>
+    </g>
+    <g fill="none" stroke="#ffffff" stroke-width="10">
+      <path d="M126 186 V156"/><path d="M226 282 V252"/>
+    </g>
+    <!-- sill -->
+    <rect x="62" y="322" width="276" height="36" rx="16" fill="#e7ac70"/>
+    <!-- the sun peeking in at the top right -->
+    <g id="window-sun">
+      <g fill="none">
+        <path d="M306 36 V20 M362 96 H376 M346 56 L356 46 M266 56 L256 46 M346 136 L356 146" stroke-width="22"/>
+        <path d="M306 36 V20 M362 96 H376 M346 56 L356 46 M266 56 L256 46 M346 136 L356 146" stroke="#ffc83a" stroke-width="8"/>
+      </g>
+      <circle cx="306" cy="96" r="44" fill="#ffc83a"/>
+      <path d="M280 90 Q284 72 300 66" fill="none" stroke="#ffffff" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

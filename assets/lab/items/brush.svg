@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- A paintbrush (sky-blue handle, metal band, cream bristles) standing in a small glass.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360. No ids. -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="80" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M140 250 H260 V330 Q260 360 230 360 H170 Q140 360 140 330 Z" fill="#eef8fd"/>
+    <path d="M186 338 L246 130" stroke-width="28" fill="none"/>
+    <path d="M186 338 L246 130" stroke="#4aa3e6" stroke-width="12" fill="none"/>
+    <path d="M140 250 H260 V330 Q260 360 230 360 H170 Q140 360 140 330 Z" fill="none"/>
+    <rect x="132" y="240" width="136" height="22" rx="11" fill="#ffffff"/>
+    <path d="M156 280 V334" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <path d="M246 130 L254 102" stroke-width="40" fill="none"/>
+    <path d="M246 130 L254 102" stroke="#c9d1da" stroke-width="24" fill="none"/>
+    <g transform="translate(257 92) rotate(16)">
+      <path d="M0 6 Q-24 -4 -20 -40 Q-14 -72 0 -88 Q14 -72 20 -40 Q24 -4 0 6 Z" fill="#fff1dc"/>
+      <path d="M-8 -24 Q-8 -48 0 -64" stroke="#f0cf9f" stroke-width="6" fill="none"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "steam-lid": in the lab, the pot boils on the burner and the steam makes the lid dance. Original art for
+       play-and-learn (style: docs/spikes/lab-art/style.md). Same pot as work/pot-boiling.svg, at (200, 60).
+       #reveal-move: the lid (dance: rotate ±6 deg and bob ~10 units, pivot at its bottom centre 600 310).
+       #reveal-steam: the steam puffs (rise and fade, loop). #reveal-sparkles: slow twinkle.
+       The kitten claps next to the card (code shows kitten-happy.svg). -->
+  <defs>
+    <clipPath id="reveal-steam-lid-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-steam-lid-pot-clip"><path d="M262 300 H538 V398 Q538 444 492 444 H308 Q262 444 262 398 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-steam-lid-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <g transform="translate(200 60)">
+      <ellipse cx="400" cy="564" rx="170" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <rect x="250" y="512" width="300" height="48" rx="22" fill="#e8637a"/>
+      <rect x="352" y="498" width="96" height="22" rx="11" fill="#fff9ee"/>
+      <g stroke-width="12">
+        <g transform="translate(346 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+        <g transform="translate(400 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+        <g transform="translate(454 506) scale(0.66)"><path d="M0 -90 Q34 -42 30 -24 Q26 0 0 0 Q-26 0 -30 -24 Q-34 -42 0 -90 Z" fill="#f7821b"/><path d="M0 -56 Q16 -32 14 -22 Q12 -10 0 -10 Q-12 -10 -14 -22 Q-16 -32 0 -56 Z" fill="#ffc83a" stroke="none"/></g>
+      </g>
+      <rect x="282" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+      <rect x="490" y="452" width="28" height="64" rx="12" fill="#fff9ee"/>
+      <rect x="256" y="440" width="288" height="20" rx="10" fill="#fff9ee"/>
+      <rect x="204" y="316" width="64" height="28" rx="14" fill="#f0c08a"/>
+      <rect x="532" y="316" width="64" height="28" rx="14" fill="#f0c08a"/>
+      <path d="M262 300 H538 V398 Q538 444 492 444 H308 Q262 444 262 398 Z" fill="#aab4c0" stroke="none"/>
+      <g clip-path="url(#reveal-steam-lid-pot-clip)" stroke="none">
+        <path d="M262 300 H538 V398 Q538 444 492 444 H308 Q262 444 262 398 Z" transform="translate(-16 -10)" fill="#c9d1da"/>
+      </g>
+      <path d="M262 300 H538 V398 Q538 444 492 444 H308 Q262 444 262 398 Z" fill="none"/>
+      <path d="M286 330 V400" stroke="#ffffff" stroke-width="14" fill="none"/>
+      <g fill="#ffffff" stroke-width="6">
+        <circle cx="300" cy="278" r="18"/><circle cx="334" cy="268" r="13"/><circle cx="468" cy="268" r="15"/>
+        <circle cx="502" cy="278" r="18"/><circle cx="436" cy="270" r="11"/><circle cx="366" cy="274" r="11"/><circle cx="400" cy="276" r="13"/>
+      </g>
+      <rect x="248" y="288" width="304" height="26" rx="13" fill="#c9d1da"/>
+      <g id="reveal-move"><g transform="translate(0 -40) rotate(8 400 290)">
+        <path d="M264 290 Q268 226 400 222 Q532 226 536 290 Z" fill="#c9d1da"/>
+        <path d="M302 262 Q314 244 344 236" stroke="#ffffff" stroke-width="10" fill="none"/>
+        <rect x="388" y="204" width="24" height="22" rx="8" fill="#e7ac70"/>
+        <ellipse cx="400" cy="200" rx="30" ry="16" fill="#f0c08a"/>
+      </g></g>
+      <g fill="none" stroke-width="6">
+        <path d="M222 244 Q208 228 216 210"/><path d="M200 210 Q186 192 196 170"/>
+        <path d="M584 222 Q598 206 590 186"/><path d="M606 190 Q620 172 610 150"/>
+      </g>
+      <g id="reveal-steam" stroke-width="11">
+        <g transform="translate(150 20) scale(0.72)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/><path d="M44 104 Q50 84 70 78" fill="none" stroke="#e6ecf4" stroke-width="14"/></g>
+        <g transform="translate(500 0) scale(0.6)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/><path d="M44 104 Q50 84 70 78" fill="none" stroke="#e6ecf4" stroke-width="14"/></g>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M200 260 Q205 284 228 290 Q205 296 200 320 Q195 296 172 290 Q195 284 200 260 Z"/>
+    <path d="M1000 240 Q1004 258 1022 262 Q1004 266 1000 284 Q996 266 978 262 Q996 258 1000 240 Z"/>
+    <path d="M960 470 Q963 484 976 487 Q963 490 960 504 Q957 490 944 487 Q957 484 960 470 Z"/>
+  </g>
+</svg>

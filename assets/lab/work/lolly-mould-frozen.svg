@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the purple lollies frozen hard in the mould, wooden sticks poking out, frosty streaks, snowflakes.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as lolly-mould.svg.
+       #work-ice: the frozen purple (fixed). #work-sticks: the two sticks (may slide down into place from translateY -60).
+       #work-frost: snowflakes (visible; twinkle or fade out). Clip id work-lolly-mould-frozen-clip. -->
+  <defs>
+    <clipPath id="work-lolly-mould-frozen-clip"><path d="M224 230 H376 V430 Q376 516 300 516 Q224 516 224 430 Z M424 230 H576 V430 Q576 516 500 516 Q424 516 424 430 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="250" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="164" y="520" width="472" height="40" rx="20" fill="#f0c08a"/>
+    <rect x="196" y="230" width="26" height="296" rx="13" fill="#e8637a"/>
+    <rect x="578" y="230" width="26" height="296" rx="13" fill="#e8637a"/>
+    <path d="M224 230 H376 V430 Q376 516 300 516 Q224 516 224 430 Z M424 230 H576 V430 Q576 516 500 516 Q424 516 424 430 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-lolly-mould-frozen-clip)" stroke="none">
+      <g id="work-ice">
+        <rect x="210" y="256" width="380" height="274" fill="#8e4ec6"/>
+        <g fill="none" stroke="#f0e4fc" stroke-width="8">
+          <path d="M268 330 L300 312 M318 400 L344 386 M262 456 L284 444"/>
+          <path d="M468 330 L500 312 M518 400 L544 386 M462 456 L484 444"/>
+        </g>
+      </g>
+    </g>
+    <g id="work-sticks">
+      <rect x="286" y="120" width="28" height="210" rx="14" fill="#f0c08a"/>
+      <rect x="486" y="120" width="28" height="210" rx="14" fill="#f0c08a"/>
+    </g>
+    <path d="M224 230 H376 V430 Q376 516 300 516 Q224 516 224 430 Z M424 230 H576 V430 Q576 516 500 516 Q424 516 424 430 Z" fill="none"/>
+    <path d="M248 270 V420 M448 270 V420" stroke="#ffffff" stroke-width="12" fill="none"/>
+    <rect x="190" y="210" width="420" height="34" rx="17" fill="#e8637a"/>
+    <path d="M214 222 H260" stroke="#ffffff" stroke-width="8" fill="none"/>
+    <path d="M294 140 V170 M494 140 V170" stroke="#ffffff" stroke-width="6" fill="none"/>
+    <g id="work-frost" fill="none" stroke="#4aa3e6" stroke-width="12">
+      <g transform="translate(130 260)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(674 230) scale(0.8)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+      <g transform="translate(668 420) scale(0.7)"><path d="M0 -27 V27 M-23 -13.5 L23 13.5 M-23 13.5 L23 -13.5 M-9 -23 L0 -14 L9 -23 M-9 23 L0 14 L9 23"/></g>
+    </g>
+  </g>
+</svg>

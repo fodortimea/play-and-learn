@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the window pane misted over by the steam, with little water drops. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). Stands on y 560. Same geometry as window.svg.
+       #window-mist: the white mist on the glass (fade in). #window-drops: the water drops (may slide down slowly, ~20 units).
+       Clip id work-window-misty-clip. -->
+  <defs>
+    <clipPath id="work-window-misty-clip"><rect x="232" y="104" width="336" height="336" rx="28"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="190" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="252" y="452" width="32" height="80" rx="12" fill="#e7ac70"/>
+    <rect x="516" y="452" width="32" height="80" rx="12" fill="#e7ac70"/>
+    <rect x="214" y="520" width="108" height="36" rx="18" fill="#f0c08a"/>
+    <rect x="478" y="520" width="108" height="36" rx="18" fill="#f0c08a"/>
+    <rect x="194" y="66" width="412" height="412" rx="52" fill="#f0c08a"/>
+    <path d="M220 110 Q226 92 244 86" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <g id="window-glass">
+      <rect x="232" y="104" width="336" height="336" rx="28" fill="#eef8fd"/>
+      <g clip-path="url(#work-window-misty-clip)" fill="none" stroke="#ffffff">
+        <path d="M262 186 L340 118" stroke-width="18"/><path d="M270 236 L392 128" stroke-width="10"/>
+      </g>
+    </g>
+    <g id="window-mist" stroke="none">
+      <rect x="232" y="104" width="336" height="336" rx="28" fill="#ffffff" opacity="0.75"/>
+    </g>
+    <g id="window-drops" fill="#c4e2f7" stroke-width="5">
+      <path d="M296 290 Q313 312 312 322 Q310 336 296 336 Q282 336 280 322 Q279 312 296 290 Z"/>
+      <path d="M472 236 Q489 258 488 268 Q486 282 472 282 Q458 282 456 268 Q455 258 472 236 Z"/>
+      <path d="M522 354 Q539 376 538 386 Q536 400 522 400 Q508 400 506 386 Q505 376 522 354 Z"/>
+      <path d="M384 368 Q401 390 400 400 Q398 414 384 414 Q370 414 368 400 Q367 390 384 368 Z"/>
+      <path d="M414 170 Q431 192 430 202 Q428 216 414 216 Q400 216 398 202 Q397 192 414 170 Z"/>
+      <path d="M330 188 Q347 210 346 220 Q344 234 330 234 Q316 234 314 220 Q313 210 330 188 Z"/>
+      <path d="M500 144 Q517 166 516 176 Q514 190 500 190 Q486 190 484 176 Q483 166 500 144 Z"/>
+    </g>
+    <rect x="232" y="104" width="336" height="336" rx="28" fill="none"/>
+  </g>
+</svg>

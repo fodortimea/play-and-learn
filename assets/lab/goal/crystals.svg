@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "crystals": a string hanging from a pencil, covered in sparkling white salt crystals. Original art for
+       play-and-learn (style: docs/spikes/lab-art/style.md). #goal-crystals: the crystals and sparkles (slow twinkle,
+       or grow 0.9 to 1 around 200, 170). -->
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 30 L344 42 L300 54 Z" fill="#fff1dc"/>
+    <path d="M330 38 L344 42 L330 46 Z" fill="#3b2f2c" stroke-width="5"/>
+    <rect x="70" y="30" width="236" height="24" rx="10" fill="#f7c21b"/>
+    <rect x="56" y="30" width="34" height="24" rx="10" fill="#e8637a"/>
+    <path d="M200 54 V270" stroke-width="14" fill="none"/>
+    <path d="M200 54 V270" stroke="#fff1dc" stroke-width="5" fill="none"/>
+    <g id="goal-crystals">
+      <g fill="#ffffff" stroke-width="6">
+        <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(186 100) scale(1.2)"/>
+        <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(220 140) scale(1.4) rotate(20)"/>
+        <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(180 184) scale(1.5) rotate(-14)"/>
+        <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(218 226) scale(1.3) rotate(30)"/>
+        <path d="M0 -24 L16 -6 L10 20 L-10 20 L-16 -6 Z" transform="translate(196 262) scale(1.6)"/>
+      </g>
+      <path d="M180 94 L186 108 M214 134 L222 150 M174 178 L180 192 M194 256 L196 272" stroke="#c4e2f7" stroke-width="5" fill="none"/>
+      <g fill="#ffc83a" stroke-width="5">
+        <path d="M290 110 Q295 132 316 137 Q295 142 290 164 Q285 142 264 137 Q285 132 290 110 Z"/>
+        <path d="M110 170 Q114 186 130 190 Q114 194 110 210 Q106 194 90 190 Q106 186 110 170 Z"/>
+        <path d="M296 220 Q299 232 312 235 Q299 238 296 250 Q293 238 280 235 Q293 232 296 220 Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

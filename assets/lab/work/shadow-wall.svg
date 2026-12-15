@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Overlay for sunbeam.svg (same frame): the soft shadow the wooden block throws onto the wall.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Ink at low opacity, no outline.
+       #block-shadow: fade it in. -->
+  <path id="block-shadow" d="M372 300 Q372 280 394 282 L690 304 Q716 306 716 330 V390 Q716 414 690 412 L394 404 Q372 404 372 382 Z" fill="#3b2f2c" opacity="0.1"/>
+</svg>

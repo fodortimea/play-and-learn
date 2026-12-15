@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "float": a little duck nudges the floating apple on the pond. Original art for play-and-learn
+       (style: docs/spikes/lab-art/style.md). The water is drawn over the duck and the apple, so they sit in it.
+       #reveal-move: the duck (a gentle nudge to the right and back, about 24 units). #reveal-sparkles: slow twinkle. -->
+  <defs>
+    <clipPath id="reveal-float-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-float-apple-clip"><path d="M800 306 C761 272 675 277 667 378 C660 477 727 547 771 545 C787 544 792 537 800 537 C808 537 813 544 829 545 C873 547 940 477 933 378 C925 277 839 272 800 306 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-float-clip)">
+      <rect width="1200" height="800" fill="#dff1ff" stroke="none"/>
+      <path transform="translate(1000 140)" d="M-66 45 Q-96 45 -93 18 Q-90 -9 -60 -9 Q-54 -45 -15 -48 Q18 -51 33 -24 Q51 -39 72 -27 Q96 -12 84 15 Q102 27 93 39 Q87 48 69 45 Z" fill="#ffffff"/>
+      <path transform="translate(260 120) scale(0.8)" d="M-66 45 Q-96 45 -93 18 Q-90 -9 -60 -9 Q-54 -45 -15 -48 Q18 -51 33 -24 Q51 -39 72 -27 Q96 -12 84 15 Q102 27 93 39 Q87 48 69 45 Z" fill="#ffffff" stroke-width="10"/>
+      <!-- far bank -->
+      <path d="M-10 500 Q400 470 820 490 Q1020 500 1210 480 V580 H-10 Z" fill="#e0f6e8"/>
+
+      <!-- the apple, floating -->
+      <g transform="translate(0 90)">
+      <path d="M800 306 Q796 268 814 240" fill="none" stroke-width="28"/>
+      <path d="M800 306 Q796 268 814 240" fill="none" stroke="#d49660" stroke-width="12"/>
+      <path d="M816 262 C834 222 878 214 900 224 C888 256 852 274 816 262 Z" fill="#3cae6c"/>
+      <path d="M800 306 C761 272 675 277 667 378 C660 477 727 547 771 545 C787 544 792 537 800 537 C808 537 813 544 829 545 C873 547 940 477 933 378 C925 277 839 272 800 306 Z" fill="#cc3a40" stroke="none"/>
+      <g clip-path="url(#reveal-float-apple-clip)" stroke="none">
+        <path d="M800 306 C761 272 675 277 667 378 C660 477 727 547 771 545 C787 544 792 537 800 537 C808 537 813 544 829 545 C873 547 940 477 933 378 C925 277 839 272 800 306 Z" transform="translate(-20 -16)" fill="#e5484d"/>
+      </g>
+      <path d="M800 306 C761 272 675 277 667 378 C660 477 727 547 771 545 C787 544 792 537 800 537 C808 537 813 544 829 545 C873 547 940 477 933 378 C925 277 839 272 800 306 Z" fill="none"/>
+      <path d="M700 380 Q702 336 736 316" fill="none" stroke="#ffffff" stroke-width="16"/>
+      </g>
+
+      <!-- the duck -->
+      <g id="reveal-move" transform="translate(430 530)">
+        <path d="M-104 -20 Q-150 -50 -154 -96 Q-110 -84 -80 -50 Z" fill="#f7c21b"/>
+        <ellipse cx="0" cy="10" rx="136" ry="74" fill="#f7c21b"/>
+        <path d="M-70 0 Q-20 -36 40 -6 Q0 36 -70 0 Z" fill="#e59a00"/>
+        <ellipse cx="178" cy="-78" rx="44" ry="20" fill="#f7821b"/>
+        <circle cx="96" cy="-96" r="66" fill="#f7c21b"/>
+        <g stroke="none">
+          <ellipse cx="118" cy="-110" rx="15" ry="18" fill="#3b2f2c"/>
+          <circle cx="112" cy="-117" r="6" fill="#ffffff"/>
+          <circle cx="123" cy="-103" r="2.5" fill="#ffffff"/>
+        </g>
+        <path d="M54 -126 Q64 -148 88 -154" fill="none" stroke="#ffffff" stroke-width="12"/>
+        <path d="M-96 -16 Q-80 -44 -46 -54" fill="none" stroke="#ffffff" stroke-width="12"/>
+      </g>
+
+      <!-- the pond, over the duck and the apple -->
+      <rect x="-10" y="566" width="1220" height="250" fill="#c4e2f7"/>
+      <rect x="-10" y="570" width="1220" height="16" fill="#ffffff" opacity="0.3" stroke="none"/>
+      <g fill="none" stroke="#ffffff" stroke-width="10">
+        <path d="M640 606 Q680 594 720 602 M880 602 Q920 594 958 606"/>
+        <path d="M250 610 Q290 598 330 606 M560 614 Q600 602 640 610"/>
+        <path d="M120 700 Q170 688 220 696 M820 720 Q880 708 940 716"/>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M600 200 Q605 224 628 230 Q605 236 600 260 Q595 236 572 230 Q595 224 600 200 Z"/>
+    <path d="M980 280 Q984 298 1002 302 Q984 306 980 324 Q976 306 958 302 Q976 298 980 280 Z"/>
+    <path d="M250 270 Q253 284 266 287 Q253 290 250 304 Q247 290 234 287 Q247 284 250 270 Z"/>
+  </g>
+</svg>

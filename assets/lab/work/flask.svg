@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the empty mixing flask. Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       Stands on y 560, centre x 400. Mouth (pour target) at (400, 168).
+       #work-liquid: hidden (opacity 0). Code sets its fill, fades it in and moves it on Y:
+       translateY(0) = full (liquid top y 410), translateY(75) = half, translateY(150) = empty. -->
+  <defs>
+    <clipPath id="work-flask-clip"><path d="M356 290 L250 504 Q232 560 290 560 H510 Q568 560 550 504 L444 290 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="170" ry="14" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M356 290 L250 504 Q232 560 290 560 H510 Q568 560 550 504 L444 290 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-flask-clip)" stroke="none">
+      <g id="work-liquid" fill="#f7821b" opacity="0">
+        <rect x="220" y="410" width="360" height="160"/>
+        <rect x="220" y="410" width="360" height="16" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <path d="M356 290 L250 504 Q232 560 290 560 H510 Q568 560 550 504 L444 290 Z" fill="none"/>
+    <!-- neck and lip -->
+    <rect x="356" y="186" width="88" height="108" fill="#eef8fd" stroke="none"/>
+    <path d="M356 186 V292 M444 186 V292" fill="none"/>
+    <rect x="340" y="164" width="120" height="32" rx="16" fill="#ffffff"/>
+    <!-- highlights -->
+    <path d="M326 384 L292 456" stroke="#ffffff" stroke-width="18" fill="none"/>
+    <circle cx="278" cy="492" r="9" fill="#ffffff" stroke="none"/>
+    <path d="M376 220 V262" stroke="#ffffff" stroke-width="12" fill="none"/>
+  </g>
+</svg>

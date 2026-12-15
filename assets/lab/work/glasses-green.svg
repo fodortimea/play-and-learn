@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Work area: the two glasses after both steps: glass 1 pink (lemon), glass 2 green-blue (baking soda, a little
+       white powder on its bottom). Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 560.
+       Same geometry as glasses.svg. #work-liquid-1 (pink #f7a1c0), #work-liquid-2 (green-blue #2fa69a): code may set fill.
+       #work-lemon: the lemon slice. #work-soda: the powder. Clip ids work-glasses-green-clip-1, work-glasses-green-clip-2. -->
+  <defs>
+    <clipPath id="work-glasses-green-clip-1"><path d="M170 250 H370 L360 516 Q358 556 320 556 H220 Q182 556 180 516 Z"/></clipPath>
+    <clipPath id="work-glasses-green-clip-2"><path d="M430 250 H630 L620 516 Q618 556 580 556 H480 Q442 556 440 516 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="400" cy="564" rx="250" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <path d="M170 250 H370 L360 516 Q358 556 320 556 H220 Q182 556 180 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-glasses-green-clip-1)" stroke="none">
+      <g id="work-liquid-1" fill="#f7a1c0"><rect x="160" y="340" width="220" height="230"/><rect x="160" y="340" width="220" height="16" fill="#ffffff" opacity="0.3"/></g>
+    </g>
+    <path d="M170 250 H370 L360 516 Q358 556 320 556 H220 Q182 556 180 516 Z" fill="none"/>
+    <rect x="160" y="238" width="220" height="24" rx="12" fill="#ffffff"/>
+    <path d="M200 286 V470" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <path d="M430 250 H630 L620 516 Q618 556 580 556 H480 Q442 556 440 516 Z" fill="#eef8fd"/>
+    <g clip-path="url(#work-glasses-green-clip-2)" stroke="none">
+      <g id="work-liquid-2" fill="#2fa69a"><rect x="420" y="340" width="220" height="230"/><rect x="420" y="340" width="220" height="16" fill="#ffffff" opacity="0.3"/></g>
+      <g id="work-soda"><path d="M486 556 Q500 520 530 518 Q560 520 574 556 Z" fill="#ffffff"/></g>
+    </g>
+    <path d="M430 250 H630 L620 516 Q618 556 580 556 H480 Q442 556 440 516 Z" fill="none"/>
+    <rect x="420" y="238" width="220" height="24" rx="12" fill="#ffffff"/>
+    <path d="M460 286 V470" stroke="#ffffff" stroke-width="14" fill="none"/>
+    <g id="work-lemon" transform="translate(340 232)">
+      <circle r="44" fill="#f7c21b"/><circle r="31" fill="#fbe38a" stroke="none"/>
+      <path d="M0 -28 V28 M-24 -14 L24 14 M-24 14 L24 -14" stroke="#f7c21b" stroke-width="6" fill="none"/>
+    </g>
+  </g>
+</svg>

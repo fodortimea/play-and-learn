@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Order "lava-lamp": the bottle of golden oil with round purple blobs rising through it. Original art for
+       play-and-learn (style: docs/spikes/lab-art/style.md). The bottle of work/lava-bottle-blobs.svg at half size
+       (strokes doubled). #goal-blobs: the blobs (rise and sink slowly). Clip id goal-lava-lamp-clip. -->
+  <defs>
+    <clipPath id="goal-lava-lamp-clip"><path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z"/></clipPath>
+  </defs>
+  <g transform="translate(0 -18) scale(0.5)" stroke="#3b2f2c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z" fill="#eef8fd"/>
+    <g clip-path="url(#goal-lava-lamp-clip)" stroke="none">
+      <rect x="250" y="230" width="300" height="250" fill="#f7c21b"/><rect x="250" y="230" width="300" height="24" fill="#ffffff" opacity="0.3"/>
+      <path d="M250 470 H350 Q372 446 396 470 H550 V570 H250 Z" fill="#8e4ec6"/>
+      <g id="goal-blobs" fill="#8e4ec6">
+        <ellipse cx="356" cy="306" rx="36" ry="44"/><ellipse cx="456" cy="372" rx="32" ry="38"/><ellipse cx="384" cy="420" rx="24" ry="28"/><ellipse cx="460" cy="272" rx="20" ry="24"/>
+      </g>
+      <g fill="#ffffff" opacity="0.75"><circle cx="344" cy="290" r="9"/><circle cx="446" cy="356" r="8"/><circle cx="420" cy="310" r="7"/></g>
+    </g>
+    <path d="M340 120 H460 V170 Q540 200 540 270 V516 Q540 556 500 556 H300 Q260 556 260 516 V270 Q260 200 340 170 Z" fill="none"/>
+    <rect x="324" y="100" width="152" height="36" rx="18" fill="#ffffff"/>
+    <path d="M290 296 V496" stroke="#ffffff" stroke-width="24" fill="none"/>
+  </g>
+</svg>

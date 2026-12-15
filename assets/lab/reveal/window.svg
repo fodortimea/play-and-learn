@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Reveal "window": the lab window is misted over by the kettle's steam and a big heart is drawn in the mist.
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md).
+       #reveal-move: the heart (draw it in with a stroke-dash animation, or fade/grow in around 600 290).
+       #reveal-drops: the water drops on the glass (may slide down slowly). #reveal-steam: the kettle's steam (rise, fade).
+       #reveal-sparkles: slow twinkle. The kitten (who drew the heart) is shown next to the card by code. -->
+  <defs>
+    <clipPath id="reveal-window-clip"><rect x="4" y="4" width="1192" height="792" rx="56"/></clipPath>
+    <clipPath id="reveal-window-glass-clip"><rect x="402" y="102" width="396" height="368" rx="30"/></clipPath>
+    <clipPath id="reveal-window-kettle-clip"><path d="M112 336 Q104 222 200 216 Q296 222 288 336 Q286 360 262 360 H138 Q114 360 112 336 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g clip-path="url(#reveal-window-clip)">
+      <rect width="1200" height="800" fill="#fdebd0" stroke="none"/>
+      <rect y="440" width="1200" height="200" fill="#f9e2c0" stroke="none"/>
+      <path d="M0 440 H1200" stroke="#f0cf9f"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="#f0c08a"/>
+      <rect x="-40" y="676" width="1280" height="160" fill="#e7ac70"/>
+      <path d="M-40 698 H1240" stroke="#d49660" stroke-width="10" fill="none"/>
+      <rect x="-40" y="620" width="1280" height="56" rx="20" fill="none"/>
+    </g>
+
+    <!-- the window -->
+    <rect x="362" y="62" width="476" height="448" rx="56" fill="#f0c08a"/>
+    <rect x="402" y="102" width="396" height="368" rx="30" fill="#eef8fd"/>
+    <rect x="402" y="102" width="396" height="368" rx="30" fill="#ffffff" opacity="0.75" stroke="none"/>
+    <g id="reveal-move" clip-path="url(#reveal-window-glass-clip)">
+      <path d="M600 368.2 C586.8 359.4 490 304.4 490 251.6 C490 212 531.8 194.4 564.8 205.4 C582.4 212 593.4 223 600 236.2 C606.6 223 617.6 212 635.2 205.4 C668.2 194.4 710 212 710 251.6 C710 304.4 613.2 359.4 600 368.2 Z" fill="none" stroke="#c4e2f7" stroke-width="24"/>
+    </g>
+    <g id="reveal-drops" fill="#c4e2f7" stroke-width="5">
+      <path d="M452 360 Q469 382 468 392 Q466 406 452 406 Q438 406 436 392 Q435 382 452 360 Z"/>
+      <path d="M760 250 Q777 272 776 282 Q774 296 760 296 Q746 296 744 282 Q743 272 760 250 Z"/>
+      <path d="M720 140 Q737 162 736 172 Q734 186 720 186 Q706 186 704 172 Q703 162 720 140 Z"/>
+      <path d="M470 150 Q484 168 483 176 Q482 188 470 188 Q458 188 457 176 Q456 168 470 150 Z"/>
+      <path d="M620 410 Q634 428 633 436 Q632 448 620 448 Q608 448 607 436 Q606 428 620 410 Z"/>
+    </g>
+    <rect x="402" y="102" width="396" height="368" rx="30" fill="none"/>
+    <path d="M386 112 Q392 92 412 86" stroke="#ffffff" stroke-width="10" fill="none"/>
+    <rect x="340" y="496" width="520" height="32" rx="16" fill="#e7ac70"/>
+
+    <!-- the kettle on the bench, steaming -->
+    <g transform="translate(780 260)">
+      <ellipse cx="200" cy="364" rx="100" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+      <path d="M148 226 Q148 136 200 136 Q252 136 252 226" stroke-width="34" fill="none"/>
+      <path d="M148 226 Q148 136 200 136 Q252 136 252 226" stroke="#f0c08a" stroke-width="18" fill="none"/>
+      <path d="M124 296 Q84 286 68 240 L90 230 Q104 262 128 264 Z" fill="#e5484d"/>
+      <path d="M112 336 Q104 222 200 216 Q296 222 288 336 Q286 360 262 360 H138 Q114 360 112 336 Z" fill="#cc3a40" stroke="none"/>
+      <g clip-path="url(#reveal-window-kettle-clip)" stroke="none">
+        <path d="M112 336 Q104 222 200 216 Q296 222 288 336 Q286 360 262 360 H138 Q114 360 112 336 Z" transform="translate(-14 -12)" fill="#e5484d"/>
+      </g>
+      <path d="M112 336 Q104 222 200 216 Q296 222 288 336 Q286 360 262 360 H138 Q114 360 112 336 Z" fill="none"/>
+      <path d="M136 262 Q140 244 154 236" stroke="#ffffff" stroke-width="12" fill="none"/>
+      <ellipse cx="200" cy="218" rx="58" ry="14" fill="#e5484d"/>
+      <ellipse cx="200" cy="200" rx="16" ry="12" fill="#f0c08a"/>
+      <g id="reveal-steam" stroke-width="13">
+        <g transform="translate(-104 70) scale(0.6)"><path d="M44 132 Q14 132 16 106 Q18 82 44 82 Q46 48 82 42 Q112 38 124 62 Q140 48 160 60 Q182 74 172 98 Q190 110 180 126 Q172 134 156 132 Z" fill="#ffffff"/><path d="M44 104 Q50 84 70 78" fill="none" stroke="#e6ecf4" stroke-width="16"/></g>
+      </g>
+    </g>
+  </g>
+  <rect x="4" y="4" width="1192" height="792" rx="56" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  <g id="reveal-sparkles" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+    <path d="M220 200 Q225 224 248 230 Q225 236 220 260 Q215 236 192 230 Q215 224 220 200 Z"/>
+    <path d="M960 120 Q964 138 982 142 Q964 146 960 164 Q956 146 938 142 Q956 138 960 120 Z"/>
+    <path d="M250 470 Q253 484 266 487 Q253 490 250 504 Q247 490 234 487 Q247 484 250 470 Z"/>
+  </g>
+</svg>

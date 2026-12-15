@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Paint jar, yellow. Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Stands on y 360.
+       #jar-liquid: code may set fill; move it down (translateY 0 = full, 150 = empty) to pour. -->
+  <defs><clipPath id="jar-yellow-clip"><rect x="112" y="134" width="176" height="226" rx="46"/></clipPath></defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="200" cy="364" rx="100" ry="14" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+    <rect x="112" y="134" width="176" height="226" rx="46" fill="#eef8fd"/>
+    <g clip-path="url(#jar-yellow-clip)" stroke="none">
+      <g id="jar-liquid" fill="#f7c21b">
+        <rect x="100" y="210" width="200" height="160"/>
+        <rect x="100" y="210" width="200" height="16" fill="#ffffff" opacity="0.3"/>
+      </g>
+    </g>
+    <rect x="112" y="134" width="176" height="226" rx="46" fill="none"/>
+    <rect x="130" y="110" width="140" height="32" rx="14" fill="#ffffff"/>
+    <path d="M138 174 V290" stroke="#ffffff" stroke-width="16" fill="none"/>
+    <circle cx="138" cy="316" r="8" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>
