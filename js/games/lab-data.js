@@ -87,7 +87,7 @@ export const EXPERIMENTS = [
   ]),
   experiment('egg', 2, true, [
     step('pan', [ok('burner', 'fry'), hint('egg', 'freezer'), hint('egg', 'shelf')]),
-    step('pan', [demo('egg', 'freezer', 'stay-cooked')], { demo: true }),
+    step('pan-fried', [demo('egg', 'freezer', 'stay-cooked')], { demo: true }),
   ]),
   experiment('salt-egg', 2, false, [step('egg-glass', [ok('salt', 'rise'), found('salt-egg', 'water', 'stay-down'), found('salt-egg', 'ice-cube', 'stay-down')])]),
   experiment('sugar', 2, false, [step('lemonade-glass', [ok('warm-water', 'dissolve-fast'), found('sugar', 'cold-water', 'dissolve-slow'), hint('sugar', 'empty-cup')])]),
@@ -97,53 +97,53 @@ export const EXPERIMENTS = [
   // ---- star 3: recipes (one ok choice per step in recipe order, plus one extra item; the bench shows all of them) ----
   experiment('volcano', 3, false, [
     step('volcano-bottle', [ok('baking-soda', 'sprinkle')]),
-    step('volcano-bottle', [ok('red-colour', 'pour')]),
-    step('volcano-bottle', [ok('vinegar', 'fizz')]),
+    step('volcano-bottle-soda', [ok('red-colour', 'pour')]),
+    step('volcano-bottle-red', [ok('vinegar', 'fizz')]),
   ], hint('volcano', 'sugar')),
   experiment('cabbage', 3, true, [
     step('cabbage-pot', [ok('red-cabbage', 'heat')]),
     step('glasses', [ok('lemon', 'turn-pink')]),
-    step('glasses', [ok('baking-soda', 'turn-green')]),
+    step('glasses-pink', [ok('baking-soda', 'turn-green')]),
   ], hint('cabbage', 'salt')),
   experiment('purple-ice', 3, false, [
     step('lolly-mould', [ok('jar-red', 'pour')]),
-    step('lolly-mould', [ok('jar-blue', 'pour')]),
-    step('lolly-mould', [ok('freezer', 'freeze')]),
+    step('lolly-mould-red', [ok('jar-blue', 'pour')]),
+    step('lolly-mould-purple', [ok('freezer', 'freeze')]),
   ], hint('purple-ice', 'jar-yellow')),
   experiment('lava-lamp', 3, false, [
     step('lava-bottle', [ok('oil', 'pour')]),
-    step('lava-bottle', [ok('coloured-water', 'pour')]),
-    step('lava-bottle', [ok('fizzy-tablet', 'fizz')]),
+    step('lava-bottle-oil', [ok('coloured-water', 'pour')]),
+    step('lava-bottle-water', [ok('fizzy-tablet', 'fizz')]),
   ], hint('lava-lamp', 'salt')),
   experiment('raisins', 3, false, [
     step('raisin-glass', [ok('fizzy-water', 'pour')]),
-    step('raisin-glass', [ok('raisins', 'drop')]),
-    step('raisin-glass', [ok('clock', 'wait')]),
+    step('raisin-glass-fizzy', [ok('raisins', 'drop')]),
+    step('raisin-glass-raisins', [ok('clock', 'wait')]),
   ], hint('raisins', 'still-water')),
   experiment('milk-colours', 3, false, [
     step('milk-plate', [ok('milk', 'pour')]),
-    step('milk-plate', [ok('colour-drops', 'drop')]),
-    step('milk-plate', [ok('dish-soap', 'swirl')]),
+    step('milk-plate-milk', [ok('colour-drops', 'drop')]),
+    step('milk-plate-drops', [ok('dish-soap', 'swirl')]),
   ], hint('milk-colours', 'water')),
   experiment('crystals', 3, true, [
     step('crystal-jar', [ok('warm-water', 'pour')]),
-    step('crystal-jar', [ok('salt', 'sprinkle')]),
-    step('crystal-jar', [ok('string', 'grow')]),
+    step('crystal-jar-water', [ok('salt', 'sprinkle')]),
+    step('crystal-jar-salty', [ok('string', 'grow')]),
   ], hint('crystals', 'sugar-cube')),
   experiment('secret-ink', 3, true, [
     step('paper', [ok('lemon', 'squeeze')]),
     step('paper', [ok('brush', 'paint')]),
-    step('paper', [ok('lamp', 'warm')]),
+    step('paper-lemon', [ok('lamp', 'warm')]),
   ], hint('secret-ink', 'water')),
   experiment('walking-water', 3, false, [
     step('three-glasses', [ok('red-water', 'pour')]),
-    step('three-glasses', [ok('blue-water', 'pour')]),
-    step('three-glasses', [ok('paper-towel', 'climb')]),
+    step('three-glasses-red', [ok('blue-water', 'pour')]),
+    step('three-glasses-blue', [ok('paper-towel', 'climb')]),
   ], hint('walking-water', 'spoon')),
   experiment('rainbow-jar', 3, false, [
     step('layer-jar', [ok('honey', 'pour')]),
-    step('layer-jar', [ok('coloured-water', 'pour')]),
-    step('layer-jar', [ok('oil', 'pour')]),
+    step('layer-jar-honey', [ok('coloured-water', 'pour')]),
+    step('layer-jar-water', [ok('oil', 'pour')]),
   ], hint('rainbow-jar', 'milk')),
 ];
 
@@ -157,6 +157,31 @@ function collectItems() {
   return Object.fromEntries([...ids].map((id) => [id, `assets/lab/items/${id}.svg`]));
 }
 export const ITEMS = collectItems();
+
+// The work vessel file each ok step ends in (assets/lab/work/<name>.svg), by experiment id, one entry per step. A step's own
+// `work` is its start state; the renderer crossfades from it to this file, and the next step starts from here. Stars 2 and 3.
+export const WORK_END = {
+  freeze: ['button-mould-ice'],
+  thaw: ['dog-bowl-water'],
+  'steam-lid': ['pot-boiling'],
+  window: ['pot-boiling', 'window-misty'],
+  chocolate: ['chocolate-pot-melted', 'heart-mould-hard'],
+  egg: ['pan-fried', 'pan-fried'],
+  'salt-egg': ['egg-glass'],
+  sugar: ['lemonade-glass'],
+  'oil-water': ['glass'],
+  balloon: ['bottle-balloon-full'],
+  volcano: ['volcano-bottle-soda', 'volcano-bottle-red', 'volcano-bottle-foam'],
+  cabbage: ['cabbage-pot-juice', 'glasses-pink', 'glasses-green'],
+  'purple-ice': ['lolly-mould-red', 'lolly-mould-purple', 'lolly-mould-frozen'],
+  'lava-lamp': ['lava-bottle-oil', 'lava-bottle-water', 'lava-bottle-blobs'],
+  raisins: ['raisin-glass-fizzy', 'raisin-glass-raisins', 'raisin-glass-up'],
+  'milk-colours': ['milk-plate-milk', 'milk-plate-drops', 'milk-plate-swirl'],
+  crystals: ['crystal-jar-water', 'crystal-jar-salty', 'crystal-jar-string'],
+  'secret-ink': ['paper', 'paper-lemon', 'paper-star'],
+  'walking-water': ['three-glasses-red', 'three-glasses-blue', 'three-glasses-purple'],
+  'rainbow-jar': ['layer-jar-honey', 'layer-jar-water', 'layer-jar-oil'],
+};
 
 export const experimentById = (id) => EXPERIMENTS.find((e) => e.id === id) || null;
 

@@ -1,16 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
-  <!-- A metal spoon lying on the bench (the metal cousin of wooden-spoon.svg, mirrored). Original art for
-       play-and-learn (style: docs/spikes/lab-art/style.md). Rests on y 360. No ids. -->
-  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="200" cy="362" rx="166" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
-    <rect x="160" y="306" width="206" height="38" rx="19" fill="#aab4c0"/>
-    <rect x="160" y="306" width="202" height="28" rx="14" fill="#c9d1da" stroke="none"/>
-    <rect x="160" y="306" width="206" height="38" rx="19" fill="none"/>
-    <ellipse cx="100" cy="300" rx="76" ry="58" fill="#aab4c0"/>
-    <ellipse cx="92" cy="292" rx="70" ry="52" fill="#c9d1da" stroke="none"/>
-    <ellipse cx="100" cy="300" rx="76" ry="58" fill="none"/>
-    <ellipse cx="96" cy="300" rx="48" ry="34" fill="#aab4c0" stroke="none"/>
-    <path d="M300 318 H340" fill="none" stroke="#ffffff" stroke-width="8"/>
-    <path d="M50 268 Q62 254 82 250" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <!-- A metal spoon leaning on its bowl, handle up to the right (kept inside the bench slot, x 84 to 322).
+       Original art for play-and-learn (style: docs/spikes/lab-art/style.md). Rests on y 360. No ids for code;
+       clip ids item-spoon-bowl-clip and item-spoon-handle-clip. -->
+  <defs>
+    <clipPath id="item-spoon-handle-clip"><path d="M-12 -50 L-20 -208 A20 20 0 0 1 20 -208 L12 -50 Z"/></clipPath>
+    <clipPath id="item-spoon-bowl-clip"><ellipse cx="0" cy="0" rx="54" ry="68"/></clipPath>
+  </defs>
+  <ellipse cx="160" cy="363" rx="78" ry="10" fill="#3b2f2c" opacity="0.1"/>
+  <g transform="translate(150 292) rotate(40)" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-12 -50 L-20 -208 A20 20 0 0 1 20 -208 L12 -50 Z" fill="#aab4c0"/>
+    <path d="M-20 -46 L-28 -212 A20 20 0 0 1 12 -212 L4 -46 Z" fill="#c9d1da" stroke="none" clip-path="url(#item-spoon-handle-clip)"/>
+    <path d="M-12 -50 L-20 -208 A20 20 0 0 1 20 -208 L12 -50 Z" fill="none"/>
+    <ellipse cx="0" cy="0" rx="54" ry="68" fill="#aab4c0"/>
+    <ellipse cx="-8" cy="-10" rx="54" ry="68" fill="#c9d1da" stroke="none" clip-path="url(#item-spoon-bowl-clip)"/>
+    <ellipse cx="0" cy="0" rx="54" ry="68" fill="none"/>
+    <ellipse cx="2" cy="6" rx="34" ry="46" fill="#aab4c0" stroke="none"/>
+    <path d="M-34 -30 Q-30 -50 -14 -56" fill="none" stroke="#ffffff" stroke-width="10"/>
+    <path d="M-8 -120 L-10 -180" fill="none" stroke="#ffffff" stroke-width="8"/>
   </g>
 </svg>

@@ -310,3 +310,24 @@ test('wiggleCandidate: only after the level threshold', () => {
   assert.equal(wiggleCandidate(v, 1, initialState(), 3, 3), 'red-colour');
   assert.equal(wiggleCandidate(v, 1, initialState(), 2, 3), null);
 });
+
+test('data: stars 2 and 3 carry the vessel state forward (WORK_END)', async () => {
+  const { existsSync } = await import('node:fs');
+  const { WORK_END } = await import('../../js/games/lab-data.js');
+  const file = (name) => new URL(`../../assets/lab/work/${name}.svg`, import.meta.url);
+  const upper = EXPERIMENTS.filter((e) => e.level > 1);
+  assert.deepEqual(Object.keys(WORK_END).sort(), upper.map((e) => e.id).sort());
+  for (const e of upper) {
+    const ends = WORK_END[e.id];
+    assert.equal(ends.length, e.steps.length, `${e.id} one end state per step`);
+    e.steps.forEach((s, i) => {
+      assert.ok(existsSync(file(s.work)), `${e.id} step ${i} start ${s.work}`);
+      assert.ok(existsSync(file(ends[i])), `${e.id} step ${i} end ${ends[i]}`);
+      if (i > 0 && s.work !== ends[i - 1]) {
+        // a change of vessel between steps is fine (pot -> window, pot -> glasses); the same vessel must carry its state on
+        assert.notEqual(s.work.split('-')[0], ends[i - 1].split('-')[0], `${e.id} step ${i} starts from ${s.work}, step ${i - 1} ended in ${ends[i - 1]}`);
+      }
+    });
+    if (e.level === 3) assert.equal(ends.at(-1) !== e.steps.at(-1).work, true, `${e.id} the last step changes something`);
+  }
+});
