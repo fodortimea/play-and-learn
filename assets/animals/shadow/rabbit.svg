@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: rabbit (házinyúl), sitting hunched as rabbits usually rest, side view facing right. Original art for
+       play-and-learn (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs dog and cat): long upright ears, rounded arched back, big long hind foot flat on the ground,
+       short front legs, small round fluffy tail, round head with a blunt nose.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- long ears, standing up -->
+    <ellipse cx="282" cy="126" rx="18" ry="62" transform="rotate(-16 282 126)"/>
+    <ellipse cx="312" cy="128" rx="17" ry="58" transform="rotate(4 312 128)"/>
+    <!-- round fluffy tail -->
+    <circle cx="82" cy="288" r="22"/>
+    <!-- arched, rounded body -->
+    <path d="M90 326 Q74 256 124 216 Q174 184 234 196 Q272 206 290 244 L304 300 Q306 340 282 350 L112 352 Q90 350 90 326 Z"/>
+    <!-- big hind foot flat on the ground, haunch -->
+    <ellipse cx="166" cy="346" rx="66" ry="10"/>
+    <ellipse cx="150" cy="300" rx="58" ry="46"/>
+    <!-- short front legs -->
+    <path d="M286 296 L290 346 M266 300 L268 346" fill="none" stroke-width="20"/>
+    <ellipse cx="298" cy="350" rx="16" ry="6"/>
+    <!-- round head, blunt nose -->
+    <ellipse cx="312" cy="226" rx="50" ry="40" transform="rotate(18 312 226)"/>
+    <circle cx="352" cy="246" r="18"/>
+  </g>
+</svg>

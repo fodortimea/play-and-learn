@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Monkey footprints (majom nyoma): a short walking trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code hand-foot. Telling features: prints like HANDS: the hind FOOT has a long sole, four long toes in
+       front and a BIG TOE set off to the side like a thumb (it can grip, like our thumb); the front HAND, set down
+       ahead of it, has four fingers and a thumb too. No claw marks (monkeys have flat nails).
+       Foot about 54 wide and 86 long, hand about 40 by 50.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in step by step). -->
+  <defs>
+    <clipPath id="foot-monkey-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- each print is one pressed shape with one outline: an ink layer (sole stroke 10, toe lines 15, big toe 17)
+         under the pressed layer (sole fill, toe lines 5, big toe 7). Drawn at scale 1 (outline 5). -->
+    <g id="foot-monkey-foot" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#3b2f2c">
+        <path fill="#3b2f2c" stroke-width="10" d="M-10 -14 Q-12 -26 2 -27 Q16 -27 16 -12 Q18 14 10 30 Q4 38 -4 34 Q-12 28 -11 10 Z"/>
+        <path fill="none" stroke-width="15" d="M-5 -22 L-8 -42 M1 -24 L1 -47 M7 -23 L10 -44 M13 -19 L18 -36"/>
+        <path fill="none" stroke-width="17" d="M-9 -6 L-28 -22"/>
+      </g>
+      <g stroke="#8f6947">
+        <path fill="#8f6947" stroke="none" d="M-10 -14 Q-12 -26 2 -27 Q16 -27 16 -12 Q18 14 10 30 Q4 38 -4 34 Q-12 28 -11 10 Z"/>
+        <path fill="none" stroke-width="5" d="M-5 -22 L-8 -42 M1 -24 L1 -47 M7 -23 L10 -44 M13 -19 L18 -36"/>
+        <path fill="none" stroke-width="7" d="M-9 -6 L-28 -22"/>
+      </g>
+    </g>
+    <g id="foot-monkey-hand" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#3b2f2c">
+        <path fill="#3b2f2c" stroke-width="10" d="M-9 -8 Q-8 -16 2 -16 Q12 -16 12 -6 Q12 8 4 12 Q-6 14 -9 4 Z"/>
+        <path fill="none" stroke-width="15" d="M-5 -14 L-7 -27 M0 -15 L0 -30 M5 -14 L7 -28 M10 -10 L14 -21 M-8 0 L-20 -9"/>
+      </g>
+      <g stroke="#8f6947">
+        <path fill="#8f6947" stroke="none" d="M-9 -8 Q-8 -16 2 -16 Q12 -16 12 -6 Q12 8 4 12 Q-6 14 -9 4 Z"/>
+        <path fill="none" stroke-width="5" d="M-5 -14 L-7 -27 M0 -15 L0 -30 M5 -14 L7 -28 M10 -10 L14 -21 M-8 0 L-20 -9"/>
+      </g>
+    </g>
+    <!-- one step (a right foot and a right hand), toes up, centred on 0 0 -->
+    <g id="foot-monkey-step">
+      <use href="#foot-monkey-foot" transform="translate(10 18)"/>
+      <use href="#foot-monkey-hand" transform="translate(-26 -42) rotate(-6)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-monkey-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right: a left step, then a right step -->
+  <g id="foot-prints">
+    <use href="#foot-monkey-step" transform="translate(134 188) rotate(6) scale(-1 1)"/>
+    <use href="#foot-monkey-step" transform="translate(266 116) rotate(6)"/>
+  </g>
+</svg>

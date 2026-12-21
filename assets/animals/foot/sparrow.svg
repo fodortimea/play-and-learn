@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- House sparrow footprints (hazi vereb nyoma): two hops in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code bird-3toe. Telling features: a TINY perching bird's foot: three forward toes, no webbing, a long hind
+       toe straight back, claw dots at the tips. The sparrow HOPS, so the feet land side by side in PAIRS. Very
+       small (one foot about 34 wide, 75 long): the size of a pebble, compare the grass and the pebbles.
+       Ids: foot-ground (the mud card), foot-prints (the hops; could fade in pair by pair). -->
+  <defs>
+    <clipPath id="foot-sparrow-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one left foot, toes up, centred on 0 0, drawn at scale 1. Toes: an ink stroke 10 wider than the pressed
+         stroke on top (outline 5). Claw marks 5. -->
+    <g id="foot-sparrow-print" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 1 L0 -24 M-12 -15 L0 0 L12 -15 M0 0 L0 20" stroke="#3b2f2c" stroke-width="16"/>
+      <path d="M0 1 L0 -24 M-12 -15 L0 0 L12 -15 M0 0 L0 20" stroke="#8f6947" stroke-width="6"/>
+      <path d="M0 -35.5 L0 -39.5 M-19.2 -24 L-21.7 -27.2 M19.2 -24 L21.7 -27.2 M0 31.5 L0 35.5" stroke="#3b2f2c" stroke-width="5"/>
+    </g>
+    <!-- one hop: left and right foot side by side -->
+    <g id="foot-sparrow-pair">
+      <use href="#foot-sparrow-print" transform="translate(-25 0) rotate(6)"/>
+      <use href="#foot-sparrow-print" transform="translate(25 2) rotate(-6) scale(-1 1)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-sparrow-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- two hops, going up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-sparrow-pair" transform="translate(134 188) rotate(6)"/>
+    <use href="#foot-sparrow-pair" transform="translate(266 110) rotate(6)"/>
+  </g>
+</svg>

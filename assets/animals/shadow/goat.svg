@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: goat (kecske), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs sheep): smooth slim body with a
+       straight back, horns sweeping back, a beard under the chin, short tail held straight up, longer slim legs, head held high.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: long and fine; hocks back, knees in front, small hooves -->
+    <path d="M145.6 196 Q153.4 227.6 143 252.4 L129.4 286.3 L124.6 326.9 Q124.7 337.1 126.9 341.6 L128.5 354 L112.4 354 L114.9 342.7 Q111.1 337.1 113.6 325.8 L117 293.1 Q114.3 284 111.6 275 Q110 238.9 104.8 196 Z"/>
+    <path d="M169.6 196 Q181.4 227.6 174.2 252.4 L164.8 286.3 L165.2 326.9 Q166.5 337.1 169.3 341.6 L172.5 354 L156.4 354 L157.5 342.7 Q152.9 337.1 154.1 325.8 L153.3 293.1 Q149.4 284 145.6 275 Q139.5 238.9 128.8 196 Z"/>
+    <path d="M254 230 Q254.3 263.1 246 292 Q247.9 300.3 243.3 308.5 L239.6 329.2 Q239.8 338.5 241.1 342.6 L242.8 354 L227.6 354 L229.9 343.7 Q226.2 338.5 228.5 328.2 L231.3 308.5 Q229.5 300.3 232.4 292 Q232.4 254.8 226.8 230 Z"/>
+    <path d="M286 230 Q290.5 263.1 286 292 Q288.9 300.3 285.5 308.5 L284.4 329.2 Q285.8 338.5 287.7 342.6 L290.8 354 L275.6 354 L276.5 343.7 Q272.2 338.5 273.1 328.2 L273.5 308.5 Q270.5 300.3 272.4 292 Q267.6 254.8 258.8 230 Z"/>
+    <!-- /legs -->
+    <!-- short tail standing straight up -->
+    <path d="M110 186 Q98 164 104 140" fill="none" stroke-width="15"/>
+    <!-- slim body, straight back -->
+    <path d="M118 178 Q160 166 210 168 L262 166 Q290 168 294 196 Q294 232 272 244 Q230 252 184 250 L134 248 Q106 242 104 212 Q104 186 118 178 Z"/>
+    <!-- neck, head held high -->
+    <path d="M258 174 Q280 140 298 108 L332 114 Q330 160 296 232 L270 236 Z"/>
+    <!-- ear out sideways, pointing back -->
+    <ellipse cx="294" cy="122" rx="23" ry="8" transform="rotate(-14 294 122)"/>
+    <!-- horns sweeping back in an arc -->
+    <path d="M306 104 Q298 58 258 52 Q284 70 320 98 Z"/>
+    <!-- wedge head -->
+    <circle cx="318" cy="112" r="20"/>
+    <path d="M320 112 L352 146" fill="none" stroke-width="32"/>
+    <!-- beard -->
+    <path d="M334 150 Q334 180 344 194 Q352 178 354 152 Z"/>
+  </g>
+</svg>

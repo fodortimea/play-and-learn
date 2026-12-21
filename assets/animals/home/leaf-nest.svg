@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Nest in a pile of dry leaves under a bush (avarfeszek): hedgehog. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A heap of dry orange, yellow and brown leaves under a green bush, with a small dark opening at the bottom.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-leaf-nest-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-leaf-nest-c1"><path d="M20 240 Q-10 150 60 130 Q80 60 170 70 Q230 30 290 80 Q380 90 380 170 Q410 230 370 250 Z"/></clipPath>
+    <clipPath id="home-leaf-nest-c2"><path d="M40 270 Q50 190 130 176 Q200 160 270 176 Q350 192 360 270 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-leaf-nest-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 200 Q100 186 200 196 Q300 206 400 190 V300 H0 Z" fill="#bfe39b"/>
+      <path d="M0 246 Q120 230 220 244 Q320 256 400 240 V300 H0 Z" fill="#addb89"/>
+      <g clip-path="url(#home-leaf-nest-c1)"><path d="M20 240 Q-10 150 60 130 Q80 60 170 70 Q230 30 290 80 Q380 90 380 170 Q410 230 370 250 Z" fill="#6cc48a"/><path d="M20 240 Q-10 150 60 130 Q80 60 170 70 Q230 30 290 80 Q380 90 380 170 Q410 230 370 250 Z" transform="translate(14 14)" fill="#3cae6c"/></g><path d="M20 240 Q-10 150 60 130 Q80 60 170 70 Q230 30 290 80 Q380 90 380 170 Q410 230 370 250 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M100 150 q10 -10 24 -8 M250 120 q12 -8 26 -4 M310 190 q12 -8 26 -2" fill="none" stroke="#2f8a5a" stroke-width="6"/>
+      <g clip-path="url(#home-leaf-nest-c2)"><path d="M40 270 Q50 190 130 176 Q200 160 270 176 Q350 192 360 270 Z" fill="#95623a"/><path d="M40 270 Q50 190 130 176 Q200 160 270 176 Q350 192 360 270 Z" transform="translate(0 10)" fill="#b0784a"/></g><path d="M40 270 Q50 190 130 176 Q200 160 270 176 Q350 192 360 270 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M168 270 Q168 226 200 224 Q232 226 232 270 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="6"/>
+      <g transform="rotate(284 290 187)">
+      <path d="M270 187 Q290 173 310 187 Q290 201 270 187 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(90 169 194)">
+      <path d="M149 194 Q169 180 189 194 Q169 208 149 194 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(169 304 195)">
+      <path d="M284 195 Q304 181 324 195 Q304 209 284 195 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(350 186 196)">
+      <path d="M166 196 Q186 182 206 196 Q186 210 166 196 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(352 239 197)">
+      <path d="M219 197 Q239 183 259 197 Q239 211 219 197 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(312 176 200)">
+      <path d="M156 200 Q176 186 196 200 Q176 214 156 200 Z" fill="#c9611f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(354 124 202)">
+      <path d="M104 202 Q124 188 144 202 Q124 216 104 202 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(167 302 205)">
+      <path d="M282 205 Q302 191 322 205 Q302 219 282 205 Z" fill="#e59a00" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(251 162 209)">
+      <path d="M142 209 Q162 195 182 209 Q162 223 142 209 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(288 248 209)">
+      <path d="M228 209 Q248 195 268 209 Q248 223 228 209 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(174 257 210)">
+      <path d="M237 210 Q257 196 277 210 Q257 224 237 210 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(294 139 211)">
+      <path d="M119 211 Q139 197 159 211 Q139 225 119 211 Z" fill="#e59a00" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(60 148 213)">
+      <path d="M128 213 Q148 199 168 213 Q148 227 128 213 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(340 78 221)">
+      <path d="M58 221 Q78 207 98 221 Q78 235 58 221 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(131 124 225)">
+      <path d="M104 225 Q124 211 144 225 Q124 239 104 225 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(297 132 231)">
+      <path d="M112 231 Q132 217 152 231 Q132 245 112 231 Z" fill="#c9611f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(332 91 232)">
+      <path d="M71 232 Q91 218 111 232 Q91 246 71 232 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(122 71 238)">
+      <path d="M51 238 Q71 224 91 238 Q71 252 51 238 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(286 232 242)">
+      <path d="M212 242 Q232 228 252 242 Q232 256 212 242 Z" fill="#e59a00" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(50 111 247)">
+      <path d="M91 247 Q111 233 131 247 Q111 261 91 247 Z" fill="#e59a00" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(309 265 247)">
+      <path d="M245 247 Q265 233 285 247 Q265 261 245 247 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(163 168 250)">
+      <path d="M148 250 Q168 236 188 250 Q168 264 148 250 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(196 158 256)">
+      <path d="M138 256 Q158 242 178 256 Q158 270 138 256 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(124 312 258)">
+      <path d="M292 258 Q312 244 332 258 Q312 272 292 258 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(43 232 259)">
+      <path d="M212 259 Q232 245 252 259 Q232 273 212 259 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(194 145 259)">
+      <path d="M125 259 Q145 245 165 259 Q145 273 125 259 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(71 117 260)">
+      <path d="M97 260 Q117 246 137 260 Q117 274 97 260 Z" fill="#c9611f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(8 85 260)">
+      <path d="M65 260 Q85 246 105 260 Q85 274 65 260 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <path d="M0 270 Q200 262 400 272 V300 H0 Z" fill="#addb89"/>
+      <path d="M0 270 Q200 262 400 272" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g transform="rotate(20 30 286)">
+      <path d="M14 286 Q30 275 46 286 Q30 297 14 286 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(-20 370 284)">
+      <path d="M354 284 Q370 273 386 284 Q370 295 354 284 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

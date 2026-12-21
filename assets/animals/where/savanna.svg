@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Place card "savanna" (szavanna): the African grassland. A flat-topped acacia tree on golden grass, a big
+       low sun in a warm sky, far acacias and a bush. Ids: where-card; static layers where-savanna-sky,
+       -far, -ground, -near.
+       Original art for play-and-learn (A-A3). Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card,
+       ink outline 8 / 6 / 5, flat fills with one shade tone, far scenery without outline). No animals, people or text. -->
+  <defs>
+    <clipPath id="where-savanna-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="where-savanna-c1"><path d="M186 262 L192 200 Q176 172 146 150 L158 138 Q188 160 202 186 Q218 158 248 144 L258 156 Q228 172 212 200 L218 262 Z"/></clipPath>
+    <clipPath id="where-savanna-c2"><path d="M62 130 Q66 102 116 94 Q158 70 208 80 Q260 68 302 92 Q346 100 350 130 Q322 144 262 138 Q210 148 158 138 Q92 146 62 130 Z"/></clipPath>
+    <clipPath id="where-savanna-c3"><path d="M318 240 Q318 214 342 210 Q366 206 376 240 Z"/></clipPath>
+  </defs>
+  <g id="where-card">
+    <g clip-path="url(#where-savanna-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <g id="where-savanna-sky"><path d="M-10 -10 H410 V310 H-10 Z" fill="#fff5e1"/><circle cx="320" cy="130" r="44" fill="#ffe08a"/></g>
+      <g id="where-savanna-far"><path d="M0 174 Q100 154 200 168 Q300 152 400 166 V300 H0 Z" fill="#f7dc8a"/><path d="M 45.2 172 L 45.9 155.2 L 50.1 155.2 L 50.8 172 Z" fill="#c5cf9a"/><path d="M 13 155.2 Q 20 141.2 48 139.8 Q 76 141.2 83 155.2 Q 48 160.8 13 155.2 Z" fill="#c5cf9a"/><path d="M 367.8 168 L 368.4 154.8 L 371.6 154.8 L 372.2 168 Z" fill="#c5cf9a"/><path d="M 342.5 154.8 Q 348 143.8 370 142.7 Q 392 143.8 397.5 154.8 Q 370 159.2 342.5 154.8 Z" fill="#c5cf9a"/></g>
+      <g id="where-savanna-ground"><path d="M0 214 Q200 198 400 214 V300 H0 Z" fill="#f2cf72"/><path d="M0 282 Q200 270 400 284 V300 H0 Z" fill="#e0b85a"/></g>
+      <g id="where-savanna-near"><g clip-path="url(#where-savanna-c1)"><path d="M186 262 L192 200 Q176 172 146 150 L158 138 Q188 160 202 186 Q218 158 248 144 L258 156 Q228 172 212 200 L218 262 Z" fill="#95623a"/><path d="M186 262 L192 200 Q176 172 146 150 L158 138 Q188 160 202 186 Q218 158 248 144 L258 156 Q228 172 212 200 L218 262 Z" transform="translate(-6 0)" fill="#b0784a"/></g><path d="M186 262 L192 200 Q176 172 146 150 L158 138 Q188 160 202 186 Q218 158 248 144 L258 156 Q228 172 212 200 L218 262 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/><g clip-path="url(#where-savanna-c2)"><path d="M62 130 Q66 102 116 94 Q158 70 208 80 Q260 68 302 92 Q346 100 350 130 Q322 144 262 138 Q210 148 158 138 Q92 146 62 130 Z" fill="#5fa64a"/><path d="M62 130 Q66 102 116 94 Q158 70 208 80 Q260 68 302 92 Q346 100 350 130 Q322 144 262 138 Q210 148 158 138 Q92 146 62 130 Z" transform="translate(-10 -10)" fill="#7cbf62"/></g><path d="M62 130 Q66 102 116 94 Q158 70 208 80 Q260 68 302 92 Q346 100 350 130 Q322 144 262 138 Q210 148 158 138 Q92 146 62 130 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/><path d="M120 116 q20 -10 40 -4 M232 110 q20 -10 40 -2" fill="none" stroke="#3b2f2c" stroke-width="5"/><g clip-path="url(#where-savanna-c3)"><path d="M318 240 Q318 214 342 210 Q366 206 376 240 Z" fill="#5fa64a"/><path d="M318 240 Q318 214 342 210 Q366 206 376 240 Z" transform="translate(-6 -4)" fill="#7cbf62"/></g><path d="M318 240 Q318 214 342 210 Q366 206 376 240 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/><path d="M40 236 q-2 -14 -10 -20 M46 236 q4 -14 12 -18" fill="none" stroke="#e0a90f" stroke-width="6"/><path d="M100 272 q-2 -14 -10 -20 M106 272 q4 -14 12 -18" fill="none" stroke="#e0a90f" stroke-width="6"/><path d="M150 238 q-2 -14 -10 -20 M156 238 q4 -14 12 -18" fill="none" stroke="#e0a90f" stroke-width="6"/><path d="M262 276 q-2 -14 -10 -20 M268 276 q4 -14 12 -18" fill="none" stroke="#e0a90f" stroke-width="6"/><path d="M290 236 q-2 -14 -10 -20 M296 236 q4 -14 12 -18" fill="none" stroke="#e0a90f" stroke-width="6"/><path d="M370 274 q-2 -14 -10 -20 M376 274 q4 -14 12 -18" fill="none" stroke="#e0a90f" stroke-width="6"/><path d="M226 248 q-2 -14 -10 -20 M232 248 q4 -14 12 -18" fill="none" stroke="#e0a90f" stroke-width="6"/><path d="M60 262 q-2 -18 -8 -26 M66 262 q0 -20 4 -28 M72 262 q4 -16 12 -22" fill="none" stroke="#e0a90f" stroke-width="6"/></g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

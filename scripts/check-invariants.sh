@@ -115,8 +115,9 @@ check_asset() {   # INV-9 credited, INV-10 size
     grep -qF -- "$f" CREDITS.md && return 0
     d="$(dirname "$f")"
     while [ "$d" != "." ] && [ "$d" != "assets" ]; do
-        # a directory entry credits everything under it: "assets/x/" standing alone (not as part of a file path)
-        grep -qE -- "(^|[[:space:]|\`(])$(printf '%s' "$d/" | sed 's/[.[\*^$]/\\&/g')([[:space:]|\`)]|$)" CREDITS.md && return 0
+        # a directory entry credits everything under it, but only as its own table row: "| `assets/x/` |"
+        # (a heading or prose that merely mentions the folder credits nothing; tightened 2026-12-21)
+        grep -qE -- "^\| \`$(printf '%s' "$d/" | sed 's/[.[\*^$]/\\&/g')\` \|" CREDITS.md && return 0
         d="$(dirname "$d")"
     done
     report INV-9 "$f" "asset not listed in CREDITS.md (file, source, author, license) (ADR-9)"

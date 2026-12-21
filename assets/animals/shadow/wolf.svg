@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: grey wolf (farkas), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs dog, jackal, fox, arctic fox): mid-size upright pointed ears, long broad muzzle, thick neck ruff,
+       deep chest, long legs, bushy tail hanging straight down (no upward curve, unlike the dog).
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: long; hocks back, wrists in front, oval paws -->
+    <path d="M 160 196 Q 169 232.6 155.8 259.4 L 140.2 298.5 L 138.3 335 Q 148.2 335 151 346.9 Q 152.2 354 143.2 354 L 123.3 354 Q 118.9 354 121.3 344.5 L 127.2 305.8 Q 124.7 298.5 121.9 291.2 Q 117.7 242.3 115.8 196 Z"/>
+    <path d="M 182.3 196 Q 196.2 232.6 186.4 259.4 L 176 298.5 L 180.3 335 Q 190.1 335 194.7 346.9 Q 197.1 354 188.1 354 L 168.2 354 Q 163.8 354 164.8 344.5 L 164.1 305.8 Q 160.4 298.5 156.7 291.2 Q 146.1 242.3 138.2 196 Z"/>
+    <path d="M 268.5 214 Q 268.7 257.3 260.7 294.3 L 257.7 329 Q 259.1 338.4 264 341.8 Q 270.5 347.3 265.8 354 L 241.9 354 Q 237.6 354 240 342.9 L 244.6 326.6 L 246.8 294.3 Q 247.7 244.9 241.4 214 Z"/>
+    <path d="M 297.7 214 Q 302.6 257.3 298.7 294.3 L 299.9 329 Q 302.4 338.4 307.7 341.8 Q 315.1 347.3 311.3 354 L 287.3 354 Q 283 354 283.9 342.9 L 286.3 326.6 L 284.8 294.3 Q 280.3 244.9 270.6 214 Z"/>
+    <!-- /legs -->
+    <!-- bushy tail hanging straight down -->
+    <path d="M114 180 Q80 190 68 240 Q60 284 72 306 Q88 304 92 262 Q98 224 124 202 Z"/>
+    <!-- body: deep chest, tucked-up belly -->
+    <path d="M118 172 Q170 160 236 164 Q282 160 300 184 Q314 214 300 240 Q284 254 254 252 L206 246 Q168 242 136 240 Q106 234 104 206 Q104 180 118 172 Z"/>
+    <!-- thick neck with a ruff -->
+    <path d="M248 180 Q272 146 300 128 L346 146 Q344 188 306 230 Z"/>
+    <path d="M300 150 Q290 200 270 222 L250 200 Z"/>
+    <!-- upright pointed ears -->
+    <path d="M296 126 Q296 104 306 88 Q322 100 326 120 Z"/>
+    <path d="M314 124 Q318 102 332 86 Q346 102 342 126 Z"/>
+    <!-- skull, long broad muzzle, nose -->
+    <ellipse cx="320" cy="138" rx="32" ry="27"/>
+    <path d="M330 124 L374 136 Q390 142 386 156 L372 166 L334 172 Z"/>
+    <ellipse cx="384" cy="145" rx="8" ry="7"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: plains zebra (zebra), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs horse and donkey): an upright stiff mane standing up along the whole neck like a brush (the
+       horse's flows, the donkey's is short), medium rounded ears (shorter than the donkey's, rounder than the horse's), a
+       stocky body, a thin tail with a tuft only at the end.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: sturdy; hocks back, knees in front, small hooves -->
+    <path d="M 158.9 210 Q 169.1 238.5 156.7 260.9 L 140.5 291.4 L 135.3 328.1 Q 135.6 337.5 138.4 341.9 L 140.6 354 L 120.7 354 L 123.6 343 Q 118.8 337.5 121.7 327.1 L 125.3 297.5 Q 121.8 289.4 118.3 281.3 Q 115.7 248.7 108.5 210 Z"/>
+    <path d="M 184.9 210 Q 199.5 238.5 190.6 260.9 L 179.1 291.4 L 179.5 328.1 Q 181.2 337.5 184.7 341.9 L 188.6 354 L 168.7 354 L 170 343 Q 164.4 337.5 165.8 327.1 L 164.8 297.5 Q 160 289.4 155.3 281.3 Q 147.7 248.7 134.5 210 Z"/>
+    <path d="M 262.4 234 Q 263.3 266.2 253.4 294.4 Q 255.9 302.4 250.3 310.6 L 246 330.7 Q 246.4 339.5 248.1 343.4 L 250.4 354 L 231.4 354 L 234.1 344.3 Q 229.4 339.5 232.1 329.6 L 235.3 310.6 Q 232.9 302.4 236.4 294.4 Q 235.8 258.2 228.4 234 Z"/>
+    <path d="M 298.4 234 Q 303.6 266.2 297.4 294.4 Q 300.9 302.4 296.6 310.6 L 294.8 330.7 Q 296.4 339.5 298.8 343.4 L 302.4 354 L 283.4 354 L 284.8 344.3 Q 279.4 339.5 280.8 329.6 L 281.6 310.6 Q 277.9 302.4 280.4 294.4 Q 275.1 258.2 264.4 234 Z"/>
+    <!-- /legs -->
+    <!-- thin tail with a tuft at the end -->
+    <path d="M104 168 Q84 192 84 236" fill="none" stroke-width="8"/>
+    <ellipse cx="85" cy="254" rx="10" ry="21"/>
+    <!-- stocky body -->
+    <path d="M110 172 Q140 156 200 160 L250 160 Q288 162 296 190 Q300 230 280 246 Q240 256 190 254 L128 250 Q96 244 94 210 Q94 182 110 172 Z"/>
+    <!-- thick neck -->
+    <path d="M256 166 Q284 130 298 96 L332 96 Q338 138 302 232 L268 238 Z"/>
+    <!-- upright brush mane along the whole crest -->
+    <path d="M316 72 L296 66 L238 152 L262 166 L300 104 Z"/>
+    <path d="M300 66 L292 64 M288 80 L280 77 M278 95 L270 92 M268 110 L260 107 M258 125 L250 122 M248 140 L240 137" fill="none" stroke-width="10"/>
+    <!-- medium rounded ears -->
+    <ellipse cx="318" cy="62" rx="9" ry="22" transform="rotate(12 318 62)"/>
+    <!-- head -->
+    <circle cx="330" cy="100" r="24"/>
+    <path d="M330 92 L362 140" fill="none" stroke-width="36"/>
+  </g>
+</svg>

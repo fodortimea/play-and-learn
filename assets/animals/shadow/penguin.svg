@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: penguin (pingvin), standing upright, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs duck, goose): standing bolt upright, the head running straight into the body without a neck, a
+       short straight pointed bill (not flat), a flipper held a little away from the body, short legs with flat feet, a
+       short stiff tail touching the ground behind.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- short stiff tail touching the ground -->
+    <path d="M178 330 L146 350 Q144 356 154 355 L190 346 Z"/>
+    <!-- upright torpedo body, head running straight into it -->
+    <path d="M198 352 Q162 324 164 240 Q166 150 196 110 Q220 80 250 92 Q276 130 284 200 Q292 300 254 352 Z"/>
+    <circle cx="230" cy="104" r="30"/>
+    <!-- flipper held a little away from the body -->
+    <path d="M186 160 Q144 202 124 252 Q122 264 134 260 Q164 218 194 186 Z"/>
+    <!-- short legs, flat feet -->
+    <path d="M222 340 L222 352 M248 340 L248 352" fill="none" stroke-width="14"/>
+    <ellipse cx="230" cy="353" rx="22" ry="5"/>
+    <ellipse cx="256" cy="353" rx="22" ry="5"/>
+    <!-- short straight pointed bill -->
+    <path d="M254 96 L292 106 L254 114 Z"/>
+  </g>
+</svg>

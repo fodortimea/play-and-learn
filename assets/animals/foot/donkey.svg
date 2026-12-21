@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Donkey footprints (szamar nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code hoof-single. Telling features: ONE undivided hoof with the wall rim, the sole and the V-shaped frog,
+       like the horse, but clearly smaller and narrow and upright: longer than wide, with straighter sides and a more
+       pointed toe (about 74 wide, 100 long; the horse print is 112 by 120).
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-donkey-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one print, toes up, centred on 0 0, drawn at scale 1 (outline 5) -->
+    <g id="foot-donkey-print" stroke="#3b2f2c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="#8f6947" d="M0 -52 C22 -52 36 -32 37 -6 C38 18 33 36 23 46 Q16 52 10 45 Q5 39 0 39 Q-5 39 -10 45 Q-16 52 -23 46 C-33 36 -38 18 -37 -6 C-36 -32 -22 -52 0 -52 Z"/>
+      <path fill="#b88f66" d="M0 -39 C14 -39 25 -24 26 -4 C27 12 23 25 17 33 L11 33 Q6 24 0 24 Q-6 24 -11 33 L-17 33 C-23 25 -27 12 -26 -4 C-25 -24 -14 -39 0 -39 Z"/>
+      <path fill="#8f6947" d="M0 -10 Q8 2 12 28 Q12 35 7 35 Q3 30 0 30 Q-3 30 -7 35 Q-12 35 -12 28 Q-8 2 0 -10 Z"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-donkey-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-donkey-print" transform="translate(134 188) rotate(6)"/>
+    <use href="#foot-donkey-print" transform="translate(266 110) rotate(6)"/>
+  </g>
+</svg>

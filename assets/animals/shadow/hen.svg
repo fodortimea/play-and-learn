@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: hen (tyúk), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs rooster): small low comb, small
+       wattle, round plump body held more level, short upright tail without sickle feathers, no spurs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs and toes -->
+    <g fill="none" stroke-width="13">
+      <path d="M200 296 L196 350"/>
+      <path d="M232 296 L236 350"/>
+      <path d="M182 352 L220 352 M222 352 L260 352" stroke-width="10"/>
+    </g>
+    <!-- short upright tail -->
+    <path d="M118 236 L94 160 Q110 140 132 154 L186 210 Z"/>
+    <!-- round plump body -->
+    <path d="M100 236 Q112 180 196 176 Q270 176 294 222 Q306 274 262 300 Q204 316 150 296 Q102 274 100 236 Z"/>
+    <!-- short neck -->
+    <path d="M246 204 Q264 164 288 142 L322 160 Q316 204 292 234 Z"/>
+    <!-- head, beak -->
+    <circle cx="302" cy="146" r="25"/>
+    <path d="M324 138 L348 150 L324 160 Z"/>
+    <!-- small low comb and small wattle -->
+    <circle cx="290" cy="122" r="8"/>
+    <circle cx="302" cy="118" r="8"/>
+    <circle cx="314" cy="122" r="8"/>
+    <ellipse cx="320" cy="174" rx="7" ry="10"/>
+  </g>
+</svg>

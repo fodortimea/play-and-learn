@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: pig (disznó), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features: big round barrel body, very short legs,
+       no neck, long head ending in a flat snout disc, large ears tipped forward, curly tail.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: short and sturdy; hocks back, knees in front, small trotters -->
+    <path d="M146.4 250 Q159.4 270.8 147.3 287.1 L131.5 309.4 L128.1 336.2 Q129 342.9 132.4 345.8 L135.5 354 L113.7 354 L116.2 346.6 Q110.6 342.9 113.2 335.4 L115.2 313.9 Q110.8 307.9 106.5 302 Q101.6 278.2 91.2 250 Z"/>
+    <path d="M184.4 250 Q199.4 270.8 188.8 287.1 L175.2 309.4 L174.4 336.2 Q176 342.9 179.6 345.8 L183.5 354 L161.7 354 L163.5 346.6 Q157.6 342.9 159.4 335.4 L159.3 313.9 Q154.4 307.9 149.5 302 Q142.3 278.2 129.2 250 Z"/>
+    <path d="M260.5 262 Q262.2 286.5 252 308 Q254.9 314.1 249 320.3 L244.7 335.6 Q245.4 342.5 247.4 345.6 L250.1 354 L229.2 354 L231.9 346.3 Q226.7 342.5 229.4 334.8 L232.5 320.3 Q229.6 314.1 233.3 308 Q231.8 280.4 223.1 262 Z"/>
+    <path d="M302.5 262 Q307.4 286.5 300 308 Q303.7 314.1 298.6 320.3 L296.3 335.6 Q297.9 342.5 300.3 345.6 L304.1 354 L283.2 354 L284.9 346.3 Q279.2 342.5 280.9 334.8 L282.1 320.3 Q278.4 314.1 281.3 308 Q276.2 280.4 265.1 262 Z"/>
+    <!-- /legs -->
+    <!-- curly tail: a ring on a short stalk -->
+    <path d="M94 212 L82 206" fill="none" stroke-width="10"/>
+    <circle cx="68" cy="196" r="15" fill="none" stroke-width="10"/>
+    <!-- round barrel body -->
+    <path d="M92 220 Q100 174 170 170 L240 172 Q300 176 312 222 Q316 268 280 282 Q230 292 170 290 Q110 288 96 268 Q88 248 92 220 Z"/>
+    <!-- head running straight into the body, tapering to a flat snout disc -->
+    <path d="M286 184 Q330 180 350 210 L370 222 Q380 232 376 246 L370 258 Q356 262 344 256 Q320 270 292 270 Z"/>
+    <ellipse cx="374" cy="238" rx="9" ry="19"/>
+    <!-- big ear tipped forward -->
+    <path d="M294 196 L320 150 Q344 142 344 166 L328 202 Z"/>
+  </g>
+</svg>

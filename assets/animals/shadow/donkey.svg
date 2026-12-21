@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: donkey (szamár), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs horse): very long ears, big heavy
+       head, short upright brush mane (smooth crest), straighter thicker neck, shorter legs, thin cow-like tail ending in a tuft.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: sturdy, a little shorter than the horse's; hocks back, knees in front, small hooves -->
+    <path d="M146.8 200 Q157 230.8 144.6 255 L128.4 288 L123.2 327.6 Q123.5 337.5 126.3 341.9 L128.5 354 L108.6 354 L111.5 343 Q106.7 337.5 109.6 326.5 L113.2 294.6 Q109.7 285.8 106.2 277 Q103.6 241.8 96.4 200 Z"/>
+    <path d="M172.8 200 Q187.4 230.8 178.5 255 L167 288 L167.4 327.6 Q169.1 337.5 172.6 341.9 L176.5 354 L156.6 354 L157.9 343 Q152.3 337.5 153.7 326.5 L152.7 294.6 Q147.9 285.8 143.2 277 Q135.6 241.8 122.4 200 Z"/>
+    <path d="M259 238 Q259.9 268.9 250 296 Q252.5 303.7 246.9 311.5 L242.6 330.8 Q243 339.5 244.7 343.4 L247 354 L228 354 L230.7 344.3 Q226 339.5 228.7 329.8 L231.9 311.5 Q229.5 303.7 233 296 Q232.4 261.2 225 238 Z"/>
+    <path d="M295 238 Q300.1 268.9 294 296 Q297.5 303.7 293.1 311.5 L291.4 330.8 Q293 339.5 295.3 343.4 L299 354 L280 354 L281.3 344.3 Q276 339.5 277.3 329.8 L278.1 311.5 Q274.5 303.7 277 296 Q271.6 261.2 261 238 Z"/>
+    <!-- /legs -->
+    <!-- thin tail with an end tuft -->
+    <path d="M104 178 Q86 210 84 278" fill="none" stroke-width="11"/>
+    <ellipse cx="84" cy="290" rx="12" ry="22"/>
+    <!-- body: straight back, round belly -->
+    <path d="M112 172 Q150 162 210 166 L262 164 Q292 166 298 196 Q300 238 274 254 Q230 264 180 262 L132 258 Q100 252 98 216 Q98 184 112 172 Z"/>
+    <!-- thick neck, less arched, with a short upright brush mane -->
+    <path d="M258 172 Q282 142 296 112 L336 118 Q338 162 302 238 L270 242 Z"/>
+    <path d="M256 160 Q276 134 290 104" fill="none" stroke-width="18"/>
+    <!-- very long ears -->
+    <ellipse cx="300" cy="72" rx="13" ry="38" transform="rotate(-22 300 72)"/>
+    <ellipse cx="322" cy="76" rx="12" ry="36" transform="rotate(6 322 76)"/>
+    <!-- big heavy head -->
+    <circle cx="320" cy="124" r="30"/>
+    <path d="M324 124 L356 182" fill="none" stroke-width="48"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: goose (liba), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs duck): long upright neck, small
+       head, deep wedge-shaped bill (thick at the base), big body carried more upright, longer legs, big webbed feet.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs, big webbed feet -->
+    <path d="M196 300 L192 346 M228 300 L232 346" fill="none" stroke-width="15"/>
+    <path d="M174 346 L214 338 L218 354 L172 354 Z"/>
+    <path d="M214 346 L254 338 L258 354 L212 354 Z"/>
+    <!-- tail -->
+    <path d="M112 270 L70 252 Q62 262 72 274 L106 300 Z"/>
+    <!-- big body, breast held up -->
+    <path d="M90 276 Q96 222 170 206 L236 200 Q290 206 302 248 Q304 298 254 312 L172 316 Q118 314 98 296 Q88 288 90 276 Z"/>
+    <!-- long upright neck -->
+    <path d="M244 220 Q262 160 278 104 L310 100 Q298 160 300 226 Z"/>
+    <!-- small head, deep wedge bill -->
+    <ellipse cx="298" cy="92" rx="25" ry="21"/>
+    <path d="M316 80 L354 100 Q358 110 348 112 L316 108 Z"/>
+  </g>
+</svg>

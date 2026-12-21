@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Henhouse (tyukol): rooster, hen. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A small wooden coop on stilts with a ladder ramp up to the pop door, a straw nest box with an egg, and a roosting perch on two posts.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-henhouse-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-henhouse-c1"><path d="M160 110 L348 110 L348 214 L160 214 Z"/></clipPath>
+    <clipPath id="home-henhouse-c2"><path d="M275 172 a13 17 0 1 0 26 0 a13 17 0 1 0 -26 0 Z"/></clipPath>
+    <clipPath id="home-henhouse-c3"><path d="M176 214 L210 214 L136 278 L100 278 Z"/></clipPath>
+    <clipPath id="home-henhouse-c4"><path d="M146 116 L254 54 L362 116 Q366 124 356 124 L152 124 Q142 124 146 116 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-henhouse-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 196 Q60 156 130 176 Q200 140 270 174 Q340 152 400 186 V300 H0 Z" fill="#b7d8cf"/>
+      <path d="M0 236 Q100 222 200 232 Q300 242 400 226 V300 H0 Z" fill="#bfe39b"/>
+      <path d="M0 282 Q120 266 220 280 Q320 292 400 276 V300 H0 Z" fill="#addb89"/>
+      <path d="M33 262 L33 172 Q40 166 47 172 L47 262 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M105 262 L105 172 Q112 166 119 172 L119 262 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M24 178 L128 178" fill="none" stroke="#3b2f2c" stroke-width="18"/><path d="M24 178 L128 178" fill="none" stroke="#b0784a" stroke-width="8"/>
+      <path d="M168 200 L184 200 L184 268 Q176 274 168 268 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M322 200 L338 200 L338 268 Q330 274 322 268 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-henhouse-c1)"><path d="M160 110 L348 110 L348 214 L160 214 Z" fill="#95623a"/><path d="M160 110 L348 110 L348 214 L160 214 Z" transform="translate(-12 0)" fill="#b0784a"/></g><path d="M160 110 L348 110 L348 214 L160 214 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M222 118 V208 M286 118 V208" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M244 132 L332 132 L332 196 L244 196 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M244 196 L244 180 Q262 166 288 174 Q312 166 332 180 L332 196 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-henhouse-c2)"><path d="M275 172 a13 17 0 1 0 26 0 a13 17 0 1 0 -26 0 Z" fill="#f2ece4"/><path d="M275 172 a13 17 0 1 0 26 0 a13 17 0 1 0 -26 0 Z" transform="translate(-5 -5)" fill="#fffaf0"/></g><path d="M275 172 a13 17 0 1 0 26 0 a13 17 0 1 0 -26 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M178 214 L178 176 Q178 160 194 160 Q210 160 210 176 L210 214 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-henhouse-c3)"><path d="M176 214 L210 214 L136 278 L100 278 Z" fill="#95623a"/><path d="M176 214 L210 214 L136 278 L100 278 Z" transform="translate(-4 0)" fill="#b0784a"/></g><path d="M176 214 L210 214 L136 278 L100 278 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M163 227 L193 227" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M146 241 L177 241" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M129 255 L161 255" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M113 269 L144 269" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-henhouse-c4)"><path d="M146 116 L254 54 L362 116 Q366 124 356 124 L152 124 Q142 124 146 116 Z" fill="#77716c"/><path d="M146 116 L254 54 L362 116 Q366 124 356 124 L152 124 Q142 124 146 116 Z" transform="translate(0 -8)" fill="#95623a"/></g><path d="M146 116 L254 54 L362 116 Q366 124 356 124 L152 124 Q142 124 146 116 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M190 100 H318 M222 80 H286" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

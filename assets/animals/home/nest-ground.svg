@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Big ground nest lined with down (feszek a foldon): goose. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A big round nest of grass on open ground, thickly lined with white down, with five big white eggs.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-nest-ground-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-nest-ground-c1"><path d="M32 188 a168 70 0 1 0 336 0 a168 70 0 1 0 -336 0 Z"/></clipPath>
+    <clipPath id="home-nest-ground-c2"><path d="M66 188 Q66 140 200 136 Q334 140 334 188 Q334 234 200 236 Q66 234 66 188 Z"/></clipPath>
+    <clipPath id="home-nest-ground-c3"><path d="M136 184 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z"/></clipPath>
+    <clipPath id="home-nest-ground-c4"><path d="M182 178 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z"/></clipPath>
+    <clipPath id="home-nest-ground-c5"><path d="M226 186 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z"/></clipPath>
+    <clipPath id="home-nest-ground-c6"><path d="M162 208 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z"/></clipPath>
+    <clipPath id="home-nest-ground-c7"><path d="M206 208 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-nest-ground-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 80 Q60 40 130 60 Q200 24 270 58 Q340 36 400 70 V300 H0 Z" fill="#b7d8cf"/>
+      <path d="M0 120 Q100 106 200 116 Q300 126 400 110 V300 H0 Z" fill="#bfe39b"/>
+      <path d="M0 166 Q120 150 220 164 Q320 176 400 160 V300 H0 Z" fill="#addb89"/>
+      <g clip-path="url(#home-nest-ground-c1)"><path d="M32 188 a168 70 0 1 0 336 0 a168 70 0 1 0 -336 0 Z" fill="#c9a27a"/><path d="M32 188 a168 70 0 1 0 336 0 a168 70 0 1 0 -336 0 Z" transform="translate(0 12)" fill="#ecd7ae"/></g><path d="M32 188 a168 70 0 1 0 336 0 a168 70 0 1 0 -336 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-nest-ground-c2)"><path d="M66 188 Q66 140 200 136 Q334 140 334 188 Q334 234 200 236 Q66 234 66 188 Z" fill="#dff1ff"/><path d="M66 188 Q66 140 200 136 Q334 140 334 188 Q334 234 200 236 Q66 234 66 188 Z" transform="translate(0 10)" fill="#fffaf0"/></g><path d="M66 188 Q66 140 200 136 Q334 140 334 188 Q334 234 200 236 Q66 234 66 188 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M96 190 a104 34 0 1 0 208 0 a104 34 0 1 0 -208 0 Z" fill="#c9a27a"/>
+      <g clip-path="url(#home-nest-ground-c3)"><path d="M136 184 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="#f2ece4"/><path d="M136 184 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" transform="translate(-5 -5)" fill="#fffaf0"/></g><path d="M136 184 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-ground-c4)"><path d="M182 178 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="#f2ece4"/><path d="M182 178 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" transform="translate(-5 -5)" fill="#fffaf0"/></g><path d="M182 178 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-ground-c5)"><path d="M226 186 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="#f2ece4"/><path d="M226 186 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" transform="translate(-5 -5)" fill="#fffaf0"/></g><path d="M226 186 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-ground-c6)"><path d="M162 208 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="#f2ece4"/><path d="M162 208 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" transform="translate(-5 -5)" fill="#fffaf0"/></g><path d="M162 208 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-ground-c7)"><path d="M206 208 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="#f2ece4"/><path d="M206 208 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" transform="translate(-5 -5)" fill="#fffaf0"/></g><path d="M206 208 a22 28 0 1 0 44 0 a22 28 0 1 0 -44 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M70 160 Q70 146 82 148 Q90 140 98 154 Q104 166 88 168 Q74 170 70 160 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M114 142 Q114 128 126 130 Q134 122 142 136 Q148 148 132 150 Q118 152 114 142 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M256 142 Q256 128 268 130 Q276 122 284 136 Q290 148 274 150 Q260 152 256 142 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M302 160 Q302 146 314 148 Q322 140 330 154 Q336 166 320 168 Q306 170 302 160 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M82 222 Q82 208 94 210 Q102 202 110 216 Q116 228 100 230 Q86 232 82 222 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M290 222 Q290 208 302 210 Q310 202 318 216 Q324 228 308 230 Q294 232 290 222 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M186 236 Q186 222 198 224 Q206 216 214 230 Q220 242 204 244 Q190 246 186 236 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M44 200 l14 4 M60 236 l16 6 M340 236 l-16 6 M356 200 l-14 4 M120 254 l16 2 M264 256 l16 -2" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M30 286 q-2.0 -14.0 -10.0 -20.0 M36.0 286 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+      <path d="M366 284 q-2.0 -14.0 -10.0 -20.0 M372.0 284 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

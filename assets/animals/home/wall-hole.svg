@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Hole in a house wall under the roof tiles (verebfeszek): sparrow. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       The top of a house wall: under the red roof tiles and the beam, plaster broken away to bricks and a dark hole with straw and a feather sticking out.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-wall-hole-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-wall-hole-c1"><path d="M-10 -10 L410 -10 L410 110 L-10 110 Z"/></clipPath>
+    <clipPath id="home-wall-hole-c2"><path d="M-10 110 L410 110 L410 132 L-10 132 Z"/></clipPath>
+    <clipPath id="home-wall-hole-c3"><path d="M120 132 L280 132 Q292 160 270 196 Q240 226 196 222 Q140 220 124 190 Q110 160 120 132 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-wall-hole-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 120 H400 V300 H0 Z" fill="#fff9ee"/>
+      <path d="M300 120 H400 V300 H300 Z" fill="#ebd8b7"/>
+      <g clip-path="url(#home-wall-hole-c1)"><path d="M-10 -10 L410 -10 L410 110 L-10 110 Z" fill="#c9611f"/><path d="M-10 -10 L410 -10 L410 110 L-10 110 Z" transform="translate(0 -10)" fill="#e3772f"/></g><path d="M-10 -10 L410 -10 L410 110 L-10 110 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M-10 24 Q10 40 30 24 Q50 40 70 24 Q90 40 110 24 Q130 40 150 24 Q170 40 190 24 Q210 40 230 24 Q250 40 270 24 Q290 40 310 24 Q330 40 350 24 Q370 40 390 24 Q410 40 430 24" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M-10 62 Q10 78 30 62 Q50 78 70 62 Q90 78 110 62 Q130 78 150 62 Q170 78 190 62 Q210 78 230 62 Q250 78 270 62 Q290 78 310 62 Q330 78 350 62 Q370 78 390 62 Q410 78 430 62" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M-10 100 Q10 116 30 100 Q50 116 70 100 Q90 116 110 100 Q130 116 150 100 Q170 116 190 100 Q210 116 230 100 Q250 116 270 100 Q290 116 310 100 Q330 116 350 100 Q370 116 390 100 Q410 116 430 100" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <g clip-path="url(#home-wall-hole-c2)"><path d="M-10 110 L410 110 L410 132 L-10 132 Z" fill="#95623a"/><path d="M-10 110 L410 110 L410 132 L-10 132 Z" transform="translate(0 -6)" fill="#b0784a"/></g><path d="M-10 110 L410 110 L410 132 L-10 132 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-wall-hole-c3)"><path d="M120 132 L280 132 Q292 160 270 196 Q240 226 196 222 Q140 220 124 190 Q110 160 120 132 Z" fill="#d48f62"/><path d="M120 132 L280 132 Q292 160 270 196 Q240 226 196 222 Q140 220 124 190 Q110 160 120 132 Z" transform="translate(-6 -6)" fill="#e7a77a"/></g><path d="M120 132 L280 132 Q292 160 270 196 Q240 226 196 222 Q140 220 124 190 Q110 160 120 132 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M130 160 H270 M124 190 H272 M170 132 V160 M226 132 V160 M150 160 V190 M200 160 V190 M250 160 V190 M180 190 V218 M232 190 V216" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M150 134 L250 134 Q256 176 200 180 Q144 176 150 134 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M156 160 Q130 172 112 198 M170 170 Q160 196 150 214 M200 176 Q206 200 196 224 M228 170 Q244 192 262 204 M244 156 Q270 160 290 176 M186 172 Q176 186 168 192" fill="none" stroke="#ffc83a" stroke-width="8"/>
+      <path d="M156 160 Q130 172 112 198 M200 176 Q206 200 196 224 M244 156 Q270 160 290 176" fill="none" stroke="#e59a00" stroke-width="3"/>
+      <path d="M276 214 Q300 200 318 212 Q302 222 276 214 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M40 250 q40 -6 80 4 M300 270 q30 -6 60 4" fill="none" stroke="#ebd8b7" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

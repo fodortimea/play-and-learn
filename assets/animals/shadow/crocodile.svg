@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: crocodile (krokodil), walking, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features: a very long low body, a long flat snout, a long thick tail tapering to the tip, a row of rounded
+       bumps along the back, eye bumps on top of the head, short bent legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- short bent legs, feet on the ground -->
+    <g fill="none" stroke-width="18">
+      <path d="M120 316 Q104 334 110 348 M152 318 Q142 336 148 348 M250 318 Q264 334 262 348 M278 318 Q294 334 292 348"/>
+    </g>
+    <ellipse cx="108" cy="352" rx="16" ry="5"/><ellipse cx="148" cy="352" rx="16" ry="5"/>
+    <ellipse cx="266" cy="352" rx="16" ry="5"/><ellipse cx="298" cy="352" rx="16" ry="5"/>
+    <!-- long body, thick tapering tail, long flat snout -->
+    <path d="M14 316 Q70 296 140 280 Q210 264 270 268 Q300 270 318 276 L384 290 Q396 298 388 306 L330 314 Q300 326 270 326 L150 328 Q80 330 14 322 Z"/>
+    <!-- rounded bumps along the back -->
+    <circle cx="84" cy="296" r="7"/><circle cx="112" cy="288" r="7"/><circle cx="140" cy="281" r="7"/>
+    <circle cx="168" cy="275" r="7"/><circle cx="196" cy="270" r="7"/><circle cx="224" cy="267" r="7"/>
+    <circle cx="252" cy="266" r="7"/>
+    <!-- eye bump and nostril bump -->
+    <circle cx="300" cy="270" r="10"/>
+    <circle cx="380" cy="288" r="5"/>
+  </g>
+</svg>

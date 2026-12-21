@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: red squirrel (mókus), sitting up, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Sitting on y 358.
+       Telling features (vs rabbit, hare): a huge bushy tail rising up along the back with the tip curling over, ear tufts,
+       sitting upright on the haunches with the small front paws held to the chest, round head with a short snout.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- huge bushy tail up the back, the tip curling over -->
+    <path d="M182 344 Q104 340 88 270 Q76 200 112 140 Q150 82 210 80 Q246 84 242 110 Q238 128 214 120 Q178 114 162 160 Q148 210 170 260 Q186 300 208 330 Z"/>
+    <!-- upright body -->
+    <path d="M200 342 Q178 290 196 238 Q214 194 252 188 Q290 192 296 238 Q300 300 282 342 Z"/>
+    <!-- haunch and long hind foot -->
+    <ellipse cx="228" cy="314" rx="44" ry="36"/>
+    <ellipse cx="262" cy="350" rx="34" ry="6"/>
+    <!-- small front paws held to the chest -->
+    <path d="M292 232 Q314 240 314 258" fill="none" stroke-width="14"/>
+    <!-- ear with a tuft -->
+    <path d="M264 156 Q260 122 272 106 Q290 122 290 154 Z"/>
+    <path d="M272 108 L268 84" fill="none" stroke-width="9"/>
+    <!-- round head, short snout -->
+    <circle cx="284" cy="180" r="32"/>
+    <ellipse cx="312" cy="192" rx="17" ry="13"/>
+  </g>
+</svg>

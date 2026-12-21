@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: Eurasian lynx (hiúz), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs cat, lion, tiger): long legs with big paws, the hind legs longer so the rump is higher, a very
+       short bobtail, pointed ears with long black tufts, a ruff of long fur hanging under the cheeks.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: long; hocks back, wrists in front, big round paws -->
+    <path d="M 168.7 206 Q 177.3 241.1 164.5 266.9 L 149.1 304.3 L 146.7 338.5 Q 157.4 338.5 160.3 348.2 Q 161.6 354 151.9 354 L 130.4 354 Q 125.6 354 128.4 346.2 L 135.5 311.3 Q 133.3 304.3 131.2 297.3 Q 127.8 250.4 126.1 206 Z"/>
+    <path d="M 192.5 206 Q 206 241.1 196.7 266.9 L 187.3 304.3 L 192.8 338.5 Q 203.5 338.5 208.4 348.2 Q 211 354 201.2 354 L 179.8 354 Q 174.9 354 176 346.2 L 175.2 311.3 Q 171.4 304.3 168 297.3 Q 157.8 250.4 150 206 Z"/>
+    <path d="M 262.8 224 Q 263.2 265.5 255.9 301 L 253.2 334.1 Q 254.6 341.3 259.9 344.1 Q 266.8 348.6 261.9 354 L 236.4 354 Q 231.9 354 234.3 345 L 239.3 331.8 L 242 301 Q 243.1 253.6 237.1 224 Z"/>
+    <path d="M 294.5 224 Q 299.2 265.5 295.9 301 L 297.7 334.1 Q 300.3 341.3 306.1 344.1 Q 313.9 348.6 309.8 354 L 284.3 354 Q 279.8 354 280.7 345 L 283.2 331.8 L 281.9 301 Q 277.9 253.6 268.7 224 Z"/>
+    <!-- /legs -->
+    <!-- very short bobtail -->
+    <path d="M116 188 Q98 176 88 184 Q86 200 108 206 Z"/>
+    <!-- body, the rump a little higher -->
+    <path d="M118 186 Q160 172 220 182 L264 188 Q296 192 302 218 Q302 244 278 254 Q232 262 182 258 L136 254 Q110 246 108 218 Q108 194 118 186 Z"/>
+    <!-- neck -->
+    <path d="M256 190 Q284 168 300 152 L334 178 Q322 214 296 234 Z"/>
+    <!-- pointed ears with long tufts -->
+    <path d="M288 140 Q292 112 302 94 Q318 108 324 132 Z"/>
+    <path d="M318 132 Q330 110 344 96 Q352 118 352 144 Z"/>
+    <path d="M302 96 L300 66 M344 98 L352 70" fill="none" stroke-width="8"/>
+    <!-- round head, short muzzle -->
+    <circle cx="320" cy="166" r="36"/>
+    <ellipse cx="350" cy="182" rx="17" ry="13"/>
+    <!-- cheek ruff hanging below the jaw -->
+    <path d="M294 180 Q292 214 312 230 Q318 216 330 220 Q328 206 344 200 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Nest in the reeds by the water (feszek a nadasban): duck. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A grass nest on a muddy bank at the water, among reeds and bulrushes, with pale green eggs and a little down.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-nest-reeds-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-nest-reeds-c1"><path d="M80 196 a120 34 0 1 0 240 0 a120 34 0 1 0 -240 0 Z"/></clipPath>
+    <clipPath id="home-nest-reeds-c2"><path d="M135 194 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z"/></clipPath>
+    <clipPath id="home-nest-reeds-c3"><path d="M163 188 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z"/></clipPath>
+    <clipPath id="home-nest-reeds-c4"><path d="M193 186 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z"/></clipPath>
+    <clipPath id="home-nest-reeds-c5"><path d="M223 192 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z"/></clipPath>
+    <clipPath id="home-nest-reeds-c6"><path d="M149 208 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z"/></clipPath>
+    <clipPath id="home-nest-reeds-c7"><path d="M181 206 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z"/></clipPath>
+    <clipPath id="home-nest-reeds-c8"><path d="M215 208 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z"/></clipPath>
+    <clipPath id="home-nest-reeds-c9"><path d="M80 200 Q86 252 200 256 Q314 252 320 200 Q300 226 200 228 Q100 226 80 200 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-nest-reeds-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 150 H400 V300 H0 Z" fill="#4aa3e6"/>
+      <path d="M0 238 H400 V300 H0 Z" fill="#3a86c4"/>
+      <path d="M30 176 h40 M300 170 h50 M40 280 h50 M320 278 h40" fill="none" stroke="#dff1ff" stroke-width="6"/>
+      <path d="M22 230 Q28 155.0 34 80" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M22 230 Q28 155.0 34 80" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M50 230 Q46 140.0 42 50" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M50 230 Q46 140.0 42 50" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M78 230 Q86 160.0 94 90" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M78 230 Q86 160.0 94 90" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M318 230 Q312 150.0 306 70" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M318 230 Q312 150.0 306 70" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M346 230 Q350 135.0 354 40" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M346 230 Q350 135.0 354 40" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M374 230 Q366 155.0 358 80" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M374 230 Q366 155.0 358 80" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M48 64 Q48 40 56 38 Q64 40 64 64 Q64 82 56 84 Q48 82 48 64 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M344 54 Q344 30 352 28 Q360 30 360 54 Q360 72 352 74 Q344 72 344 54 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M80 104 Q80 80 88 78 Q96 80 96 104 Q96 122 88 124 Q80 122 80 104 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M60 230 Q200 196 340 230 Z" fill="#b88f66"/>
+      <g clip-path="url(#home-nest-reeds-c1)"><path d="M80 196 a120 34 0 1 0 240 0 a120 34 0 1 0 -240 0 Z" fill="#c9a27a"/><path d="M80 196 a120 34 0 1 0 240 0 a120 34 0 1 0 -240 0 Z" transform="translate(0 8)" fill="#ecd7ae"/></g><path d="M80 196 a120 34 0 1 0 240 0 a120 34 0 1 0 -240 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M104 200 a96 24 0 1 0 192 0 a96 24 0 1 0 -192 0 Z" fill="#b88f66"/>
+      <g clip-path="url(#home-nest-reeds-c2)"><path d="M135 194 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="#c9e8d3"/><path d="M135 194 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" transform="translate(-5 -5)" fill="#e0f6e8"/></g><path d="M135 194 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-reeds-c3)"><path d="M163 188 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="#c9e8d3"/><path d="M163 188 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" transform="translate(-5 -5)" fill="#e0f6e8"/></g><path d="M163 188 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-reeds-c4)"><path d="M193 186 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="#c9e8d3"/><path d="M193 186 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" transform="translate(-5 -5)" fill="#e0f6e8"/></g><path d="M193 186 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-reeds-c5)"><path d="M223 192 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="#c9e8d3"/><path d="M223 192 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" transform="translate(-5 -5)" fill="#e0f6e8"/></g><path d="M223 192 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-reeds-c6)"><path d="M149 208 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="#c9e8d3"/><path d="M149 208 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" transform="translate(-5 -5)" fill="#e0f6e8"/></g><path d="M149 208 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-reeds-c7)"><path d="M181 206 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="#c9e8d3"/><path d="M181 206 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" transform="translate(-5 -5)" fill="#e0f6e8"/></g><path d="M181 206 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-reeds-c8)"><path d="M215 208 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="#c9e8d3"/><path d="M215 208 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" transform="translate(-5 -5)" fill="#e0f6e8"/></g><path d="M215 208 a15 19 0 1 0 30 0 a15 19 0 1 0 -30 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-nest-reeds-c9)"><path d="M80 200 Q86 252 200 256 Q314 252 320 200 Q300 226 200 228 Q100 226 80 200 Z" fill="#c9a27a"/><path d="M80 200 Q86 252 200 256 Q314 252 320 200 Q300 226 200 228 Q100 226 80 200 Z" transform="translate(0 6)" fill="#ecd7ae"/></g><path d="M80 200 Q86 252 200 256 Q314 252 320 200 Q300 226 200 228 Q100 226 80 200 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M104 230 l14 4 M150 244 l16 0 M240 244 l16 -2 M286 230 l12 -6" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M86 204 Q86 192 96 194 Q106 190 106 204 Q96 212 86 204 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M290 202 Q290 190 300 192 Q310 188 310 202 Q300 210 290 202 Z" fill="#fffaf0" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M40 300 Q44 245.0 48 190" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M40 300 Q44 245.0 48 190" fill="none" stroke="#6cc48a" stroke-width="6"/>
+      <path d="M362 300 Q358 250.0 354 200" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M362 300 Q358 250.0 354 200" fill="none" stroke="#6cc48a" stroke-width="6"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

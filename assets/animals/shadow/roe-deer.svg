@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: roe deer buck (őz bak), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       A buck with short antlers (chosen over the doe so the antlers tell it from goats and chamois).
+       Telling features (vs red deer, reindeer, chamois, goat): small light body on long thin legs, short upright
+       antlers with only three short tines each, big ears, no visible tail (a rounded rump).
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: long and thin; hocks back, knees in front, small hooves -->
+    <path d="M 162.1 222 Q 168.8 247.6 159.9 267.8 L 148.4 295.3 L 144.1 328.2 Q 144.1 337.1 146.1 341.6 L 147.6 354 L 133.1 354 L 135.3 342.7 Q 131.9 337.1 134.4 327.3 L 137.8 300.8 Q 135.5 293.4 133.2 286.1 Q 131.9 256.8 127.4 222 Z"/>
+    <path d="M 182.5 222 Q 192.6 247.6 186.4 267.8 L 178.4 295.3 L 179.1 328.2 Q 180.4 337.1 183 341.6 L 185.9 354 L 171.4 354 L 172.4 342.7 Q 168.2 337.1 169.3 327.3 L 168.7 300.8 Q 165.4 293.4 162.1 286.1 Q 156.9 256.8 147.8 222 Z"/>
+    <path d="M 260.2 238 Q 260.4 268.6 253.4 295.2 Q 255 302.9 251.1 310.5 L 247.9 329.6 Q 248.1 338.5 249.3 342.6 L 250.8 354 L 237.1 354 L 239.2 343.7 Q 235.8 338.5 238.1 328.6 L 240.8 310.5 Q 239.3 302.9 241.8 295.2 Q 241.8 260.9 237.1 238 Z"/>
+    <path d="M 287.4 238 Q 291.2 268.6 287.4 295.2 Q 289.8 302.9 287.1 310.5 L 286.4 329.6 Q 287.8 338.5 289.5 342.6 L 292.3 354 L 278.6 354 L 279.4 343.7 Q 275.5 338.5 276.3 328.6 L 276.7 310.5 Q 274.2 302.9 275.8 295.2 Q 271.7 260.9 264.3 238 Z"/>
+    <!-- /legs -->
+    <!-- small body, rounded rump, no visible tail -->
+    <path d="M118 200 Q150 186 200 190 L246 190 Q278 192 286 214 Q290 242 272 254 Q236 262 196 260 L140 256 Q112 250 108 226 Q108 206 118 200 Z"/>
+    <!-- neck -->
+    <path d="M248 200 Q270 168 286 142 L314 150 Q314 186 290 244 L264 248 Z"/>
+    <!-- big ears -->
+    <ellipse cx="282" cy="128" rx="22" ry="10" transform="rotate(-36 282 128)"/>
+    <!-- small head -->
+    <circle cx="304" cy="146" r="18"/>
+    <path d="M306 144 L340 170" fill="none" stroke-width="24"/>
+    <!-- short upright antlers, three tines each -->
+    <g fill="none" stroke-width="9">
+      <path d="M296 130 L292 82 M293 104 Q300 98 306 96 M292 86 Q284 80 282 74"/>
+      <path d="M308 130 L310 84 M310 106 Q318 100 324 98 M310 88 Q304 80 302 74"/>
+    </g>
+  </g>
+</svg>

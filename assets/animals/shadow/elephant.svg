@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: African elephant (afrikai elefánt), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       African (the very big ears and the dip in the back), chosen because it reads best at small sizes.
+       Telling features: a long trunk hanging nearly to the ground, a huge ear flap rising above the head, curved tusks,
+       a dip in the back between high shoulders and rump, thick pillar legs with round feet, a thin tail with a tuft.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- thick pillar legs with a slight knee, round feet -->
+    <path d="M90 236 Q84 290 94 320 Q92 340 88 352 L128 352 Q126 334 130 318 Q134 290 136 240 Z"/>
+    <path d="M138 240 Q134 292 142 320 Q140 340 136 352 L178 352 Q174 334 178 318 Q182 292 184 244 Z"/>
+    <path d="M212 240 Q208 290 214 320 Q212 340 210 352 L250 352 Q246 336 250 318 Q254 290 254 240 Z"/>
+    <path d="M258 240 Q256 290 262 320 Q260 340 258 352 L300 352 Q296 336 300 318 Q302 290 300 236 Z"/>
+    <!-- thin tail with a tuft -->
+    <path d="M74 176 Q60 204 62 240" fill="none" stroke-width="7"/>
+    <ellipse cx="62" cy="248" rx="7" ry="11"/>
+    <!-- body with a dip in the back -->
+    <path d="M70 212 Q70 150 124 136 Q168 126 196 142 Q230 120 268 128 Q300 140 304 186 Q304 236 286 262 L110 266 Q74 254 70 212 Z"/>
+    <!-- head -->
+    <circle cx="302" cy="168" r="44"/>
+    <!-- huge ear flap rising above the head -->
+    <path d="M286 114 Q236 106 226 158 Q222 214 262 234 Q286 224 298 196 L304 126 Z"/>
+    <!-- long trunk hanging nearly to the ground, tip turned forward -->
+    <path d="M320 186 Q352 200 354 256 Q354 306 366 328 Q372 342 360 346 Q342 338 338 300 Q332 246 308 214 Z"/>
+    <!-- curved tusk -->
+    <path d="M326 214 Q356 232 380 214" fill="none" stroke-width="11"/>
+  </g>
+</svg>

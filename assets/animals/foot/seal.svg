@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Seal track (foka nyoma): a seal humping over soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code flipper. Telling features: NO footprints in a row: a seal slides on its belly, so the track is a
+       wide, smooth BODY DRAG (a shallow trough), with small marks of the two FRONT FLIPPERS pressed in at both
+       sides, in pairs, each with a row of short claw marks in front (seals have claws on their front flippers).
+       Drag about 62 wide; each flipper mark about 16 by 38 with the claws.
+       Like every print in the game, the track runs "toes up" (up the card, tilted 6 degrees).
+       Ids: foot-ground (the mud card), foot-prints (the drag and the flipper marks). -->
+  <defs>
+    <clipPath id="foot-seal-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- the inside of the card frame, so the drag never covers the frame -->
+    <clipPath id="foot-seal-inner-clip"><rect x="8" y="8" width="384" height="284" rx="28"/></clipPath>
+    <!-- a right front-flipper mark, claws up, drawn at scale 1: pad outline 5, claw marks 7 -->
+    <g id="foot-seal-flipper" stroke="#3b2f2c" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="0" cy="6" rx="8" ry="13" fill="#8f6947" stroke-width="5" transform="rotate(14 0 6)"/>
+      <path fill="none" stroke-width="7" d="M-8 -14 l-2 -6 M-2 -16 l-1 -7 M4 -16 l0 -7 M10 -13 l2 -6"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-seal-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the track, going up the card -->
+  <g id="foot-prints" clip-path="url(#foot-seal-inner-clip)">
+    <g transform="translate(200 150) rotate(6)">
+      <!-- the body drag: a shallow trough (wet-mud colour) with an outline 5 -->
+      <path d="M0 -220 L0 220" fill="none" stroke="#3b2f2c" stroke-width="72"/>
+      <path d="M0 -220 L0 220" fill="none" stroke="#b88f66" stroke-width="62"/>
+      <!-- the front-flipper marks, in pairs at both sides -->
+      <use href="#foot-seal-flipper" transform="translate(50 -58)"/>
+      <use href="#foot-seal-flipper" transform="translate(-50 -58) scale(-1 1)"/>
+      <use href="#foot-seal-flipper" transform="translate(50 62)"/>
+      <use href="#foot-seal-flipper" transform="translate(-50 62) scale(-1 1)"/>
+    </g>
+  </g>
+</svg>

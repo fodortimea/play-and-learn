@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: horse (ló), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs donkey): small pointed ears,
+       long legs, arched neck held high, flowing mane along the crest, long full tail hair from the root, slim long head.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: long and fine; hocks angled back, knees in front, slim cannons, small tapered hooves -->
+    <path d="M140 186 Q149.2 219.6 137 246 L121 282 L115.4 325.2 Q115.5 336 118.1 340.8 L120 354 L101 354 L104 342 Q99.5 336 102.5 324 L106.4 289.2 Q103.2 279.6 100 270 Q98.2 231.6 92 186 Z"/>
+    <path d="M164 186 Q178 219.6 169.6 246 L158.7 282 L159.3 325.2 Q160.9 336 164.2 340.8 L168 354 L149 354 L150.3 342 Q144.9 336 146.2 324 L145.1 289.2 Q140.6 279.6 136 270 Q128.7 231.6 116 186 Z"/>
+    <path d="M248.3 224 Q249 258.7 239.5 289 Q241.8 297.7 236.5 306.3 L232.4 328 Q232.7 337.8 234.3 342.1 L236.5 354 L218.4 354 L221 343.2 Q216.6 337.8 219.1 326.9 L222.3 306.3 Q220 297.7 223.4 289 Q222.9 250 216 224 Z"/>
+    <path d="M284.3 224 Q289.2 258.7 283.5 289 Q286.9 297.7 282.7 306.3 L281.2 328 Q282.7 337.8 284.9 342.1 L288.5 354 L270.4 354 L271.6 343.2 Q266.6 337.8 267.8 326.9 L268.4 306.3 Q265 297.7 267.4 289 Q262.1 250 252 224 Z"/>
+    <!-- /legs -->
+    <!-- full flowing tail -->
+    <path d="M106 160 Q70 166 64 226 Q60 286 80 322 Q90 296 92 256 Q96 208 116 182 Z"/>
+    <!-- body -->
+    <path d="M108 158 Q140 142 200 146 L250 148 Q288 150 296 178 Q300 218 280 236 Q240 248 190 244 L128 240 Q96 236 92 200 Q92 170 108 158 Z"/>
+    <!-- arched neck, raised -->
+    <path d="M256 152 Q286 118 300 80 L334 78 Q342 122 302 222 L268 230 Z"/>
+    <!-- flowing mane over the crest, and forelock -->
+    <path d="M312 60 Q286 62 276 84 Q260 92 266 108 Q248 116 256 134 Q242 142 248 156 L282 150 Q290 110 316 80 Z"/>
+    <path d="M322 70 Q334 70 336 82" fill="none" stroke-width="12"/>
+    <!-- small pointed upright ears -->
+    <path d="M310 80 Q304 54 314 38 Q332 54 330 76 Z"/>
+    <!-- long slim head: broad jaw, narrower muzzle -->
+    <circle cx="330" cy="98" r="24"/>
+    <path d="M330 90 L364 140" fill="none" stroke-width="34"/>
+  </g>
+</svg>

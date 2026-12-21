@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Village dog (kutya), a friendly mutt, standing, facing right, head turned a little to the viewer.
+       Original art for play-and-learn. Style: docs/spikes/animal-art/style.md. Paws on y 358.
+       Ids: animal-ground (contact shadow, not part of the silhouette), animal-body (everything else: the shadow tool
+       fills it dark), animal-tail (wag, pivot 112 192), animal-head, animal-eyes. -->
+  <defs>
+    <clipPath id="dog-torso-clip"><path d="M112 188 Q180 174 236 178 Q262 172 272 134 L322 160 Q328 208 304 242 Q290 260 254 266 Q180 278 120 268 Q88 260 88 228 Q88 196 112 188 Z"/></clipPath>
+    <clipPath id="dog-head-clip"><ellipse cx="300" cy="150" rx="52" ry="47"/></clipPath>
+    <clipPath id="dog-muzzle-clip"><path d="M322 146 Q352 140 364 154 Q374 166 366 178 Q354 190 332 186 Q314 182 310 170 Z"/></clipPath>
+    <clipPath id="dog-legs-clip"><rect x="0" y="326" width="400" height="50"/></clipPath>
+  </defs>
+  <ellipse id="animal-ground" cx="196" cy="358" rx="140" ry="11" fill="#3b2f2c" opacity="0.1"/>
+  <g id="animal-body" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- far legs (shade), white feet -->
+    <g>
+      <g fill="#a0652f">
+        <path d="M216 238 Q216 306 218 342 Q216 356 232 356 L252 356 Q264 356 260 344 Q252 338 246 334 Q244 296 248 238 Z"/>
+        <path d="M140 232 Q136 270 156 290 Q162 296 160 306 L158 342 Q156 356 172 356 L192 356 Q204 356 200 344 Q192 340 186 336 L186 300 Q192 270 186 238 Z"/>
+      </g>
+      <g clip-path="url(#dog-legs-clip)" fill="#efe4d2" stroke="none">
+        <path d="M216 238 Q216 306 218 342 Q216 356 232 356 L252 356 Q264 356 260 344 Q252 338 246 334 Q244 296 248 238 Z"/>
+        <path d="M140 232 Q136 270 156 290 Q162 296 160 306 L158 342 Q156 356 172 356 L192 356 Q204 356 200 344 Q192 340 186 336 L186 300 Q192 270 186 238 Z"/>
+      </g>
+      <path d="M216 238 Q216 306 218 342 Q216 356 232 356 L252 356 Q264 356 260 344 Q252 338 246 334 Q244 296 248 238 Z M140 232 Q136 270 156 290 Q162 296 160 306 L158 342 Q156 356 172 356 L192 356 Q204 356 200 344 Q192 340 186 336 L186 300 Q192 270 186 238 Z" fill="none"/>
+    </g>
+
+    <!-- tail: curled up over the back (a domestic dog's happy tail), white tip -->
+    <g id="animal-tail">
+      <path d="M112 200 Q74 182 72 146 Q72 112 100 106 Q126 104 128 128 Q124 140 112 136 Q100 132 98 146 Q98 168 124 184 Z" fill="#b97a45"/>
+      <path d="M96 110 Q84 106 78 114" fill="none" stroke-width="5"/>
+      <path d="M102 106 Q126 104 128 128 Q124 140 112 136 Q108 124 102 106 Z" fill="#fffaf0"/>
+    </g>
+
+    <!-- near legs: medium length, sturdy, white feet -->
+    <g>
+      <g fill="#b97a45">
+        <path d="M248 234 Q250 304 252 340 Q250 358 266 358 L288 358 Q300 358 296 346 Q286 340 280 336 Q278 296 284 234 Z"/>
+        <path d="M90 222 Q86 266 110 290 Q116 296 114 306 L112 342 Q110 358 126 358 L148 358 Q160 358 156 346 Q148 342 142 338 L142 300 Q148 266 146 228 Z"/>
+      </g>
+      <g clip-path="url(#dog-legs-clip)" fill="#fffaf0" stroke="none">
+        <path d="M248 234 Q250 304 252 340 Q250 358 266 358 L288 358 Q300 358 296 346 Q286 340 280 336 Q278 296 284 234 Z"/>
+        <path d="M90 222 Q86 266 110 290 Q116 296 114 306 L112 342 Q110 358 126 358 L148 358 Q160 358 156 346 Q148 342 142 338 L142 300 Q148 266 146 228 Z"/>
+      </g>
+      <path d="M248 234 Q250 304 252 340 Q250 358 266 358 L288 358 Q300 358 296 346 Q286 340 280 336 Q278 296 284 234 Z M90 222 Q86 266 110 290 Q116 296 114 306 L112 342 Q110 358 126 358 L148 358 Q160 358 156 346 Q148 342 142 338 L142 300 Q148 266 146 228 Z" fill="none"/>
+    </g>
+
+    <!-- sturdy torso and neck, one shade tone, a darker patch on the back, white chest -->
+    <path d="M112 188 Q180 174 236 178 Q262 172 272 134 L322 160 Q328 208 304 242 Q290 260 254 266 Q180 278 120 268 Q88 260 88 228 Q88 196 112 188 Z" fill="#b97a45" stroke="none"/>
+    <g clip-path="url(#dog-torso-clip)" stroke="none">
+      <rect x="80" y="120" width="260" height="170" fill="#a0652f"/>
+      <path d="M112 188 Q180 174 236 178 Q262 172 272 134 L322 160 Q328 208 304 242 Q290 260 254 266 Q180 278 120 268 Q88 260 88 228 Q88 196 112 188 Z" transform="translate(-6 -12)" fill="#b97a45"/>
+      <path d="M140 168 Q170 160 210 170 Q222 200 196 214 Q160 222 140 200 Z" fill="#7f4f2c"/>
+      <path d="M300 170 Q334 196 320 236 Q304 262 266 268 Q296 226 300 170 Z" fill="#fffaf0"/>
+    </g>
+    <path d="M112 188 Q180 174 236 178 Q262 172 272 134 M322 160 Q328 208 304 242 Q290 260 254 266 Q180 278 120 268 Q88 260 88 228 Q88 196 112 188" fill="none"/>
+    <path d="M146 228 Q156 254 136 276 M246 238 Q242 254 252 266" fill="none" stroke-width="6"/>
+
+    <!-- collar with a round tag -->
+    <g id="animal-collar">
+      <path d="M258 190 Q290 222 324 208" fill="none" stroke-width="26"/>
+      <path d="M258 190 Q290 222 324 208" fill="none" stroke="#4aa3e6" stroke-width="12"/>
+      <circle cx="296" cy="230" r="10" fill="#ffc83a" stroke-width="6"/>
+    </g>
+
+    <g id="animal-head">
+      <!-- far ear: the tip folds forward -->
+      <path d="M314 112 Q336 98 350 114 Q356 128 344 136 Q332 122 318 124 Z" fill="#7f4f2c"/>
+
+      <!-- round head, white blaze and muzzle -->
+      <ellipse cx="300" cy="150" rx="52" ry="47" fill="#b97a45" stroke="none"/>
+      <g clip-path="url(#dog-head-clip)" stroke="none">
+        <ellipse cx="324" cy="182" rx="54" ry="40" fill="#a0652f"/>
+        <ellipse cx="296" cy="146" rx="52" ry="47" fill="#b97a45"/>
+        <path d="M300 96 Q298 118 302 132 Q306 148 322 152 Q316 134 316 118 Q316 104 312 96 Z" fill="#fffaf0"/>
+        <ellipse cx="304" cy="190" rx="34" ry="18" fill="#fffaf0"/>
+      </g>
+      <ellipse cx="300" cy="150" rx="52" ry="47" fill="none"/>
+
+      <!-- muzzle: short and round -->
+      <path d="M322 146 Q352 140 364 154 Q374 166 366 178 Q354 190 332 186 Q314 182 310 170 Z" fill="#fffaf0"/>
+
+      <!-- nose, open happy mouth with a little tongue -->
+      <ellipse cx="364" cy="156" rx="11" ry="9" fill="#3b2f2c" stroke="none"/>
+      <circle cx="360" cy="153" r="3" fill="#ffffff" stroke="none"/>
+      <path d="M352 174 Q352 192 338 192 Q326 190 328 178 Q340 182 352 174 Z" fill="#e8637a" stroke-width="5"/>
+      <path d="M362 168 Q354 178 340 178" fill="none" stroke-width="6"/>
+      <ellipse cx="290" cy="170" rx="11" ry="6" fill="#ffb3c0" stroke="none"/>
+
+      <g id="animal-eyes" stroke="none">
+        <ellipse cx="288" cy="142" rx="11" ry="13" fill="#3b2f2c"/>
+        <circle cx="284" cy="137" r="4.5" fill="#ffffff"/>
+        <circle cx="292" cy="147" r="2" fill="#ffffff"/>
+        <ellipse cx="324" cy="139" rx="10" ry="12.5" fill="#3b2f2c"/>
+        <circle cx="320" cy="134" r="4.2" fill="#ffffff"/>
+        <circle cx="328" cy="144" r="1.9" fill="#ffffff"/>
+      </g>
+
+      <!-- near ear: soft and floppy, hanging down at the side of the head -->
+      <path d="M266 110 Q242 110 236 146 Q230 186 246 204 Q262 214 270 192 Q276 150 284 114 Z" fill="#7f4f2c"/>
+    </g>
+  </g>
+</svg>

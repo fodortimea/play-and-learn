@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Pig footprints (diszno nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code hoof-cloven-dewclaw. Telling features: a hoof SPLIT into two halves with blunt, rounded tips, AND
+       two small DEWCLAW marks behind the hoof, set wider apart than the hoof itself (pigs walk on four toes in soft
+       ground: the two big ones and the two little ones behind). About 66 wide, 92 long with the dewclaws.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-pig-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one side (the right toe and its dewclaw), toes up; the left side is its mirror. Scale 1 (outline 5) -->
+    <g id="foot-pig-half" fill="#8f6947" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+      <path d="M4 -34 Q14 -46 24 -32 Q32 -18 31 4 Q30 20 22 25 Q12 30 6 24 Q2 18 3 4 Q4 -16 4 -34 Z"/>
+      <ellipse cx="30" cy="45" rx="8" ry="10.5" transform="rotate(-18 30 45)"/>
+    </g>
+    <g id="foot-pig-print">
+      <use href="#foot-pig-half"/>
+      <use href="#foot-pig-half" transform="scale(-1 1)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-pig-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-pig-print" transform="translate(134 184) rotate(6)"/>
+    <use href="#foot-pig-print" transform="translate(266 106) rotate(6)"/>
+  </g>
+</svg>

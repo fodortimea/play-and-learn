@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: barn swallow (füsti fecske), perched on a branch, side view facing right. Original art for play-and-learn
+       (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. Branch on y 358.
+       Telling features: long, very pointed wings reaching far back, deeply forked tail with two long streamers, small
+       slim body, flat head with a tiny bill, very short legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- branch with a twig -->
+    <path d="M170 349 L380 349 M344 349 L366 326" fill="none" stroke-width="18"/>
+    <!-- very short legs -->
+    <path d="M270 312 L270 336 M292 306 L294 336" fill="none" stroke-width="11"/>
+    <ellipse cx="272" cy="338" rx="11" ry="6"/>
+    <ellipse cx="296" cy="338" rx="11" ry="6"/>
+    <!-- deeply forked tail: two long streamers -->
+    <path d="M204 300 L40 306" fill="none" stroke-width="11"/>
+    <path d="M204 312 L58 348" fill="none" stroke-width="11"/>
+    <path d="M220 294 L156 304 L156 322 L220 318 Z"/>
+    <!-- long pointed wings reaching far back -->
+    <path d="M302 234 Q210 250 108 290 Q100 300 114 302 Q220 300 298 282 Z"/>
+    <!-- small body -->
+    <path d="M192 302 Q222 242 282 220 Q332 206 346 236 Q350 276 312 300 Q268 322 214 316 Z"/>
+    <!-- flat head, tiny bill -->
+    <ellipse cx="334" cy="214" rx="32" ry="27"/>
+    <path d="M362 206 L380 214 L362 222 Z"/>
+  </g>
+</svg>

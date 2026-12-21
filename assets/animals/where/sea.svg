@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Place card "sea" (tenger): the open sea to a flat horizon, rows of rounded waves with white foam,
+       a far sailing boat, the sun and clouds, a sandy beach edge in front.
+       Ids: where-card; static layers where-sea-sky, -water, -beach.
+       Original art for play-and-learn (A-A3). Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card,
+       ink outline 8 / 6 / 5, flat fills with one shade tone, far scenery without outline). No animals, people or text. -->
+  <defs>
+    <clipPath id="where-sea-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="where-sea-c1"><path d="M-10 268 Q100 252 200 262 Q300 272 410 254 V310 H-10 Z"/></clipPath>
+  </defs>
+  <g id="where-card">
+    <g clip-path="url(#where-sea-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <g id="where-sea-sky"><path d="M-10 -10 H410 V310 H-10 Z" fill="#dff1ff"/><circle cx="322" cy="62" r="30" fill="#ffe08a"/><path d="M 40 70 Q 38.2 53.8 56.2 52 Q 63.4 37.6 81.4 43 Q 97.6 35.8 104.8 52 Q 121 52 119.2 70 Z" fill="#ffffff"/><path d="M 200 50 Q 198.8 39.2 210.8 38 Q 215.6 28.4 227.6 32 Q 238.4 27.2 243.2 38 Q 254 38 252.8 50 Z" fill="#ffffff"/></g>
+      <g id="where-sea-water"><path d="M-10 124 H410 V310 H-10 Z" fill="#a8d5ef"/><path d="M86 118 L104 118 Q102 98 112 84 Q118 104 116 118 Z" fill="#ffffff"/><path d="M80 120 L124 120 Q120 128 112 128 L92 128 Q84 128 80 120 Z" fill="#e5484d"/><path d="M-30 150 Q-5 136 20 150 Q45 136 70 150 Q95 136 120 150 Q145 136 170 150 Q195 136 220 150 Q245 136 270 150 Q295 136 320 150 Q345 136 370 150 Q395 136 420 150 L420 320 L-30 320 Z" fill="#4aa3e6" stroke="#3b2f2c" stroke-width="6"/><path d="M20 152 q8 -8 16 -4 M120 152 q8 -8 16 -4 M220 152 q8 -8 16 -4 M320 152 q8 -8 16 -4" fill="none" stroke="#eaf7fd" stroke-width="5"/><path d="M-60 192 Q-28 174 4 192 Q36 174 68 192 Q100 174 132 192 Q164 174 196 192 Q228 174 260 192 Q292 174 324 192 Q356 174 388 192 Q420 174 452 192 L452 320 L-60 320 Z" fill="#3a86c4" stroke="#3b2f2c" stroke-width="8"/><path d="M4 194 q10 -10 22 -6 M132 194 q10 -10 22 -6 M260 194 q10 -10 22 -6 M388 194 q10 -10 22 -6" fill="none" stroke="#eaf7fd" stroke-width="6"/><path d="M-40 234 Q0 214 40 234 Q80 214 120 234 Q160 214 200 234 Q240 214 280 234 Q320 214 360 234 Q400 214 440 234 L440 320 L-40 320 Z" fill="#4aa3e6" stroke="#3b2f2c" stroke-width="8"/><path d="M36 236 q12 -12 26 -8 M196 236 q12 -12 26 -8 M356 236 q12 -12 26 -8" fill="none" stroke="#eaf7fd" stroke-width="6"/></g>
+      <g id="where-sea-beach"><path d="M-10 268 Q100 252 200 262 Q300 272 410 254" fill="none" stroke="#fffaf0" stroke-width="22"/><g clip-path="url(#where-sea-c1)"><path d="M-10 268 Q100 252 200 262 Q300 272 410 254 V310 H-10 Z" fill="#f2cf72"/><path d="M-10 268 Q100 252 200 262 Q300 272 410 254 V310 H-10 Z" transform="translate(-10 -6)" fill="#f7dc8a"/></g><path d="M-10 268 Q100 252 200 262 Q300 272 410 254 V310 H-10 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/><ellipse cx="96" cy="284" rx="10" ry="6" fill="#a59f99" stroke="#3b2f2c" stroke-width="5"/><ellipse cx="300" cy="286" rx="7" ry="4.5" fill="#a59f99" stroke="#3b2f2c" stroke-width="5"/></g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

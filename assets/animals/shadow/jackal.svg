@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: golden jackal (aranysakal), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs wolf): slimmer build, thin long legs, big tall ears, narrow muzzle, a short bushy tail that
+       hangs only to mid-leg. (vs fox: legs long, tail short and hanging.)
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: long and thin; hocks back, wrists in front, small oval paws -->
+    <path d="M 158.5 206 Q 166 239.9 155 264.8 L 141.9 301 L 140.3 335 Q 148.6 335 151 346.9 Q 152 354 144.4 354 L 127.7 354 Q 123.9 354 126 344.5 L 131 307.8 Q 128.9 301 126.6 294.3 Q 123.1 249 121.5 206 Z"/>
+    <path d="M 182.4 206 Q 194 239.9 185.8 264.8 L 177 301 L 180.7 335 Q 189 335 192.9 346.9 Q 194.9 354 187.3 354 L 170.6 354 Q 166.8 354 167.7 344.5 L 167.1 307.8 Q 164 301 160.9 294.3 Q 152.1 249 145.4 206 Z"/>
+    <path d="M 261.1 224 Q 261.3 263.7 254.6 297.6 L 252.1 329.4 Q 253.2 338.4 257.4 341.8 Q 262.8 347.3 258.9 354 L 238.8 354 Q 235.2 354 237.2 342.9 L 241.1 327.2 L 243 297.6 Q 243.7 252.3 238.4 224 Z"/>
+    <path d="M 293.5 224 Q 297.6 263.7 294.3 297.6 L 295.3 329.4 Q 297.5 338.4 301.9 341.8 Q 308.1 347.3 304.9 354 L 284.8 354 Q 281.1 354 281.9 342.9 L 283.9 327.2 L 282.7 297.6 Q 278.9 252.3 270.8 224 Z"/>
+    <!-- /legs -->
+    <!-- short bushy tail, hanging -->
+    <path d="M120 196 Q92 204 84 236 Q80 262 90 272 Q104 268 108 244 Q114 220 132 208 Z"/>
+    <!-- slim body -->
+    <path d="M124 188 Q170 178 234 182 Q276 180 292 200 Q302 224 290 244 Q276 254 252 252 L206 246 Q170 244 140 244 Q114 238 112 214 Q112 194 124 188 Z"/>
+    <!-- neck -->
+    <path d="M246 194 Q272 164 296 148 L336 164 Q334 198 300 238 Z"/>
+    <!-- big tall ears -->
+    <path d="M294 146 Q288 106 298 72 Q320 94 326 138 Z"/>
+    <path d="M312 144 Q314 102 330 70 Q348 100 340 144 Z"/>
+    <!-- small skull, narrow muzzle, nose -->
+    <ellipse cx="316" cy="156" rx="28" ry="24"/>
+    <path d="M326 144 L370 156 Q384 162 380 172 L368 178 L330 184 Z"/>
+    <ellipse cx="378" cy="163" rx="7" ry="6"/>
+  </g>
+</svg>

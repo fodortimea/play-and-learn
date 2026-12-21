@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Eggs buried in beach sand (tojasok a homokban): sea turtle. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A sandy beach with the sea behind: a pit dug in the sand, heaps of dug sand around it, full of round white eggs (like ping-pong balls).
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-egg-sand-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-egg-sand-c1"><path d="M40 214 Q44 186 80 182 Q96 160 130 166 Q160 146 200 152 Q240 144 272 164 Q310 158 324 180 Q362 184 362 214 Z"/></clipPath>
+    <clipPath id="home-egg-sand-pit2"><path d="M72 214 a128 48 0 1 0 256 0 a128 48 0 1 0 -256 0 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-egg-sand-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 70 H400 V130 H0 Z" fill="#4aa3e6"/>
+      <path d="M0 100 Q100 90 200 104 Q300 116 400 100 V140 H0 Z" fill="#3a86c4"/>
+      <path d="M0 126 Q60 112 120 124 Q180 136 240 122 Q300 110 400 126 V140 H0 Z" fill="#f3f8fd"/>
+      <path d="M0 136 Q200 120 400 138 V300 H0 Z" fill="#ecd7ae"/>
+      <path d="M304 40 a26 26 0 1 0 52 0 a26 26 0 1 0 -52 0 Z" fill="#ffe08a"/>
+      <g clip-path="url(#home-egg-sand-c1)"><path d="M40 214 Q44 186 80 182 Q96 160 130 166 Q160 146 200 152 Q240 144 272 164 Q310 158 324 180 Q362 184 362 214 Z" fill="#ebd8b7"/><path d="M40 214 Q44 186 80 182 Q96 160 130 166 Q160 146 200 152 Q240 144 272 164 Q310 158 324 180 Q362 184 362 214 Z" transform="translate(0 10)" fill="#ecd7ae"/></g><path d="M40 214 Q44 186 80 182 Q96 160 130 166 Q160 146 200 152 Q240 144 272 164 Q310 158 324 180 Q362 184 362 214 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M72 214 a128 48 0 1 0 256 0 a128 48 0 1 0 -256 0 Z" fill="#ebd8b7" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-egg-sand-pit2)"><path d="M60 214 Q70 160 200 160 Q330 160 340 214 Q300 190 200 188 Q100 190 60 214 Z" fill="#c9a27a"/></g>
+      <circle cx="150" cy="210" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="145" cy="204" r="4" fill="#ffffff"/>
+      <circle cx="180" cy="202" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="175" cy="196" r="4" fill="#ffffff"/>
+      <circle cx="212" cy="200" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="207" cy="194" r="4" fill="#ffffff"/>
+      <circle cx="244" cy="206" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="239" cy="200" r="4" fill="#ffffff"/>
+      <circle cx="166" cy="230" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="161" cy="224" r="4" fill="#ffffff"/>
+      <circle cx="198" cy="226" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="193" cy="220" r="4" fill="#ffffff"/>
+      <circle cx="230" cy="226" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="225" cy="220" r="4" fill="#ffffff"/>
+      <circle cx="260" cy="230" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="255" cy="224" r="4" fill="#ffffff"/>
+      <circle cx="184" cy="248" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="179" cy="242" r="4" fill="#ffffff"/>
+      <circle cx="216" cy="248" r="17" fill="#fffaf0" stroke="#3b2f2c" stroke-width="6"/>
+      <circle cx="211" cy="242" r="4" fill="#ffffff"/>
+      <path d="M54 262 a6 4.800000000000001 0 1 0 12 0 a6 4.800000000000001 0 1 0 -12 0 Z" fill="#ebd8b7"/>
+      <path d="M86 280 a4 3.2 0 1 0 8 0 a4 3.2 0 1 0 -8 0 Z" fill="#ebd8b7"/>
+      <path d="M324 270 a6 4.800000000000001 0 1 0 12 0 a6 4.800000000000001 0 1 0 -12 0 Z" fill="#ebd8b7"/>
+      <path d="M352 252 a4 3.2 0 1 0 8 0 a4 3.2 0 1 0 -8 0 Z" fill="#ebd8b7"/>
+      <path d="M296 288 a4 3.2 0 1 0 8 0 a4 3.2 0 1 0 -8 0 Z" fill="#ebd8b7"/>
+      <path d="M115 290 a5 4.0 0 1 0 10 0 a5 4.0 0 1 0 -10 0 Z" fill="#ebd8b7"/>
+      <path d="M30 170 Q26 154 40 152 Q54 150 58 164 Q56 176 44 176 Q32 176 30 170 Z" fill="#ffe4e9" stroke="#3b2f2c" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

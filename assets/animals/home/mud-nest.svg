@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Mud nest under the eaves (fecskefeszek): swallow. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A whitewashed house wall: under the rafters of the eaves, an open cup made of little mud pellets, straw at its rim; a window below.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-mud-nest-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-mud-nest-c1"><path d="M-10 -10 L410 -10 L410 60 L-10 60 Z"/></clipPath>
+    <clipPath id="home-mud-nest-c2"><path d="M-10 -10 L410 -10 L410 18 Q380 32 350 18 Q320 32 290 18 Q260 32 230 18 Q200 32 170 18 Q140 32 110 18 Q80 32 50 18 Q20 32 -10 18 Z"/></clipPath>
+    <clipPath id="home-mud-nest-c3"><path d="M122 92 L254 92 Q256 176 188 182 Q120 176 122 92 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-mud-nest-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#fff9ee"/>
+      <path d="M300 150 H400 V300 H300 Z" fill="#ebd8b7"/>
+      <g clip-path="url(#home-mud-nest-c1)"><path d="M-10 -10 L410 -10 L410 60 L-10 60 Z" fill="#95623a"/><path d="M-10 -10 L410 -10 L410 60 L-10 60 Z" transform="translate(0 -8)" fill="#b0784a"/></g><path d="M-10 -10 L410 -10 L410 60 L-10 60 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M40 56 L74 56 L74 80 Q74 88 66 88 L48 88 Q40 88 40 80 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M130 56 L164 56 L164 80 Q164 88 156 88 L138 88 Q130 88 130 80 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M220 56 L254 56 L254 80 Q254 88 246 88 L228 88 Q220 88 220 80 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M310 56 L344 56 L344 80 Q344 88 336 88 L318 88 Q310 88 310 80 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-mud-nest-c2)"><path d="M-10 -10 L410 -10 L410 18 Q380 32 350 18 Q320 32 290 18 Q260 32 230 18 Q200 32 170 18 Q140 32 110 18 Q80 32 50 18 Q20 32 -10 18 Z" fill="#c9611f"/><path d="M-10 -10 L410 -10 L410 18 Q380 32 350 18 Q320 32 290 18 Q260 32 230 18 Q200 32 170 18 Q140 32 110 18 Q80 32 50 18 Q20 32 -10 18 Z" transform="translate(0 -6)" fill="#e3772f"/></g><path d="M-10 -10 L410 -10 L410 18 Q380 32 350 18 Q320 32 290 18 Q260 32 230 18 Q200 32 170 18 Q140 32 110 18 Q80 32 50 18 Q20 32 -10 18 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-mud-nest-c3)"><path d="M122 92 L254 92 Q256 176 188 182 Q120 176 122 92 Z" fill="#b88f66"/><path d="M122 92 L254 92 Q256 176 188 182 Q120 176 122 92 Z" transform="translate(-8 -8)" fill="#c9a27a"/></g><path d="M122 92 L254 92 Q256 176 188 182 Q120 176 122 92 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M123 102.95185850836756 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M141 104.1769169011838 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M159 103.47982066619231 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#b88f66" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M177 104.41568015438477 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M195 104.50288121643221 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M213 102.26211543695925 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#b88f66" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M231 102.05267196621949 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M133 125.34987632838585 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M151 123.03741605731203 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#b88f66" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M169 122.93732384418678 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M187 125.98257934204184 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M205 123.88105403008979 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#b88f66" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M223 125.34584580509755 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M133 143.90541283479735 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#b88f66" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M151 144.55627256217664 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M169 142.6024656960941 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M187 144.53944263314077 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#b88f66" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M205 145.4721812285732 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M223 144.0927248415332 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M157 162.96500742480595 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#b88f66" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M175 162.68564590147838 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M193 160.256125752908 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#c9a27a" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M211 163.03292098514726 a9 8 0 1 0 18 0 a9 8 0 1 0 -18 0 Z" fill="#b88f66" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M136 92 l-14 -8 M232 92 l16 -10 M196 92 l2 -10" fill="none" stroke="#e59a00" stroke-width="6"/>
+      <path d="M286 196 L410 196 L410 310 L286 310 Z" fill="#3a86c4" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M302 212 H410 V310 H302 Z" fill="#dff1ff"/>
+      <path d="M302 212 H410 V310 H302 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M314 230 l14 -2 M314 244 l8 -1" fill="none" stroke="#ffffff" stroke-width="6"/>
+      <path d="M30 260 q40 -6 80 4" fill="none" stroke="#ebd8b7" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

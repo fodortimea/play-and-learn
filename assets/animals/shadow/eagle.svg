@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: white-tailed eagle (rétisas), perched upright on a branch, facing right. Original art for play-and-learn
+       (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. The branch is raised (y 326) so the tail tip
+       hangs below it; lowest point on y 358.
+       Telling features (vs owl): head pushed forward on a thick neck with a shaggy nape, flat crown, massive deep hooked
+       bill, folded wing showing as a step in the outline at the shoulder and the wing tip, short wedge tail below the perch,
+       feathered legs ("trousers"), feet gripping the branch with curved talons.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- branch with a twig -->
+    <path d="M50 334 L370 334 M96 334 L74 312" fill="none" stroke-width="18"/>
+    <!-- short wedge tail, below the perch -->
+    <path d="M164 298 L154 346 Q168 354 184 346 L198 302 Z"/>
+    <!-- folded wing: a step at the shoulder and at the wing tip -->
+    <path d="M184 146 Q128 182 124 250 L132 290 L172 298 L192 262 Z"/>
+    <!-- upright body -->
+    <path d="M196 306 Q162 284 160 236 Q160 176 206 146 L256 138 Q292 160 294 216 Q292 262 262 290 Z"/>
+    <!-- feathered trousers, feet and talons on the branch -->
+    <ellipse cx="248" cy="292" rx="28" ry="16"/>
+    <path d="M234 304 L232 320 M262 302 L266 320" fill="none" stroke-width="13"/>
+    <path d="M216 324 Q228 312 244 318 L246 325 L216 325 Z M252 324 Q264 312 280 318 L282 325 L252 325 Z"/>
+    <!-- thick neck pushed forward, shaggy nape -->
+    <path d="M222 160 Q242 118 274 98 L318 104 L308 164 L250 190 Z"/>
+    <circle cx="254" cy="122" r="12"/>
+    <circle cx="242" cy="142" r="12"/>
+    <!-- flat-crowned head -->
+    <path d="M262 110 Q270 82 300 80 Q322 82 330 98 L322 130 L276 138 Z"/>
+    <!-- massive deep hooked bill -->
+    <path d="M318 88 Q358 84 372 110 Q378 134 358 146 Q356 132 346 128 L318 134 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Drey: ball nest of twigs and leaves in a tree fork (mokusfeszek): squirrel. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A round ball of green and dry leaves and twigs, wedged in the fork of a tree.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-drey-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-drey-c1"><path d="M150 310 L170 160 L232 160 L250 310 Z"/></clipPath>
+    <clipPath id="home-drey-c2"><path d="M120 140 a84 70 0 1 0 168 0 a84 70 0 1 0 -168 0 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-drey-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M-60 40 a80 64.0 0 1 0 160 0 a80 64.0 0 1 0 -160 0 Z" fill="#8cc79a"/>
+      <path d="M300 60 a80 64.0 0 1 0 160 0 a80 64.0 0 1 0 -160 0 Z" fill="#8cc79a"/>
+      <path d="M310 240 a70 56.0 0 1 0 140 0 a70 56.0 0 1 0 -140 0 Z" fill="#8cc79a"/>
+      <path d="M-50 250 a60 48.0 0 1 0 120 0 a60 48.0 0 1 0 -120 0 Z" fill="#8cc79a"/>
+      <g clip-path="url(#home-drey-c1)"><path d="M150 310 L170 160 L232 160 L250 310 Z" fill="#95623a"/><path d="M150 310 L170 160 L232 160 L250 310 Z" transform="translate(-14 0)" fill="#b0784a"/></g><path d="M150 310 L170 160 L232 160 L250 310 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M180 172 Q140 120 100 40 M222 172 Q260 120 310 50" fill="none" stroke="#3b2f2c" stroke-width="28"/><path d="M180 172 Q140 120 100 40 M222 172 Q260 120 310 50" fill="none" stroke="#b0784a" stroke-width="18"/>
+      <g clip-path="url(#home-drey-c2)"><path d="M120 140 a84 70 0 1 0 168 0 a84 70 0 1 0 -168 0 Z" fill="#8f6947"/><path d="M120 140 a84 70 0 1 0 168 0 a84 70 0 1 0 -168 0 Z" transform="translate(0 10)" fill="#95623a"/></g><path d="M120 140 a84 70 0 1 0 168 0 a84 70 0 1 0 -168 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g transform="rotate(171 243 94)">
+      <path d="M225 94 Q243 81 261 94 Q243 107 225 94 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(174 225 94)">
+      <path d="M207 94 Q225 81 243 94 Q225 107 207 94 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(338 185 98)">
+      <path d="M167 98 Q185 85 203 98 Q185 111 167 98 Z" fill="#3cae6c" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(332 219 118)">
+      <path d="M201 118 Q219 105 237 118 Q219 131 201 118 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(157 255 118)">
+      <path d="M237 118 Q255 105 273 118 Q255 131 237 118 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(353 168 126)">
+      <path d="M150 126 Q168 113 186 126 Q168 139 150 126 Z" fill="#3cae6c" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(202 236 129)">
+      <path d="M218 129 Q236 116 254 129 Q236 142 218 129 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(118 194 133)">
+      <path d="M176 133 Q194 120 212 133 Q194 146 176 133 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(202 223 139)">
+      <path d="M205 139 Q223 126 241 139 Q223 152 205 139 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(269 152 142)">
+      <path d="M134 142 Q152 129 170 142 Q152 155 134 142 Z" fill="#6cc48a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(182 245 143)">
+      <path d="M227 143 Q245 130 263 143 Q245 156 227 143 Z" fill="#6cc48a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(243 232 151)">
+      <path d="M214 151 Q232 138 250 151 Q232 164 214 151 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(123 154 152)">
+      <path d="M136 152 Q154 139 172 152 Q154 165 136 152 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(162 168 158)">
+      <path d="M150 158 Q168 145 186 158 Q168 171 150 158 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(125 216 161)">
+      <path d="M198 161 Q216 148 234 161 Q216 174 198 161 Z" fill="#e3772f" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(346 146 171)">
+      <path d="M128 171 Q146 158 164 171 Q146 184 128 171 Z" fill="#b0784a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(25 167 171)">
+      <path d="M149 171 Q167 158 185 171 Q167 184 149 171 Z" fill="#6cc48a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(243 163 173)">
+      <path d="M145 173 Q163 160 181 173 Q163 186 145 173 Z" fill="#6cc48a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(96 184 175)">
+      <path d="M166 175 Q184 162 202 175 Q184 188 166 175 Z" fill="#3cae6c" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(110 173 176)">
+      <path d="M155 176 Q173 163 191 176 Q173 189 155 176 Z" fill="#3cae6c" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(169 237 177)">
+      <path d="M219 177 Q237 164 255 177 Q237 190 219 177 Z" fill="#6cc48a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(284 225 177)">
+      <path d="M207 177 Q225 164 243 177 Q225 190 207 177 Z" fill="#3cae6c" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(354 236 180)">
+      <path d="M218 180 Q236 167 254 180 Q236 193 218 180 Z" fill="#3cae6c" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(229 234 180)">
+      <path d="M216 180 Q234 167 252 180 Q234 193 216 180 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(45 240 182)">
+      <path d="M222 182 Q240 169 258 182 Q240 195 222 182 Z" fill="#3cae6c" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <g transform="rotate(63 237 187)">
+      <path d="M219 187 Q237 174 255 187 Q237 200 219 187 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="5"/>
+      </g>
+      <path d="M130 110 L104 92 M276 116 L304 100 M200 72 L196 46 M140 180 L116 196 M270 178 L296 194" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M130 110 L104 92 M276 116 L304 100 M200 72 L196 46 M140 180 L116 196 M270 178 L296 194" fill="none" stroke="#b0784a" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Doghouse (kutyahaz): dog. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A wooden doghouse with a red roof, an arched door and a water bowl.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-kennel-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-kennel-c1"><path d="M124 138 L276 138 L276 256 L124 256 Z"/></clipPath>
+    <clipPath id="home-kennel-c2"><path d="M100 148 L200 58 L300 148 Q306 158 294 158 L106 158 Q94 158 100 148 Z"/></clipPath>
+    <clipPath id="home-kennel-c3"><path d="M300 250 L364 250 Q362 276 332 276 Q302 276 300 250 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-kennel-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 190 Q60 150 130 170 Q200 134 270 168 Q340 146 400 180 V300 H0 Z" fill="#b7d8cf"/>
+      <path d="M0 230 Q100 216 200 226 Q300 236 400 220 V300 H0 Z" fill="#bfe39b"/>
+      <path d="M0 276 Q120 260 220 274 Q320 286 400 270 V300 H0 Z" fill="#addb89"/>
+      <g clip-path="url(#home-kennel-c1)"><path d="M124 138 L276 138 L276 256 L124 256 Z" fill="#95623a"/><path d="M124 138 L276 138 L276 256 L124 256 Z" transform="translate(-14 0)" fill="#b0784a"/></g><path d="M124 138 L276 138 L276 256 L124 256 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M124 176 H162 M238 176 H276 M124 216 H162 M238 216 H276" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M166 256 L166 206 Q166 176 200 176 Q234 176 234 206 L234 256 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-kennel-c2)"><path d="M100 148 L200 58 L300 148 Q306 158 294 158 L106 158 Q94 158 100 148 Z" fill="#c9611f"/><path d="M100 148 L200 58 L300 148 Q306 158 294 158 L106 158 Q94 158 100 148 Z" transform="translate(0 -10)" fill="#e3772f"/></g><path d="M100 148 L200 58 L300 148 Q306 158 294 158 L106 158 Q94 158 100 148 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M200 70 V146" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <g clip-path="url(#home-kennel-c3)"><path d="M300 250 L364 250 Q362 276 332 276 Q302 276 300 250 Z" fill="#3a86c4"/><path d="M300 250 L364 250 Q362 276 332 276 Q302 276 300 250 Z" transform="translate(-6 0)" fill="#4aa3e6"/></g><path d="M300 250 L364 250 Q362 276 332 276 Q302 276 300 250 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M300 250 a32 7 0 1 0 64 0 a32 7 0 1 0 -64 0 Z" fill="#dff1ff" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M60 262 q-2.0 -14.0 -10.0 -20.0 M66.0 262 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+      <path d="M86 284 q-1.6 -11.200000000000001 -8.0 -16.0 M90.8 284 q3.2 -11.200000000000001 9.600000000000001 -14.4" fill="none" stroke="#7cbf62" stroke-width="6"/>
+      <path d="M360 292 q-1.6 -11.200000000000001 -8.0 -16.0 M364.8 292 q3.2 -11.200000000000001 9.600000000000001 -14.4" fill="none" stroke="#7cbf62" stroke-width="6"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

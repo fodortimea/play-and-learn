@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Horse footprints (lo nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code hoof-single. Telling features: ONE undivided hoof (no split), nearly round and a little wider than
+       long, the hard hoof wall pressed in as a rim, the softer sole inside, and the V-shaped frog pointing forward
+       from the two heel bulbs at the back. Big: the largest hoof of the farm (about 112 wide, 120 long).
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-horse-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one print, toes up, centred on 0 0, drawn at scale 1 (outline 5) -->
+    <g id="foot-horse-print" stroke="#3b2f2c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="#8f6947" d="M0 -60 C34 -60 56 -36 56 -4 C56 24 48 44 34 54 Q24 60 17 52 Q9 44 0 44 Q-9 44 -17 52 Q-24 60 -34 54 C-48 44 -56 24 -56 -4 C-56 -36 -34 -60 0 -60 Z"/>
+      <path fill="#b88f66" d="M0 -46 C24 -46 42 -28 42 -2 C42 16 36 30 26 40 L18 40 Q10 28 0 28 Q-10 28 -18 40 L-26 40 C-36 30 -42 16 -42 -2 C-42 -28 -24 -46 0 -46 Z"/>
+      <path fill="#8f6947" d="M0 -16 Q10 0 18 34 Q18 42 11 42 Q5 36 0 36 Q-5 36 -11 42 Q-18 42 -18 34 Q-10 0 0 -16 Z"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-horse-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-horse-print" transform="translate(134 188) rotate(6)"/>
+    <use href="#foot-horse-print" transform="translate(266 110) rotate(6)"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Shark skin (capa, skin-rough): blue-grey skin covered in tiny rough tooth-like scales. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md §6 (the magnifier identical to cover-magpie.svg). Only a patch of the coat shows in the
+       lens (no outline, face or body shape of the animal), so the cover never gives the answer away. Outside the glass is transparent.
+       Ids: cover-handle, cover-glass (rim, lens edge, glint: identical in every cover file), cover-detail (inside the lens). -->
+  <defs>
+    <clipPath id="cover-shark-lens-clip"><circle cx="170" cy="134" r="100"/></clipPath><pattern id="cover-shark-scales" width="20" height="36" patternUnits="userSpaceOnUse" x="40" y="30"><path d="M3 5 Q10 1 17 5 L15 13 Q10 18 5 13 Z" fill="#8aa0b0"/><path d="M5 13 Q10 18 15 13" fill="none" stroke="#4d6070" stroke-width="3" stroke-linecap="round"/><path d="M-7 23 Q0 19 7 23 L5 31 Q0 36 -5 31 Z" fill="#8aa0b0"/><path d="M-5 31 Q0 36 5 31" fill="none" stroke="#4d6070" stroke-width="3" stroke-linecap="round"/><path d="M13 23 Q20 19 27 23 L25 31 Q20 36 15 31 Z" fill="#8aa0b0"/><path d="M15 31 Q20 36 25 31" fill="none" stroke="#4d6070" stroke-width="3" stroke-linecap="round"/></pattern><clipPath id="cover-shark-c1"><path d="M52 186 Q100 80 236 20 L300 10 L300 260 L50 260 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-linecap="round" stroke-linejoin="round">
+    <!-- handle (behind the rim) -->
+    <g id="cover-handle">
+      <path d="M252 216 L330 276" fill="none" stroke-width="36"/>
+      <path d="M252 216 L330 276" fill="none" stroke="#d49660" stroke-width="20"/>
+    </g>
+    <!-- rim -->
+    <circle cx="170" cy="134" r="118" fill="#ffc83a" stroke-width="8"/>
+
+    <g id="cover-detail" clip-path="url(#cover-shark-lens-clip)" stroke-width="6">
+      <rect x="60" y="24" width="220" height="220" fill="#dff1ff" stroke="none"/>
+      <g clip-path="url(#cover-shark-c1)" stroke="none"><path d="M52 186 Q100 80 236 20 L300 10 L300 260 L50 260 Z" fill="#5a6f7e"/><g transform="translate(-8 -8)"><path d="M52 186 Q100 80 236 20 L300 10 L300 260 L50 260 Z" fill="#6e8494"/></g><rect x="40" y="10" width="270" height="260" fill="url(#cover-shark-scales)"/></g><path d="M52 186 Q100 80 236 20 L300 10 L300 260 L50 260 Z" fill="none" stroke-width="6"/>
+    </g>
+
+    <!-- lens edge and glint -->
+    <g id="cover-glass">
+      <circle cx="170" cy="134" r="100" fill="none" stroke-width="6"/>
+      <path d="M92 108 Q102 70 140 52" fill="none" stroke="#ffffff" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

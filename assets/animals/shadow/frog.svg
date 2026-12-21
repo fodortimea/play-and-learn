@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: frog (béka), sitting, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Sitting on y 358.
+       Telling features: the folded hind leg standing up as a clear bump at the haunch, with the long webbed foot reaching
+       forward along the ground; a short front leg propping the front of the body up; bulging eyes on top of the head; a
+       wide flat mouth, shown as a notch at the snout (a silhouette has no inner lines).
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- long webbed foot reaching forward along the ground, toes spread -->
+    <path d="M112 344 Q180 336 236 340 L258 344 Q266 350 258 354 L114 354 Q104 352 112 344 Z"/>
+    <path d="M244 346 L276 338 M246 350 L280 352" fill="none" stroke-width="8"/>
+    <!-- ankle at the back -->
+    <ellipse cx="118" cy="330" rx="22" ry="20"/>
+    <!-- squat body rising to a wide flat head; flat jaw with a mouth notch at the snout -->
+    <path d="M96 330 Q86 286 130 268 Q190 246 250 232 Q290 222 320 226 Q356 230 376 252 L380 262 Q382 268 374 268 L360 268 L376 274 Q374 288 350 294 L300 304 Q260 330 200 340 Q140 346 96 330 Z"/>
+    <!-- folded hind leg: a clear bump at the haunch -->
+    <ellipse cx="148" cy="272" rx="58" ry="38" transform="rotate(-40 148 272)"/>
+    <!-- short front leg propping the front up, with toes -->
+    <path d="M300 292 Q306 320 310 344" fill="none" stroke-width="18"/>
+    <path d="M298 352 L314 350 M310 350 L330 352" fill="none" stroke-width="8"/>
+    <!-- bulging eyes on top of the head -->
+    <circle cx="340" cy="226" r="12"/>
+    <circle cx="320" cy="222" r="17"/>
+  </g>
+</svg>

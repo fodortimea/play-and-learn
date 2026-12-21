@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: harbour seal (fóka), lying on the ground with the head up, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Lying on y 358.
+       Telling features (vs walrus, otter): a smooth spindle-shaped body with no legs, lying on its belly with the head
+       raised, a round head with no ear flaps and a short muzzle, small front flippers, the hind flippers together at the
+       back end.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- hind flippers together at the back end -->
+    <path d="M50 326 Q24 304 12 310 Q14 330 30 338 Q14 348 22 356 Q42 352 58 340 Z"/>
+    <!-- smooth spindle body, head raised -->
+    <path d="M40 332 Q60 300 120 292 Q200 282 258 268 Q290 258 300 232 L346 238 Q352 280 330 316 Q312 342 270 346 L90 352 Q50 350 40 332 Z"/>
+    <!-- small front flipper touching the ground -->
+    <path d="M262 318 Q292 332 302 352 Q284 356 256 340 Z"/>
+    <!-- round head, no ear flaps, short muzzle -->
+    <ellipse cx="322" cy="222" rx="32" ry="27" transform="rotate(-10 322 222)"/>
+    <ellipse cx="352" cy="232" rx="19" ry="15"/>
+    <circle cx="366" cy="228" r="5"/>
+  </g>
+</svg>

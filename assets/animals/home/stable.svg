@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Stable / barn (istallo): cow, horse, donkey, sheep, goat. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A big wooden barn with a red tiled gable roof, a wide double door with X braces and hay in the loft.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-stable-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-stable-c1"><path d="M74 140 L326 140 L326 252 L74 252 Z"/></clipPath>
+    <clipPath id="home-stable-c2"><path d="M40 150 L200 36 L360 150 Q366 160 354 160 L46 160 Q34 160 40 150 Z"/></clipPath>
+    <clipPath id="home-stable-c3"><path d="M318 262 Q320 218 350 214 Q384 212 388 262 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-stable-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 196 Q60 156 130 176 Q200 140 270 174 Q340 152 400 186 V300 H0 Z" fill="#b7d8cf"/>
+      <path d="M0 236 Q100 222 200 232 Q300 242 400 226 V300 H0 Z" fill="#bfe39b"/>
+      <path d="M0 282 Q120 266 220 280 Q320 292 400 276 V300 H0 Z" fill="#addb89"/>
+      <g clip-path="url(#home-stable-c1)"><path d="M74 140 L326 140 L326 252 L74 252 Z" fill="#95623a"/><path d="M74 140 L326 140 L326 252 L74 252 Z" transform="translate(-14 0)" fill="#b0784a"/></g><path d="M74 140 L326 140 L326 252 L74 252 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M100 150 V244" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M118 150 V244" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M282 150 V244" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M300 150 V244" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M134 168 L266 168 L266 252 L134 252 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M200 172 V248" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M142 176 L192 244 M192 176 L142 244 M208 176 L258 244 M258 176 L208 244" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M142 176 L192 244 M192 176 L142 244 M208 176 L258 244 M258 176 L208 244" fill="none" stroke="#b0784a" stroke-width="6"/>
+      <g clip-path="url(#home-stable-c2)"><path d="M40 150 L200 36 L360 150 Q366 160 354 160 L46 160 Q34 160 40 150 Z" fill="#c9611f"/><path d="M40 150 L200 36 L360 150 Q366 160 354 160 L46 160 Q34 160 40 150 Z" transform="translate(0 -12)" fill="#e3772f"/></g><path d="M40 150 L200 36 L360 150 Q366 160 354 160 L46 160 Q34 160 40 150 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M90 136 L310 136 M130 108 L270 108 M168 80 L232 80" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M176 92 Q176 84 184 84 L216 84 Q224 84 224 92 L224 124 L176 124 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M172 128 Q176 108 186 112 Q192 100 202 110 Q212 100 216 112 Q228 110 228 128 Z" fill="#ffc83a" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-stable-c3)"><path d="M318 262 Q320 218 350 214 Q384 212 388 262 Z" fill="#e59a00"/><path d="M318 262 Q320 218 350 214 Q384 212 388 262 Z" transform="translate(-8 -8)" fill="#ffc83a"/></g><path d="M318 262 Q320 218 350 214 Q384 212 388 262 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M336 236 l8 -6 M360 228 l6 -8 M368 248 l8 -4" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M40 268 q-2.0 -14.0 -10.0 -20.0 M46.0 268 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+      <path d="M270 280 q-2.0 -14.0 -10.0 -20.0 M276.0 280 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

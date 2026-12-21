@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Rabbit footprints (hazinyul nyoma): two hops in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code hindfoot-long. Telling features: the hopping pattern. Each hop leaves FOUR prints: two LONG hind
+       feet side by side in front (the back legs swing past the front legs), and two small round front feet behind
+       them, one behind the other. The furry soles blur the toes into a soft scalloped edge; no separate pads.
+       Hind print about 26 wide and 70 long, front print about 22 by 26.
+       Ids: foot-ground (the mud card), foot-prints (the hops; could fade in hop by hop). -->
+  <defs>
+    <clipPath id="foot-rabbit-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- drawn at scale 1 (outline 5) -->
+    <g id="foot-rabbit-hop" fill="#8f6947" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+      <!-- the two long hind feet, ahead, toes up -->
+      <path id="foot-rabbit-hind" transform="translate(-19 -40) rotate(-4)" d="M-13 -22 Q-14 -32 -8 -34 Q-5 -38 -1 -35 Q3 -38 6 -34 Q12 -33 13 -24 Q15 0 9 20 Q5 32 0 32 Q-5 32 -9 20 Q-15 0 -13 -22 Z"/>
+      <use href="#foot-rabbit-hind" transform="translate(38 -4) rotate(8 -19 -40)"/>
+      <!-- the two small front feet, behind, one after the other -->
+      <path transform="translate(-6 30)" d="M0 -13 Q10 -13 11 -2 Q12 11 0 14 Q-12 11 -11 -2 Q-10 -13 0 -13 Z"/>
+      <path transform="translate(4 62)" d="M0 -13 Q10 -13 11 -2 Q12 11 0 14 Q-12 11 -11 -2 Q-10 -13 0 -13 Z"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-rabbit-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- two hops, going up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-rabbit-hop" transform="translate(132 190) rotate(6)"/>
+    <use href="#foot-rabbit-hop" transform="translate(272 104) rotate(6)"/>
+  </g>
+</svg>

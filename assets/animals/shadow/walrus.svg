@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: walrus (rozmár), resting up on its front flippers, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Lying on y 358.
+       Telling features (vs seal): a huge heavy body, the head held up on the front flippers, two long tusks hanging down,
+       a broad whiskered snout pad, flippers at the back.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- back flippers -->
+    <path d="M44 336 Q16 316 10 328 Q14 346 34 352 Z"/>
+    <!-- huge heavy body -->
+    <path d="M30 340 Q40 270 120 232 Q200 192 270 188 Q312 190 326 222 Q330 268 318 304 L296 352 L80 354 Q30 352 30 340 Z"/>
+    <!-- front flipper propping it up -->
+    <path d="M292 296 Q320 326 338 352 L286 354 Z"/>
+    <!-- two long tusks hanging down -->
+    <path d="M354 232 Q360 272 354 304 M372 230 Q380 270 376 300" fill="none" stroke-width="10"/>
+    <!-- head and broad whiskered snout pad -->
+    <circle cx="332" cy="190" r="38"/>
+    <ellipse cx="362" cy="216" rx="28" ry="22"/>
+  </g>
+</svg>

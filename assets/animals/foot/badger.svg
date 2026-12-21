@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Badger footprints (borz nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code paw-wide-claws. Telling features: like a small bear's front paw: a broad bean-shaped palm pad
+       WIDER than long, FIVE toes in an almost straight row, and VERY LONG claw marks (longer than the toes; the
+       badger digs with them). Much smaller than the bear: about 74 wide and 98 long with the claws.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-badger-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one front paw (a right paw), toes up, centred on 0 0, drawn at scale 1 (outline 5, claw marks 7) -->
+    <g id="foot-badger-print" stroke="#3b2f2c" stroke-linecap="round" stroke-linejoin="round">
+      <g fill="#8f6947" stroke-width="5">
+        <path d="M-31 6 Q-28 -4 -14 -3 Q0 -1 14 -3 Q28 -4 31 6 Q35 20 24 27 Q12 32 0 29 Q-12 32 -24 27 Q-35 20 -31 6 Z"/>
+        <ellipse cx="-30" cy="-14" rx="6.5" ry="8"/>
+        <ellipse cx="-15" cy="-20" rx="7" ry="9"/>
+        <ellipse cx="0" cy="-22" rx="7" ry="9"/>
+        <ellipse cx="15" cy="-21" rx="7" ry="9"/>
+        <ellipse cx="30" cy="-16" rx="6.5" ry="8.5"/>
+      </g>
+      <!-- very long claw marks -->
+      <path fill="none" stroke-width="7" d="M-32 -28 l-3 -22 M-16 -36 l-1 -27 M0 -38 l0 -28 M16 -37 l1 -27 M32 -31 l3 -22"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-badger-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-badger-print" transform="translate(134 196) rotate(6)"/>
+    <use href="#foot-badger-print" transform="translate(266 118) rotate(6)"/>
+  </g>
+</svg>

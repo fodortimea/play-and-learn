@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: humpback whale (bálna), swimming and spouting, side view facing right. Original art for play-and-learn (A-A1c), drawn directly
+       as a silhouette (not traced). One flat ink fill. Swimming, so it floats: the body sits around the middle
+       (y 146 to 262), the spout above it, the long flipper hanging below.
+       Telling features (vs dolphin and shark): a bulky body with a broad rounded head (no beak) and small knobs on it,
+       a very long pectoral flipper (about a third of the body) with a knobbly front edge, hanging down and back,
+       clear of the belly, a small dorsal hump far back, broad tail flukes on a stout tail stock, a spout.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 -14)">
+      <!-- spout from the blowhole -->
+      <path d="M314 166 Q314 124 288 116 Q274 116 274 130 M314 166 Q314 124 340 116 Q354 116 354 130" fill="none" stroke-width="10"/>
+      <circle cx="274" cy="140" r="7"/><circle cx="354" cy="140" r="7"/>
+      <!-- broad tail flukes on a stout tail stock -->
+      <path d="M102 210 Q78 202 58 196 L56 212 Q80 222 104 234 Z"/>
+      <path d="M60 204 Q42 174 12 168 Q22 194 38 204 Q22 220 14 246 Q44 234 60 212 Z"/>
+      <!-- small dorsal hump far back -->
+      <path d="M150 182 Q162 166 174 166 Q182 170 192 176 Z"/>
+      <!-- very long pectoral flipper hanging down and back, clear of the belly, knobbly front edge -->
+      <path d="M312 250 C300 282 262 316 222 340 Q204 352 214 358 Q230 360 246 346 Q263 342 266 326 Q285 320 290 302 Q310 295 316 276 Q336 268 342 248 Z"/>
+      <!-- bulky body, broad rounded head -->
+      <path d="M96 212 C124 196 150 180 190 172 C250 162 310 160 340 168 C368 176 386 192 388 208 C388 226 372 240 346 248 C300 262 240 272 196 266 C150 260 122 244 96 228 Z"/>
+      <!-- knobs on the head -->
+      <circle cx="348" cy="169" r="5"/><circle cx="364" cy="177" r="5"/><circle cx="378" cy="190" r="5"/>
+    </g>
+  </g>
+</svg>

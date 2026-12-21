@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Hooded crow footprints (dolmanyos varju nyoma): a short walking trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code bird-3toe. Telling features: a perching bird's foot: THREE slim forward toes (middle longest), NO
+       webbing, and a LONG hind toe pointing straight back (about as long as the middle toe), a small claw mark at
+       every tip. Crows WALK, so the prints come one after the other (not side by side). About 52 wide, 112 long.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-crow-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one left foot, toes up, centred on 0 0, drawn at scale 1. Toes: an ink stroke 10 wider than the pressed
+         stroke on top (outline 5). Claw marks 5. -->
+    <g id="foot-crow-print" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 2 L0 -40 M-17 -29 L0 0 L17 -29 M0 0 L0 34" stroke="#3b2f2c" stroke-width="18"/>
+      <path d="M0 2 L0 -40 M-17 -29 L0 0 L17 -29 M0 0 L0 34" stroke="#8f6947" stroke-width="8"/>
+      <path d="M0 -53 L0 -59 M-23.5 -40.3 L-26.5 -45.5 M23.5 -40.3 L26.5 -45.5 M0 47 L0 53" stroke="#3b2f2c" stroke-width="5"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-crow-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right: left foot, then right foot (mirrored) -->
+  <g id="foot-prints">
+    <use href="#foot-crow-print" transform="translate(134 188) rotate(10)"/>
+    <use href="#foot-crow-print" transform="translate(266 110) rotate(2) scale(-1 1)"/>
+  </g>
+</svg>

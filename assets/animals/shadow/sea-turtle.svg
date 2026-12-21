@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: sea turtle (tengeri teknős), swimming, seen from above, facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Swimming, so it floats: centred in the frame (y 58 to 342).
+       Seen from above, because that shows the flippers and the shell together.
+       Telling features: an oval shell, four flippers (the front pair very long, like wings, the back pair small), a
+       round head on a short neck, a tiny tail.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- long front flippers, swept back -->
+    <path d="M240 150 Q270 96 330 70 Q362 62 360 80 Q340 116 274 172 Z"/>
+    <path d="M240 250 Q270 304 330 330 Q362 338 360 320 Q340 284 274 228 Z"/>
+    <!-- small back flippers -->
+    <path d="M112 144 Q82 114 64 116 Q58 132 92 160 Z"/>
+    <path d="M112 256 Q82 286 64 284 Q58 268 92 240 Z"/>
+    <!-- tiny tail -->
+    <path d="M86 200 L64 200" fill="none" stroke-width="12"/>
+    <!-- oval shell -->
+    <ellipse cx="188" cy="200" rx="110" ry="84"/>
+    <!-- short neck, round head -->
+    <ellipse cx="298" cy="200" rx="22" ry="18"/>
+    <ellipse cx="326" cy="200" rx="30" ry="23"/>
+  </g>
+</svg>

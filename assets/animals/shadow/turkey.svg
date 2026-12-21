@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: turkey (pulyka), a tom strutting (its typical show pose), side view facing right. Original art for
+       play-and-learn (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features: big round fan of tail feathers raised behind, puffed round body, drooping wing, small bare head
+       on a thin neck, snood hanging over the beak, wattle, breast beard, sturdy legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail fan with a scalloped rim -->
+    <ellipse cx="150" cy="200" rx="120" ry="110"/>
+    <circle cx="30" cy="200" r="18"/>
+    <circle cx="41" cy="153" r="18"/>
+    <circle cx="73" cy="116" r="18"/>
+    <circle cx="119" cy="94" r="18"/>
+    <circle cx="171" cy="92" r="18"/>
+    <circle cx="219" cy="110" r="18"/>
+    <circle cx="254" cy="145" r="18"/>
+    <!-- legs and toes -->
+    <g fill="none" stroke-width="15">
+      <path d="M222 300 L216 350"/>
+      <path d="M252 300 L258 350"/>
+      <path d="M200 352 L240 352 M242 352 L282 352" stroke-width="10"/>
+    </g>
+    <!-- drooping wing -->
+    <path d="M160 250 Q140 306 160 334 Q190 344 210 318 Q220 290 210 268 Z"/>
+    <!-- puffed body -->
+    <ellipse cx="232" cy="254" rx="84" ry="58"/>
+    <!-- breast beard -->
+    <path d="M300 268 L310 302" fill="none" stroke-width="12"/>
+    <!-- thin S neck, small head -->
+    <path d="M288 232 Q312 210 316 182" fill="none" stroke-width="24"/>
+    <circle cx="320" cy="168" r="18"/>
+    <path d="M334 160 L352 168 L334 176 Z"/>
+    <!-- snood hanging over the beak, wattle under the chin -->
+    <path d="M330 154 Q352 160 354 186" fill="none" stroke-width="12"/>
+    <ellipse cx="320" cy="196" rx="11" ry="15"/>
+  </g>
+</svg>

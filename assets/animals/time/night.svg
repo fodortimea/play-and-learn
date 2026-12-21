@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Time card "night" (ejjel): a calm dark-blue night sky with a sleeping crescent moon, soft round stars and
+       a dark hill strip (same hill as the day card). Ids: time-card (the whole card); time-night-sky (static);
+       time-night-moon (the moon with its face, can bob gently); time-night-stars (slow twinkle, never
+       flashing); time-night-ground (static).
+       Original art for play-and-learn (A-A3). Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card,
+       ink outline 8 / 6 / 5, flat fills with one shade tone, far scenery without outline). No animals, people or text. -->
+  <defs>
+    <clipPath id="time-night-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="time-night-c1"><path d="M202.4 50.3 A70 70 0 1 0 255.6 156.7 A60 60 0 0 1 202.4 50.3 Z"/></clipPath>
+    <clipPath id="time-night-c2"><path d="M-10 238 Q90 208 200 228 Q300 246 410 220 V310 H-10 Z"/></clipPath>
+  </defs>
+  <g id="time-card">
+    <g clip-path="url(#time-night-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <g id="time-night-sky"><path d="M-10 -10 H410 V310 H-10 Z" fill="#2b3a67"/></g>
+      <g id="time-night-stars"><path d="M64.7 56.7 Q70 46 75.3 56.7 Q87.1 58.4 78.6 66.8 Q80.6 78.6 70 73 Q59.4 78.6 61.4 66.8 Q52.9 58.4 64.7 56.7 Z" fill="#ffe08a" stroke="#3b2f2c" stroke-width="5"/><path d="M325.6 39.9 Q330 31 334.4 39.9 Q344.3 41.4 337.1 48.3 Q338.8 58.1 330 53.5 Q321.2 58.1 322.9 48.3 Q315.7 41.4 325.6 39.9 Z" fill="#ffe08a" stroke="#3b2f2c" stroke-width="5"/><path d="M312.4 150.3 Q318 139 323.6 150.3 Q336.1 152.1 327 160.9 Q329.2 173.4 318 167.5 Q306.8 173.4 309 160.9 Q299.9 152.1 312.4 150.3 Z" fill="#ffe08a" stroke="#3b2f2c" stroke-width="5"/><path d="M58.2 174.7 Q62 167 65.8 174.7 Q74.4 176 68.2 182 Q69.6 190.5 62 186.5 Q54.4 190.5 55.8 182 Q49.6 176 58.2 174.7 Z" fill="#ffe08a" stroke="#3b2f2c" stroke-width="5"/><path d="M368.8 99.6 Q372 93 375.2 99.6 Q382.5 100.6 377.2 105.7 Q378.5 112.9 372 109.5 Q365.5 112.9 366.8 105.7 Q361.5 100.6 368.8 99.6 Z" fill="#ffe08a" stroke="#3b2f2c" stroke-width="5"/><path d="M247.1 206 Q250 200 252.9 206 Q259.5 206.9 254.8 211.5 Q255.9 218.1 250 215 Q244.1 218.1 245.2 211.5 Q240.5 206.9 247.1 206 Z" fill="#ffe08a" stroke="#3b2f2c" stroke-width="5"/><circle cx="130" cy="30" r="3" fill="#fff7ea"/><circle cx="250" cy="30" r="3" fill="#fff7ea"/><circle cx="30" cy="120" r="3" fill="#fff7ea"/><circle cx="110" cy="210" r="3" fill="#fff7ea"/><circle cx="380" cy="196" r="3" fill="#fff7ea"/><circle cx="290" cy="100" r="3" fill="#fff7ea"/><circle cx="160" cy="200" r="3" fill="#fff7ea"/></g>
+      <g id="time-night-moon"><g clip-path="url(#time-night-c1)"><path d="M202.4 50.3 A70 70 0 1 0 255.6 156.7 A60 60 0 0 1 202.4 50.3 Z" fill="#f2cf72"/><path d="M202.4 50.3 A70 70 0 1 0 255.6 156.7 A60 60 0 0 1 202.4 50.3 Z" transform="translate(-8 -8)" fill="#ffe08a"/></g><path d="M202.4 50.3 A70 70 0 1 0 255.6 156.7 A60 60 0 0 1 202.4 50.3 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/><path d="M146 116 Q154 124 162 116" fill="none" stroke="#3b2f2c" stroke-width="6"/><path d="M152 146 Q162 154 172 144" fill="none" stroke="#3b2f2c" stroke-width="6"/><ellipse cx="146" cy="136" rx="8" ry="5" fill="#ffb3c0"/></g>
+      <g id="time-night-ground"><g clip-path="url(#time-night-c2)"><path d="M-10 238 Q90 208 200 228 Q300 246 410 220 V310 H-10 Z" fill="#2b435a"/><path d="M-10 238 Q90 208 200 228 Q300 246 410 220 V310 H-10 Z" transform="translate(-12 -10)" fill="#34506a"/></g><path d="M-10 238 Q90 208 200 228 Q300 246 410 220 V310 H-10 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/><path d="M108 276 q-2 -14 -10 -20 M114 276 q4 -14 12 -18" fill="none" stroke="#2b435a" stroke-width="6"/><path d="M200 256 q-2 -14 -10 -20 M206 256 q4 -14 12 -18" fill="none" stroke="#2b435a" stroke-width="6"/><path d="M296 286 q-2 -14 -10 -20 M302 286 q4 -14 12 -18" fill="none" stroke="#2b435a" stroke-width="6"/><path d="M370 250 q-2 -14 -10 -20 M376 250 q4 -14 12 -18" fill="none" stroke="#2b435a" stroke-width="6"/></g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

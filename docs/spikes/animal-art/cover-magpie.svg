@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Magpie feathers (szarka tolla) seen through the detective's magnifying glass. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md. Two whole feathers: a wing feather (black outer half, white inner half,
+       black tip) and a long tail feather (black with a blue-green sheen). Outside the glass is transparent.
+       Ids: cover-handle, cover-glass (rim, lens edge, glint: identical in every cover file), cover-detail (inside the lens). -->
+  <defs>
+    <clipPath id="cover-magpie-lens-clip"><circle cx="170" cy="134" r="100"/></clipPath>
+    <!-- a feather pointing up, quill at the bottom, centred on 0 0 -->
+    <clipPath id="cover-magpie-left-clip"><path d="M-40 -120 H-4 Q-12 -20 -10 80 H-40 Z"/></clipPath>
+    <clipPath id="cover-magpie-tip-clip"><path d="M-40 -120 H40 V-66 Q0 -50 -40 -66 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-linecap="round" stroke-linejoin="round">
+    <!-- handle (behind the rim) -->
+    <g id="cover-handle">
+      <path d="M252 216 L330 276" fill="none" stroke-width="36"/>
+      <path d="M252 216 L330 276" fill="none" stroke="#d49660" stroke-width="20"/>
+    </g>
+    <!-- rim -->
+    <circle cx="170" cy="134" r="118" fill="#ffc83a" stroke-width="8"/>
+
+    <g id="cover-detail" clip-path="url(#cover-magpie-lens-clip)" stroke-width="6">
+      <rect x="60" y="24" width="220" height="220" fill="#dff1ff" stroke="none"/>
+
+      <!-- long tail feather: black with a blue-green sheen -->
+      <g transform="translate(138 144) rotate(-24)">
+        <path d="M0 62 Q-20 44 -21 -10 Q-20 -76 0 -100 Q20 -76 21 -10 Q20 44 0 62 Z" fill="#2d3440"/>
+        <path d="M-6 30 Q-15 -10 -12 -56 Q-6 -80 0 -88 L0 30 Z" fill="#2c8c8a" stroke="none"/>
+        <path d="M6 10 Q13 -20 10 -54" fill="none" stroke="#3e7bfa" stroke-width="7"/>
+        <path d="M0 62 Q-20 44 -21 -10 Q-20 -76 0 -100 Q20 -76 21 -10 Q20 44 0 62 Z" fill="none"/>
+        <path d="M0 88 L0 -90" fill="none" stroke-width="5"/>
+        <path d="M-20 0 l9 6" fill="none" stroke-width="5"/>
+      </g>
+
+      <!-- wing feather: black outer half, white inner half with a black tip -->
+      <g transform="translate(200 146) rotate(20)">
+        <path d="M0 56 Q-25 40 -25 -10 Q-23 -64 0 -88 Q23 -64 25 -10 Q25 40 0 56 Z" fill="#ffffff"/>
+        <g clip-path="url(#cover-magpie-left-clip)" stroke="none">
+          <path d="M0 56 Q-25 40 -25 -10 Q-23 -64 0 -88 Q23 -64 25 -10 Q25 40 0 56 Z" fill="#2d3440"/>
+          <path d="M-14 30 Q-22 0 -18 -40 L-13 -40 Q-16 0 -10 30 Z" fill="#2c8c8a"/>
+        </g>
+        <g clip-path="url(#cover-magpie-tip-clip)" stroke="none">
+          <path d="M0 56 Q-25 40 -25 -10 Q-23 -64 0 -88 Q23 -64 25 -10 Q25 40 0 56 Z" fill="#2d3440"/>
+        </g>
+        <path d="M0 56 Q-25 40 -25 -10 Q-23 -64 0 -88 Q23 -64 25 -10 Q25 40 0 56 Z" fill="none"/>
+        <path d="M0 84 Q-10 0 -4 -80" fill="none" stroke="#5b6472" stroke-width="5"/>
+        <path d="M0 84 L-2 58" fill="none" stroke-width="5"/>
+        <path d="M24 6 l-9 5" fill="none" stroke-width="5"/>
+      </g>
+    </g>
+
+    <!-- lens edge and glint -->
+    <g id="cover-glass">
+      <circle cx="170" cy="134" r="100" fill="none" stroke-width="6"/>
+      <path d="M92 108 Q102 70 140 52" fill="none" stroke="#ffffff" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

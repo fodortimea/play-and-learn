@@ -9,6 +9,7 @@
    gameScreen({ game, onHome, onHear }) -> { el, stage, setDots(total, done) }
    celebrationScreen({ onHome })
    goHomeOverlay({ onKeep, onStop, onDismiss })
+   saveRing()                           -> { el, set({mode, fraction}, elapsedMs) } progress ring for the parent
    soundIcon(on)                        -> icon element for the sound button
 */
 import { h, icon, starsRow } from './ui.js';
@@ -28,6 +29,38 @@ function iconFor(game) {
 
 function backButton(onBack) {
   return h('button', { class: 'btn btn--icon screen__corner screen__corner--left', dataset: nav(), onclick: onBack }, icon('back'));
+}
+
+/* A small calm ring in the bottom-left corner while the game saves itself for offline use (js/core/update.js).
+   Decoration for the parent: no text, not focusable, never in the way. pathLength=100 so the arc is a percentage. */
+const SVG_NS = 'http://www.w3.org/2000/svg';
+export const RING_HOLD_MS = 1200;   // the tick stays this long, then fades (css .save-ring.is-done: 2.5 and 2 x --dur-slow)
+export const RING_FADE_MS = 960;
+
+function svgEl(name, attrs) {
+  const e = document.createElementNS(SVG_NS, name);
+  Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
+  return e;
+}
+
+export function saveRing() {
+  const arc = svgEl('circle', { class: 'save-ring__arc', cx: 20, cy: 20, r: 15, pathLength: 100, 'stroke-dasharray': '0 100' });
+  const tick = svgEl('path', { class: 'save-ring__tick', d: 'M12.5 20.5l5.5 5.5 10-11.5', pathLength: 100 });
+  const svg = svgEl('svg', { viewBox: '0 0 40 40', focusable: 'false' });
+  svg.append(svgEl('circle', { class: 'save-ring__track', cx: 20, cy: 20, r: 15 }), arc, tick);
+  const el = h('div', { class: 'save-ring', 'aria-hidden': 'true' });
+  el.append(svg);
+  return {
+    el,
+    set(state, elapsedMs = 0) {
+      if (state.mode === 'hidden') { el.hidden = true; return; }
+      el.hidden = false;
+      arc.setAttribute('stroke-dasharray', `${(state.fraction * 100).toFixed(1)} 100`);
+      el.classList.toggle('is-done', state.mode === 'done');
+      // a ring built mid-fade (screen switch) continues the fade instead of restarting it
+      el.style.setProperty('--ring-elapsed', `${-Math.max(0, elapsedMs)}ms`);
+    },
+  };
 }
 
 export function startScreen({ onPlay }) {

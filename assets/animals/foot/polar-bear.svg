@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Polar bear footprints (jegesmedve nyoma): a short trail in snow. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 card of foot-wolf.svg in the snow palette of foot-lynx.svg).
+       Foot code paw-wide-claws. Telling features: the bear print (a paw wider than long, a broad palm pad, FIVE toes
+       in an almost straight row, claw marks in front of the toes) but HUGE, and the sole is HAIRY: the pads are
+       small and set apart, with a soft furry blur all round them; the claws are shorter than the brown bear's.
+       The biggest paw of the game: about 128 wide and 132 long.
+       Ids: foot-ground (the snow card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-polar-bear-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one front paw (a right paw: inner toe on the left), toes up, centred on 0 0, drawn at scale 1:
+         a soft fur halo (drift colour, no outline, like far scenery), fur brush marks 5, pads outline 5,
+         claw marks 7 -->
+    <g id="foot-polar-bear-print" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="#dff1ff" d="M-60 6 Q-66 -26 -52 -40 Q-30 -56 0 -56 Q30 -56 52 -40 Q66 -26 60 6 Q56 40 30 52 Q0 62 -30 52 Q-56 40 -60 6 Z"/>
+      <path fill="none" stroke="#b4cde4" stroke-width="5" d="M-64 -6 l-7 -2 M-62 12 l-7 1 M-56 30 l-6 4 M64 -6 l7 -2 M62 12 l7 1 M56 30 l6 4 M-20 58 l-2 6 M0 60 l0 7 M20 58 l2 6 M-36 -50 l-4 -5 M36 -50 l4 -5"/>
+      <g fill="#b4cde4" stroke="#3b2f2c" stroke-width="5">
+        <path d="M-36 8 Q-32 0 -16 2 Q0 4 16 2 Q32 0 36 8 Q40 22 30 30 Q15 37 0 34 Q-15 37 -30 30 Q-40 22 -36 8 Z"/>
+        <ellipse cx="-46" cy="-16" rx="7" ry="8.5"/>
+        <ellipse cx="-24" cy="-26" rx="8" ry="9.5"/>
+        <ellipse cx="0" cy="-30" rx="8.5" ry="10"/>
+        <ellipse cx="24" cy="-27" rx="8.5" ry="10"/>
+        <ellipse cx="46" cy="-18" rx="8" ry="9.5"/>
+      </g>
+      <!-- short claw marks in front of the toes -->
+      <path fill="none" stroke="#3b2f2c" stroke-width="7" d="M-48 -31 l-2 -9 M-25 -43 l-1 -10 M0 -47 l0 -11 M25 -44 l1 -10 M48 -34 l2 -9"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#f3f8fd"/>
+    <g clip-path="url(#foot-polar-bear-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#dff1ff"/>
+      <g fill="#b4cde4">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-polar-bear-print" transform="translate(134 186) rotate(6)"/>
+    <use href="#foot-polar-bear-print" transform="translate(266 112) rotate(6)"/>
+  </g>
+</svg>

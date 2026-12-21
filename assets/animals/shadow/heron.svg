@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: grey heron (szürke gém), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn
+       directly as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs stork): neck bent in an S with the head drawn back, long slim dagger bill, a thin crest plume
+       trailing from the back of the head, hanging breast plumes, slimmer body held more upright, very long legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- very long legs, long toes -->
+    <g fill="none" stroke-width="12">
+      <path d="M196 236 L192 292 L196 350"/>
+      <path d="M222 236 L230 292 L226 350"/>
+      <path d="M172 352 L220 352 M204 352 L252 352" stroke-width="10"/>
+    </g>
+    <!-- slimmer body, held a little upright, tail down -->
+    <path d="M144 166 Q190 140 238 160 Q266 182 254 216 Q236 246 196 244 L132 236 Q102 228 108 204 Q116 182 144 166 Z"/>
+    <path d="M132 214 L88 248 Q90 258 102 256 L150 234 Z"/>
+    <!-- neck in an S, head drawn back -->
+    <path d="M240 176 Q286 150 260 116 Q236 88 268 70" fill="none" stroke-width="24"/>
+    <!-- hanging breast plumes -->
+    <path d="M262 160 Q276 196 256 222" fill="none" stroke-width="12"/>
+    <!-- head, long slim dagger bill, crest plume -->
+    <ellipse cx="280" cy="66" rx="22" ry="16"/>
+    <path d="M296 58 L374 70 L296 78 Z"/>
+    <path d="M266 60 L222 52" fill="none" stroke-width="10"/>
+  </g>
+</svg>

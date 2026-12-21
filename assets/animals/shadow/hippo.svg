@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: hippopotamus (víziló), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features: a huge barrel body on very short thick legs, a massive head with a broad square muzzle, tiny
+       ears, eyes and nostrils as bumps on top of the head, a short flat tail.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- very short thick legs -->
+    <path d="M104 284 Q98 320 104 352 L140 352 Q138 320 146 288 Z"/>
+    <path d="M148 288 Q144 322 150 352 L186 352 Q182 322 192 290 Z"/>
+    <path d="M218 288 Q214 322 220 352 L254 352 Q252 322 260 290 Z"/>
+    <path d="M262 288 Q260 322 266 352 L302 352 Q298 322 304 284 Z"/>
+    <!-- short flat tail -->
+    <path d="M82 222 L64 236" fill="none" stroke-width="11"/>
+    <!-- huge barrel body -->
+    <path d="M76 250 Q76 190 140 178 Q210 166 262 180 Q296 190 306 220 Q310 270 290 300 L120 306 Q78 296 76 250 Z"/>
+    <!-- massive head with a broad square muzzle -->
+    <path d="M270 186 Q310 178 332 196 L370 204 Q392 212 390 246 Q388 282 362 290 L322 290 Q296 298 280 282 Z"/>
+    <!-- tiny ear, eye bump, nostril bump -->
+    <ellipse cx="304" cy="180" rx="7" ry="11"/>
+    <circle cx="330" cy="190" r="11"/>
+    <circle cx="374" cy="204" r="8"/>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Bear footprints (medve nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code paw-wide-claws. Telling features: a front paw much WIDER than long, a broad bar-shaped palm pad,
+       FIVE toes in an almost straight row (the inner toe smallest), and LONG claw marks well in front of every toe
+       (bears cannot pull their claws in). Big: about 112 wide and 116 long with the claws.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-bear-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one front paw (a right paw: inner toe on the left), toes up, centred on 0 0, drawn at scale 1
+         (outline 5, claw marks 7) -->
+    <g id="foot-bear-print" stroke="#3b2f2c" stroke-linecap="round" stroke-linejoin="round">
+      <g fill="#8f6947" stroke-width="5">
+        <path d="M-46 4 Q-42 -8 -22 -7 Q0 -4 22 -7 Q42 -8 46 4 Q52 22 40 32 Q20 42 0 38 Q-20 42 -40 32 Q-52 22 -46 4 Z"/>
+        <ellipse cx="-44" cy="-22" rx="8.5" ry="10.5"/>
+        <ellipse cx="-22" cy="-30" rx="10" ry="12.5"/>
+        <ellipse cx="0" cy="-33" rx="10.5" ry="13"/>
+        <ellipse cx="22" cy="-31" rx="10.5" ry="13"/>
+        <ellipse cx="44" cy="-24" rx="10" ry="12"/>
+      </g>
+      <!-- long claw marks, a gap in front of each toe -->
+      <path d="M-46 -40 l-3 -14 M-23 -50 l-1 -17 M0 -53 l0 -18 M23 -51 l1 -17 M46 -43 l3 -15" fill="none" stroke-width="7"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-bear-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-bear-print" transform="translate(134 192) rotate(6)"/>
+    <use href="#foot-bear-print" transform="translate(266 114) rotate(6)"/>
+  </g>
+</svg>

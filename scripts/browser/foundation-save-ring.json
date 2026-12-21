@@ -1,0 +1,31 @@
+{
+ "name": "foundation-save-ring",
+ "path": "play-and-learn/index.html",
+ "steps": [
+  { "waitFor": ".screen--start .save-ring", "timeout": 8000 },
+  { "wait": 1500 },
+  { "eval": "(() => { const r = document.querySelector('.save-ring'); return [r.getAttribute('aria-hidden'), r.querySelectorAll('[tabindex],button,a').length, getComputedStyle(r).pointerEvents, r.classList.contains('is-done')]; })()", "equals": ["true", 0, "none", false] },
+  { "eval": "parseFloat(document.querySelector('.save-ring__arc').getAttribute('stroke-dasharray')) > 0", "equals": true },
+  { "expectFocused": ".btn--play" },
+  { "shot": "start-saving" },
+  { "eval": "window.__f1 = parseFloat(document.querySelector('.save-ring__arc').getAttribute('stroke-dasharray')); true", "equals": true },
+  { "key": "Enter" },
+  { "waitFor": ".screen--home" },
+  { "waitFor": ".screen--home .save-ring", "timeout": 3000 },
+  { "eval": "parseFloat(document.querySelector('.save-ring__arc').getAttribute('stroke-dasharray')) >= window.__f1", "equals": true },
+  { "eval": "document.activeElement && !document.activeElement.closest('.save-ring')", "equals": true },
+  { "shot": "home-saving" },
+  { "waitFor": ".save-ring.is-done", "timeout": 120000 },
+  { "wait": 700 },
+  { "shot": "home-tick" },
+  { "wait": 3500 },
+  { "eval": "document.querySelector('.save-ring') === null", "equals": true },
+  { "eval": "caches.keys().then(k => k.length)", "equals": 1 },
+  { "reload": true },
+  { "waitFor": ".screen--start" },
+  { "wait": 2500 },
+  { "eval": "document.querySelector('.save-ring') === null", "equals": true },
+  { "shot": "start-saved" }
+ ],
+ "note": "Needs a slow server under a play-and-learn/ prefix (assets delayed ~40 ms each, e.g. a small node server) passed with --url, and ONE size per run (--sizes tv, then tablet, then desktop, each with a fresh server): the sizes share one browser profile, so after the first size everything is already saved and the ring never appears. On a plain fast server the precache finishes inside the 1.5 s window and step 3 fails."
+}

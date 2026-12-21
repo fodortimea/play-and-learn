@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: bat (denevér), flying with the wings spread, seen from the front. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Flying, so it floats: centred in the frame (y 112 to 266), not
+       standing on the baseline. Chosen over hanging upside down because the spread wings read better.
+       Telling features: two wide wings of skin with a scalloped back edge between the finger tips, a small furry body,
+       big pointed ears, small feet.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- wings: right and left, scalloped between the fingers -->
+    <path d="M212 186 Q258 140 300 128 Q342 136 388 168 Q372 198 352 238 Q330 224 302 262 Q282 238 254 252 Q238 236 216 236 Z"/>
+    <path d="M188 186 Q142 140 100 128 Q58 136 12 168 Q28 198 48 238 Q70 224 98 262 Q118 238 146 252 Q162 236 184 236 Z"/>
+    <!-- small furry body and feet -->
+    <ellipse cx="200" cy="210" rx="24" ry="42"/>
+    <path d="M190 248 L186 262 M210 248 L214 262" fill="none" stroke-width="9"/>
+    <!-- big pointed ears -->
+    <path d="M184 154 L176 116 L200 142 Z M216 154 L224 116 L200 142 Z"/>
+    <!-- head -->
+    <circle cx="200" cy="162" r="22"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: lion (oroszlán), a male standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs tiger, lynx, cat): a big round shaggy mane around the head and down the chest, strong body on
+       thick legs, a long tail hanging in a curve with a dark tuft at the end, broad muzzle.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: strong; hocks back, wrists in front, big round paws -->
+    <path d="M 164.1 206 Q 175.1 241.1 158.7 266.9 L 139.2 304.3 L 137.5 338.5 Q 147.7 338.5 150.6 348.2 Q 151.8 354 142.5 354 L 121.8 354 Q 117.2 354 119.8 346.2 L 123.9 311.3 Q 120.3 304.3 116.7 297.3 Q 111.6 250.4 109.4 206 Z"/>
+    <path d="M 189.9 206 Q 207.2 241.1 195.3 266.9 L 182.3 304.3 L 185.4 338.5 Q 195.8 338.5 200.4 348.2 Q 202.9 354 193.5 354 L 172.9 354 Q 168.3 354 169.3 346.2 L 168 311.3 Q 163.3 304.3 158.7 297.3 Q 145.2 250.4 135.2 206 Z"/>
+    <path d="M 260.4 228 Q 260.8 268 251 302.2 L 246.9 334.1 Q 248.1 341.3 253.3 344.1 Q 259.9 348.6 255.1 354 L 230.6 354 Q 226.3 354 228.6 345 L 233 331.9 L 234.3 302.2 Q 235.1 256.5 227.4 228 Z"/>
+    <path d="M 293.7 228 Q 299.8 268 294.9 302.2 L 295.3 334.1 Q 297.6 341.3 303.1 344.1 Q 310.6 348.6 306.7 354 L 282.2 354 Q 277.8 354 278.7 345 L 280.9 331.9 L 278.2 302.2 Q 272.4 256.5 260.7 228 Z"/>
+    <!-- /legs -->
+    <!-- long tail hanging in a curve, tuft at the end -->
+    <path d="M114 196 Q74 216 72 274 Q72 306 86 318" fill="none" stroke-width="13"/>
+    <ellipse cx="90" cy="324" rx="12" ry="16" transform="rotate(-20 90 324)"/>
+    <!-- strong body -->
+    <path d="M114 196 Q130 172 200 174 L262 174 Q296 178 304 208 Q306 244 284 260 Q240 270 190 266 L136 262 Q108 254 104 226 Q104 204 114 196 Z"/>
+    <!-- big shaggy mane, round, down the chest -->
+    <ellipse cx="300" cy="180" rx="54" ry="62"/>
+    <path d="M250 170 Q246 236 276 268 L314 248 L330 190 Z"/>
+    <circle cx="258" cy="148" r="18"/><circle cx="270" cy="124" r="18"/><circle cx="294" cy="112" r="18"/>
+    <circle cx="322" cy="116" r="17"/><circle cx="250" cy="182" r="18"/><circle cx="256" cy="216" r="18"/>
+    <circle cx="270" cy="246" r="17"/><circle cx="296" cy="252" r="16"/><circle cx="322" cy="236" r="15"/>
+    <!-- broad muzzle out of the mane, nose -->
+    <path d="M330 158 L366 168 Q384 176 380 194 L368 206 L332 210 Z"/>
+    <ellipse cx="378" cy="176" rx="8" ry="7"/>
+  </g>
+</svg>

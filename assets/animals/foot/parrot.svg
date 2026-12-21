@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Parrot footprints (papagaj nyoma): a short waddling trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg; the X drawing of cuckoo.svg).
+       Foot code bird-zygo. Telling features: TWO toes forward and TWO toes back, so the print is an X (not an arrow
+       with three toes in front); the toes are THICK and padded (a parrot climbs and holds food with its feet),
+       with a curved claw mark at every tip; the feet turn in as it waddles. Bigger and stouter than the cuckoo's:
+       about 58 wide and 118 long.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-parrot-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one foot, toes up, centred on 0 0, drawn at scale 1. Toes: an ink stroke 22 under a pressed stroke 12
+         (outline 5). Claw marks 7. -->
+    <g id="foot-parrot-print" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-12 -35 L0 0 L12 -35 M-13 31 L0 0 L16 34" stroke="#3b2f2c" stroke-width="22"/>
+      <path d="M-12 -35 L0 0 L12 -35 M-13 31 L0 0 L16 34" stroke="#8f6947" stroke-width="12"/>
+      <path d="M-16.5 -48 Q-19 -53 -17 -57 M16.5 -48 Q19 -53 17 -57 M-18.4 44 Q-21 49 -19 53 M22 46.7 Q25 52 23 56" stroke="#3b2f2c" stroke-width="7"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-parrot-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, waddling up and to the right, feet turned in -->
+  <g id="foot-prints">
+    <use href="#foot-parrot-print" transform="translate(134 188) rotate(16)"/>
+    <use href="#foot-parrot-print" transform="translate(266 110) rotate(-6) scale(-1 1)"/>
+  </g>
+</svg>

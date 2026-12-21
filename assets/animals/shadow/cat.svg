@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: cat (macska), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs dog and rabbit): small upright
+       pointed ears, round head with a very short muzzle, slim body, slender legs on small round paws, a long tail raised
+       in a question-mark curve.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: slender; hocks back, wrists in front, small round paws -->
+    <path d="M151.5 228 Q159.7 257.1 147.5 278.4 L133 309.4 L131.5 338.5 Q139.7 338.5 142 348.2 Q143 354 135.5 354 L119 354 Q115.3 354 117.4 346.2 L121.3 315.2 Q118.8 309.4 116.3 303.6 Q112.6 264.8 111 228 Z"/>
+    <path d="M175.5 228 Q188.3 257.1 179.5 278.4 L170 309.4 L173 338.5 Q181.3 338.5 185 348.2 Q187 354 179.5 354 L163 354 Q159.3 354 160.1 346.2 L159.2 315.2 Q155.7 309.4 152.3 303.6 Q142.4 264.8 135 228 Z"/>
+    <path d="M257.8 250 Q258.1 281.7 250.9 308.8 L248 334.1 Q249 341.3 253.1 344.1 Q258.4 348.6 254.6 354 L235 354 Q231.5 354 233.4 345 L237 332.3 L238.3 308.8 Q239 272.6 233.3 250 Z"/>
+    <path d="M289.8 250 Q294.3 281.7 290.8 308.8 L291.4 334.1 Q293.3 341.3 297.7 344.1 Q303.7 348.6 300.6 354 L281 354 Q277.5 354 278.2 345 L280 332.3 L278.2 308.8 Q274 272.6 265.3 250 Z"/>
+    <!-- /legs -->
+    <!-- long tail raised in a question-mark curve -->
+    <path d="M116 226 Q72 206 70 150 Q70 104 102 96" fill="none" stroke-width="19"/>
+    <!-- slim body, a little higher at the hips -->
+    <path d="M120 212 Q160 196 220 204 L268 204 Q298 206 302 232 Q302 262 276 272 Q230 280 180 278 L136 274 Q110 268 108 242 Q108 220 120 212 Z"/>
+    <!-- neck -->
+    <path d="M258 210 Q286 186 300 170 L334 196 Q322 232 296 252 Z"/>
+    <!-- upright pointed ears -->
+    <path d="M288 170 Q290 136 300 110 Q320 124 334 150 Z"/>
+    <path d="M322 150 Q334 126 348 112 Q358 136 358 164 Z"/>
+    <!-- round head, short muzzle -->
+    <circle cx="320" cy="182" r="40"/>
+    <ellipse cx="352" cy="196" rx="18" ry="14"/>
+  </g>
+</svg>

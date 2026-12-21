@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- An egg on the father penguin's feet (tojas a lab fejen): penguin. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       Close up on ice: two dark webbed penguin feet, a big cream egg resting on them, the white belly fold hanging over the top of the egg with a dark shadow gap, black feather sides. No whole penguin, no head.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-egg-feet-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-egg-feet-c1"><path d="M40 -10 L360 -10 L360 170 Q352 206 326 200 Q316 150 298 124 L102 124 Q84 150 74 200 Q48 206 40 170 Z"/></clipPath>
+    <clipPath id="home-egg-feet-c2"><path d="M80 272 Q72 292 96 292 Q112 294 122 284 Q140 298 158 284 Q168 294 184 292 Q208 292 200 272 Q188 236 140 234 Q92 236 80 272 Z"/></clipPath>
+    <clipPath id="home-egg-feet-c3"><path d="M200 272 Q192 292 216 292 Q232 294 242 284 Q260 298 278 284 Q288 294 304 292 Q328 292 320 272 Q308 236 260 234 Q212 236 200 272 Z"/></clipPath>
+    <clipPath id="home-egg-feet-egg4"><path d="M130 196 Q130 132 200 128 Q270 132 270 196 Q268 254 200 256 Q132 254 130 196 Z"/></clipPath>
+    <clipPath id="home-egg-feet-c5"><path d="M64 -10 L336 -10 Q352 50 336 96 Q330 130 290 138 Q250 152 200 152 Q150 152 110 138 Q70 130 64 96 Q48 50 64 -10 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-egg-feet-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 230 L0 170 L40 150 L80 176 L80 230 Z" fill="#b4cde4"/>
+      <path d="M320 230 L320 160 L366 140 L400 164 L400 230 Z" fill="#b4cde4"/>
+      <path d="M0 226 Q200 214 400 228 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 226 Q200 214 400 228" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M20 256 l30 10 l20 -6 M340 252 l24 12 l26 -4 M190 296 l14 -10" fill="none" stroke="#b4cde4" stroke-width="5"/>
+      <path d="M40 240 l20 -4 M350 240 l16 -3" fill="none" stroke="#ffffff" stroke-width="6"/>
+      <g clip-path="url(#home-egg-feet-c1)"><path d="M40 -10 L360 -10 L360 170 Q352 206 326 200 Q316 150 298 124 L102 124 Q84 150 74 200 Q48 206 40 170 Z" fill="#232a33"/><path d="M40 -10 L360 -10 L360 170 Q352 206 326 200 Q316 150 298 124 L102 124 Q84 150 74 200 Q48 206 40 170 Z" transform="translate(10 0)" fill="#2d3440"/></g><path d="M40 -10 L360 -10 L360 170 Q352 206 326 200 Q316 150 298 124 L102 124 Q84 150 74 200 Q48 206 40 170 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-egg-feet-c2)"><path d="M80 272 Q72 292 96 292 Q112 294 122 284 Q140 298 158 284 Q168 294 184 292 Q208 292 200 272 Q188 236 140 234 Q92 236 80 272 Z" fill="#5b5550"/><path d="M80 272 Q72 292 96 292 Q112 294 122 284 Q140 298 158 284 Q168 294 184 292 Q208 292 200 272 Q188 236 140 234 Q92 236 80 272 Z" transform="translate(6 6)" fill="#77716c"/></g><path d="M80 272 Q72 292 96 292 Q112 294 122 284 Q140 298 158 284 Q168 294 184 292 Q208 292 200 272 Q188 236 140 234 Q92 236 80 272 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M122 282 L128 260 M158 282 L152 260" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <g clip-path="url(#home-egg-feet-c3)"><path d="M200 272 Q192 292 216 292 Q232 294 242 284 Q260 298 278 284 Q288 294 304 292 Q328 292 320 272 Q308 236 260 234 Q212 236 200 272 Z" fill="#5b5550"/><path d="M200 272 Q192 292 216 292 Q232 294 242 284 Q260 298 278 284 Q288 294 304 292 Q328 292 320 272 Q308 236 260 234 Q212 236 200 272 Z" transform="translate(6 6)" fill="#77716c"/></g><path d="M200 272 Q192 292 216 292 Q232 294 242 284 Q260 298 278 284 Q288 294 304 292 Q328 292 320 272 Q308 236 260 234 Q212 236 200 272 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M242 282 L248 260 M278 282 L272 260" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <g clip-path="url(#home-egg-feet-egg4)"><path d="M130 196 Q130 132 200 128 Q270 132 270 196 Q268 254 200 256 Q132 254 130 196 Z" fill="#ebd8b7"/><path d="M130 196 Q130 132 200 128 Q270 132 270 196 Q268 254 200 256 Q132 254 130 196 Z" transform="translate(-10 -10)" fill="#ffe6bf"/><path d="M60 -10 L340 -10 L340 112 Q330 150 290 156 Q250 172 200 172 Q150 172 110 156 Q70 150 60 112 Z" fill="#2d3440" opacity="0.55"/></g>
+      <path d="M130 196 Q130 132 200 128 Q270 132 270 196 Q268 254 200 256 Q132 254 130 196 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M158 206 a8 16 0 1 0 16 0 a8 16 0 1 0 -16 0 Z" fill="#ffffff"/>
+      <g clip-path="url(#home-egg-feet-c5)"><path d="M64 -10 L336 -10 Q352 50 336 96 Q330 130 290 138 Q250 152 200 152 Q150 152 110 138 Q70 130 64 96 Q48 50 64 -10 Z" fill="#b4cde4"/><path d="M64 -10 L336 -10 Q352 50 336 96 Q330 130 290 138 Q250 152 200 152 Q150 152 110 138 Q70 130 64 96 Q48 50 64 -10 Z" transform="translate(0 -12)" fill="#fffaf0"/></g><path d="M64 -10 L336 -10 Q352 50 336 96 Q330 130 290 138 Q250 152 200 152 Q150 152 110 138 Q70 130 64 96 Q48 50 64 -10 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M120 40 l12 8 l12 -8 M250 30 l12 8 l12 -8 M180 80 l12 8 l12 -8" fill="none" stroke="#b4cde4" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

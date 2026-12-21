@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: great spotted woodpecker (harkály), clinging upright to a tree trunk (its typical pose), facing right
+       towards the trunk. Original art for play-and-learn (A-A1a), drawn directly as a silhouette (not traced). One flat ink
+       fill. Trunk on y 358. Telling features: upright clinging pose, stiff tail pressed against the trunk as a prop,
+       feet gripping the bark, strong straight chisel bill, rounded head. A clear gap separates the bird from the trunk
+       so the bird shape stays readable.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- short trunk section with a broken-off branch stub -->
+    <path d="M320 54 Q340 44 360 54 L364 354 L316 354 Z"/>
+    <path d="M362 128 L386 110" fill="none" stroke-width="18"/>
+    <!-- stiff tail propped against the trunk -->
+    <path d="M232 266 L300 340 L316 330 L270 254 Z"/>
+    <!-- feet gripping the bark -->
+    <path d="M276 214 L314 208 M278 252 L314 252" fill="none" stroke-width="11"/>
+    <!-- upright body -->
+    <ellipse cx="252" cy="206" rx="40" ry="74" transform="rotate(-12 252 206)"/>
+    <!-- rounded head, strong straight chisel bill -->
+    <circle cx="236" cy="122" r="32"/>
+    <path d="M262 108 L302 96 L264 128 Z"/>
+  </g>
+</svg>

@@ -102,3 +102,40 @@ test('sw.js: skips waiting only on request or for pages that cannot ask; never c
   assert.ok(!/clients\.claim\(/.test(src), 'no clients.claim');
   assert.equal((src.match(/self\.skipWaiting\(\)/g) || []).length, 2, 'skipWaiting only in the message handler and the old-page path');
 });
+
+test('update.js ringState: hidden unless a worker was installing; progress fraction; done; failed hides', async () => {
+  const { ringState } = await import('../js/core/update.js');
+  const base = { hasWorkerInstalling: true, done: 0, total: 0, finished: false, failed: false };
+  assert.deepEqual(ringState({ ...base, hasWorkerInstalling: false, done: 5, total: 10 }), { mode: 'hidden', fraction: 0 });
+  assert.deepEqual(ringState({ ...base, hasWorkerInstalling: false, finished: true }), { mode: 'hidden', fraction: 0 }, 'already saved: never shows');
+  assert.deepEqual(ringState({ ...base, done: 5, total: 10 }), { mode: 'progress', fraction: 0.5 });
+  assert.deepEqual(ringState({ ...base, done: 10, total: 10 }), { mode: 'done', fraction: 1 });
+  assert.deepEqual(ringState({ ...base, finished: true, done: 3, total: 10 }), { mode: 'done', fraction: 1 });
+  assert.deepEqual(ringState({ ...base, done: 5, total: 10, failed: true }), { mode: 'hidden', fraction: 0 });
+});
+
+test('update.js ringState: total 0 and out-of-range counts are safe', async () => {
+  const { ringState } = await import('../js/core/update.js');
+  const base = { hasWorkerInstalling: true, finished: false, failed: false };
+  assert.deepEqual(ringState({ ...base, done: 0, total: 0 }), { mode: 'progress', fraction: 0 }, 'not started: empty ring, no division by zero');
+  assert.deepEqual(ringState({ ...base, done: 4, total: 0 }), { mode: 'progress', fraction: 0 });
+  assert.deepEqual(ringState({ ...base, done: 15, total: 10 }), { mode: 'done', fraction: 1 });
+  assert.deepEqual(ringState({ ...base, done: -2, total: 10 }), { mode: 'progress', fraction: 0 });
+});
+
+test('sw.js shouldPost: throttled to 250 ms, the final message always goes out', () => {
+  const body = src.match(/THROTTLE-START\n([\s\S]*?)\/\/ THROTTLE-END/)[1];
+  const shouldPost = new Function(`${body}; return shouldPost;`)();
+  assert.equal(shouldPost(1000, 900, 5, 100), false);
+  assert.equal(shouldPost(1250, 1000, 5, 100), true);
+  assert.equal(shouldPost(1001, 1000, 100, 100), true, 'final message');
+  assert.equal(shouldPost(5000, 0, 0, 0), true);
+});
+
+test('sw.js install: file by file, all or nothing, answers precache-status; no addAll', () => {
+  assert.ok(!/cache\.addAll\(/.test(src.replace(/\/\/.*$/gm, '')), 'no cache.addAll call');
+  assert.ok(/cache: 'reload'/.test(src), 'keeps cache: reload');
+  assert.ok(/res\.ok/.test(src), 'checks response.ok');
+  assert.ok(/caches\.delete\(CACHE\)/.test(src), 'deletes the half-filled cache on failure');
+  assert.ok(/'precache-status'/.test(src) && /'precache-progress'/.test(src));
+});

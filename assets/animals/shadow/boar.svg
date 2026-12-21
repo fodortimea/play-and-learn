@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: wild boar (vaddisznó), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs pig): high shoulders with a bristly mane ridge, the back sloping down to the rump, long
+       wedge-shaped head running down to the snout, small upright ears, a tusk curving up at the mouth, slim legs, a thin
+       straight tail with a tuft (no curl).
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: slim; hocks back, knees in front, small trotters -->
+    <path d="M 148.9 256 Q 159.3 275.3 149.6 290.5 L 137 311.2 L 134.4 336.2 Q 135.1 342.9 138 345.8 L 140.7 354 L 122.1 354 L 124.3 346.6 Q 119.5 342.9 121.8 335.4 L 123.7 315.3 Q 120.2 309.8 116.9 304.3 Q 113 282.2 104.7 256 Z"/>
+    <path d="M 183.2 256 Q 195.2 275.3 186.7 290.5 L 176 311.2 L 175.7 336.2 Q 177 342.9 180.1 345.8 L 183.4 354 L 164.9 354 L 166.4 346.6 Q 161.4 342.9 163 335.4 L 163 315.3 Q 159.1 309.8 155.2 304.3 Q 149.5 282.2 139 256 Z"/>
+    <path d="M 261.9 264 Q 263.3 287.8 255.2 308.7 Q 257.7 314.7 252.9 320.7 L 249.4 335.6 Q 250 342.5 251.7 345.6 L 254 354 L 236.2 354 L 238.5 346.3 Q 234.1 342.5 236.5 334.8 L 239.3 320.7 Q 237 314.7 240.1 308.7 Q 239 281.9 232 264 Z"/>
+    <path d="M 299.9 264 Q 303.8 287.8 298 308.7 Q 301.2 314.7 297.1 320.7 L 295.4 335.6 Q 296.8 342.5 298.8 345.6 L 302.1 354 L 284.3 354 L 285.8 346.3 Q 280.9 342.5 282.4 334.8 L 283.5 320.7 Q 280.5 314.7 282.9 308.7 Q 278.9 281.9 270 264 Z"/>
+    <!-- /legs -->
+    <!-- thin straight tail with a tuft -->
+    <path d="M102 226 Q90 244 92 268" fill="none" stroke-width="7"/>
+    <ellipse cx="92" cy="274" rx="7" ry="11"/>
+    <!-- body: high shoulders, back sloping to the rump -->
+    <path d="M100 240 Q100 210 140 204 Q200 194 248 166 Q280 152 302 178 Q320 212 314 252 Q302 286 260 290 L160 292 Q110 288 100 262 Z"/>
+    <!-- bristly mane ridge along the shoulders -->
+    <circle cx="196" cy="190" r="9"/><circle cx="214" cy="182" r="10"/><circle cx="232" cy="172" r="10"/>
+    <circle cx="250" cy="162" r="10"/><circle cx="268" cy="156" r="10"/><circle cx="286" cy="158" r="9"/>
+    <!-- small upright ear -->
+    <path d="M288 176 Q288 148 298 132 Q312 148 310 178 Z"/>
+    <!-- long wedge head, snout disc -->
+    <path d="M286 172 Q322 176 342 206 L378 244 Q390 256 386 270 L370 278 Q340 278 300 266 Z"/>
+    <ellipse cx="384" cy="260" rx="7" ry="14"/>
+    <!-- tusk curving up at the mouth -->
+    <path d="M358 272 Q370 262 370 236" fill="none" stroke-width="9"/>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Woodpecker footprints (harkaly nyoma): two hops in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code bird-zygo. Telling features: TWO toes forward and TWO toes back (an X, the climbing foot that grips
+       tree bark), the OUTER back toe long and the inner back toe short, a claw mark at every tip. On the ground it
+       hops, so the feet land side by side in PAIRS (outer back toes on the outside). One foot about 32 wide, 80 long.
+       Ids: foot-ground (the mud card), foot-prints (the hops; could fade in pair by pair). -->
+  <defs>
+    <clipPath id="foot-woodpecker-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one left foot, toes up, centred on 0 0, drawn at scale 1. Toes: an ink stroke 10 wider than the pressed
+         stroke on top (outline 5). Claw marks 5. -->
+    <g id="foot-woodpecker-print" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-8 -24 L0 0 L8 -24 M-11 25 L0 0 L7 14" stroke="#3b2f2c" stroke-width="16"/>
+      <path d="M-8 -24 L0 0 L8 -24 M-11 25 L0 0 L7 14" stroke="#8f6947" stroke-width="6"/>
+      <path d="M-11.6 -34.9 L-13.2 -39.6 M11.6 -34.9 L13.2 -39.6 M-15.6 35.5 L-17.6 40.1 M12.1 24.3 L14.4 28.8" stroke="#3b2f2c" stroke-width="5"/>
+    </g>
+    <!-- one hop: left and right foot side by side -->
+    <g id="foot-woodpecker-pair">
+      <use href="#foot-woodpecker-print" transform="translate(-24 0) rotate(4)"/>
+      <use href="#foot-woodpecker-print" transform="translate(24 2) rotate(-4) scale(-1 1)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-woodpecker-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- two hops, going up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-woodpecker-pair" transform="translate(134 188) rotate(6)"/>
+    <use href="#foot-woodpecker-pair" transform="translate(266 110) rotate(6)"/>
+  </g>
+</svg>

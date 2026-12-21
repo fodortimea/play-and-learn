@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: red deer stag (gímszarvas bika), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs roe deer, reindeer, cow, goat, chamois): big branched antlers rising high with many tines and
+       a crown at the top, long slim legs, neck held high with a shaggy throat, slim head, short tail.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: long and fine; hocks back, knees in front, slim cannons, small tapered hooves -->
+    <path d="M 154.2 206 Q 161.8 235.1 151.8 257.9 L 138.6 289 L 133.8 326.4 Q 133.8 336 136.1 340.8 L 137.8 354 L 120.7 354 L 123.4 342 Q 119.4 336 122.6 325.4 L 126.7 295.3 Q 124.1 287 121.4 278.6 Q 120 245.4 114.9 206 Z"/>
+    <path d="M 177.3 206 Q 188.8 235.1 181.9 257.9 L 173 289 L 174.1 326.4 Q 175.9 336 178.9 340.8 L 182.3 354 L 165.2 354 L 166.4 342 Q 161.5 336 162.7 325.4 L 161.8 295.3 Q 158.2 287 154.4 278.6 Q 148.4 245.4 138 206 Z"/>
+    <path d="M 255.9 228 Q 256.4 261.4 248.6 290.6 Q 250.5 299 246.2 307.3 L 242.8 328.2 Q 243.1 337.8 244.5 342.1 L 246.5 354 L 230.2 354 L 232.6 343.2 Q 228.6 337.8 231.2 327.2 L 234.4 307.3 Q 232.7 299 235.4 290.6 Q 235 253.1 229.4 228 Z"/>
+    <path d="M 290.3 228 Q 294.4 261.4 289.7 290.6 Q 292.5 299 289.2 307.3 L 288.4 328.2 Q 290 337.8 292 342.1 L 295.2 354 L 278.9 354 L 280 343.2 Q 275.5 337.8 276.6 327.2 L 277.3 307.3 Q 274.5 299 276.5 290.6 Q 272.1 253.1 263.8 228 Z"/>
+    <!-- /legs -->
+    <!-- short tail -->
+    <path d="M104 180 Q90 184 90 198 Q100 202 108 194 Z"/>
+    <!-- body -->
+    <path d="M108 176 Q140 160 200 164 L246 164 Q280 166 290 190 Q294 222 276 238 Q236 248 190 246 L130 242 Q100 236 96 206 Q96 184 108 176 Z"/>
+    <!-- neck held high, shaggy throat -->
+    <path d="M250 172 Q272 142 288 118 L318 126 Q318 164 292 226 L264 232 Z"/>
+    <path d="M302 150 Q292 188 282 208 L298 214 Q314 184 318 152 Z"/>
+    <!-- ear out sideways -->
+    <ellipse cx="286" cy="114" rx="18" ry="7" transform="rotate(-24 286 114)"/>
+    <!-- slim head -->
+    <circle cx="306" cy="122" r="18"/>
+    <path d="M308 120 L346 146" fill="none" stroke-width="26"/>
+    <!-- big branched antlers: far one behind, near one in front, each with brow, bez, trez tines and a crown -->
+    <g fill="none" stroke-width="9">
+      <path d="M298 108 Q284 82 266 70 Q250 58 248 38 M290 94 Q298 86 306 84 M276 78 Q282 68 288 62 M252 52 Q258 42 264 38 M250 50 Q240 42 234 38"/>
+      <path d="M312 106 Q310 78 300 60 Q290 46 296 34 M310 96 Q322 92 334 92 M306 80 Q316 72 326 70 M298 56 Q306 46 314 42 M296 52 Q286 44 280 36"/>
+    </g>
+  </g>
+</svg>

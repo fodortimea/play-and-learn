@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: reindeer (rénszarvas), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs red deer, cow, roe deer): heavy body on shorter legs with big wide hooves, a long shaggy mane
+       hanging under the throat, a blunt head held low, antlers sweeping back in a big C curve with a flat brow tine
+       reaching forward over the face.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: sturdy; hocks back, knees in front, big wide hooves -->
+    <path d="M 158 222 Q 167.6 247.4 154.8 267.4 L 138 294.6 L 130.9 327.3 Q 130.6 336 134.1 340.8 L 136.8 354 L 110.2 354 L 114.4 342 Q 108.4 336 114.6 326.4 L 122.7 300.1 Q 119.3 292.8 116 285.6 Q 114.1 256.5 107.6 222 Z"/>
+    <path d="M 181.8 222 Q 196.6 247.4 187.7 267.4 L 176.3 294.6 L 179.8 327.3 Q 183.2 336 188.1 340.8 L 193.4 354 L 166.8 354 L 168.6 342 Q 161.1 336 163 326.4 L 162 300.1 Q 157.3 292.8 152.4 285.6 Q 144.8 256.5 131.4 222 Z"/>
+    <path d="M 260.5 242 Q 261.2 271 251.2 296.4 Q 253.7 303.6 248.3 310.8 L 243.8 329 Q 244.2 337.8 246.4 342.1 L 249.5 354 L 224.2 354 L 227.8 343.2 Q 221.7 337.8 226.5 328.1 L 232.6 310.8 Q 230.8 303.6 234.3 296.4 Q 233.8 263.7 226.6 242 Z"/>
+    <path d="M 296.4 242 Q 301.5 271 295.5 296.4 Q 299.1 303.6 295.4 310.8 L 295.9 329 Q 298.9 337.8 302 342.1 L 307.1 354 L 281.7 354 L 283.4 343.2 Q 276.4 337.8 278.4 328.1 L 279.6 310.8 Q 276.1 303.6 278.6 296.4 Q 273.1 263.7 262.5 242 Z"/>
+    <!-- /legs -->
+    <!-- short tail -->
+    <path d="M104 190 Q90 192 88 206 Q98 210 108 202 Z"/>
+    <!-- heavy body -->
+    <path d="M108 186 Q140 168 200 172 L250 172 Q286 174 296 200 Q300 238 280 254 Q236 264 190 262 L130 258 Q100 252 96 220 Q96 194 108 186 Z"/>
+    <!-- neck carried forward, head held low -->
+    <path d="M256 188 Q290 168 310 158 L340 170 Q330 206 300 246 L270 248 Z"/>
+    <!-- long shaggy throat mane -->
+    <path d="M304 186 Q292 226 302 258 Q310 248 314 258 Q318 244 324 248 Q326 214 332 190 Z"/>
+    <!-- ear -->
+    <ellipse cx="306" cy="156" rx="17" ry="7" transform="rotate(-20 306 156)"/>
+    <!-- blunt head -->
+    <circle cx="326" cy="166" r="20"/>
+    <path d="M328 164 L358 190" fill="none" stroke-width="32"/>
+    <!-- antlers: a big C sweeping back and curving forward at the top -->
+    <g fill="none" stroke-width="10">
+      <path d="M318 150 Q292 128 268 122 Q238 112 236 80 Q236 56 254 46 Q270 40 284 46 M242 94 Q230 88 224 76 M256 46 Q252 34 258 26"/>
+      <path d="M330 148 Q318 120 298 108 Q278 92 284 66 Q290 52 306 50 M286 74 Q292 62 300 60"/>
+    </g>
+    <!-- flat brow tine reaching forward over the face -->
+    <path d="M322 148 Q338 136 348 124 Q360 118 362 130 Q356 142 336 152 Z"/>
+  </g>
+</svg>

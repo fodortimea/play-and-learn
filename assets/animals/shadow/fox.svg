@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: red fox (vörös róka), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs wolf, jackal, arctic fox, dog): low slender body on short legs, very big pointed ears, slim
+       pointed muzzle, a long thick brush held out level behind it, nearly as long as the body.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: short and slim; hocks back, wrists in front, small oval paws -->
+    <path d="M 170.5 240 Q 178.7 264.9 166.7 283.2 L 152.5 309.8 L 150.9 335 Q 159.7 335 162.2 346.9 Q 163.3 354 155.2 354 L 137.5 354 Q 133.5 354 135.7 344.5 L 140.8 314.8 Q 138.5 309.8 136 304.8 Q 132.2 271.6 130.5 240 Z"/>
+    <path d="M 192.8 240 Q 205.3 264.9 196.5 283.2 L 187 309.8 L 190.8 335 Q 199.6 335 203.7 346.9 Q 205.8 354 197.8 354 L 180 354 Q 176 354 176.9 344.5 L 176.3 314.8 Q 172.9 309.8 169.5 304.8 Q 159.9 271.6 152.8 240 Z"/>
+    <path d="M 273.4 254 Q 273.6 282.9 266.4 307.6 L 263.6 330.7 Q 264.8 338.4 269.2 341.8 Q 275 347.3 270.8 354 L 249.4 354 Q 245.6 354 247.7 342.9 L 251.8 329 L 253.7 307.6 Q 254.5 274.6 248.8 254 Z"/>
+    <path d="M 303 254 Q 307.4 282.9 303.9 307.6 L 304.9 330.7 Q 307.1 338.4 311.9 341.8 Q 318.4 347.3 315 354 L 293.6 354 Q 289.8 354 290.5 342.9 L 292.7 329 L 291.3 307.6 Q 287.1 274.6 278.4 254 Z"/>
+    <!-- /legs -->
+    <!-- long bushy brush held level -->
+    <path d="M150 222 Q100 204 50 210 Q14 218 16 240 Q22 260 62 260 Q110 258 158 252 Z"/>
+    <!-- low slender body -->
+    <path d="M150 220 Q200 208 250 214 Q290 214 302 236 Q310 260 292 276 Q270 286 240 282 L196 280 Q164 278 148 272 Q128 262 130 242 Q132 224 150 220 Z"/>
+    <!-- neck -->
+    <path d="M262 228 Q290 196 312 184 L346 200 Q340 232 300 270 Z"/>
+    <!-- very big pointed ears -->
+    <path d="M306 186 Q298 150 308 118 Q330 140 336 180 Z"/>
+    <path d="M324 184 Q328 146 346 118 Q362 148 350 188 Z"/>
+    <!-- skull, slim pointed muzzle, nose -->
+    <ellipse cx="330" cy="200" rx="28" ry="24"/>
+    <path d="M338 188 L380 206 Q394 212 388 222 L374 226 L340 228 Z"/>
+    <ellipse cx="387" cy="214" rx="6" ry="6"/>
+  </g>
+</svg>

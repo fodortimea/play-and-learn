@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Puppy detective, happy (case solved: wagging, eyes closed in a smile). Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (A-S1, approved). Same ids as puppy.svg (swap one file for the other, never inline both):
+       puppy-tail (wag, pivot 142 340), puppy-wag-lines (fade in while wagging), puppy-ears (puppy-ear-left / -right),
+       puppy-arm-left (raised), puppy-glass (arm + magnifier, pivot 258 262), puppy-eye-left / -right (closed arcs),
+       puppy-mouth (open), puppy-cap (static), puppy-sparkles (slow twinkle). Stands on y 384 (feet). -->
+  <defs>
+    <clipPath id="puppy-head-clip"><ellipse cx="200" cy="168" rx="114" ry="94"/></clipPath>
+    <clipPath id="puppy-body-clip"><path d="M146 240 Q126 300 124 346 Q122 372 146 372 L254 372 Q278 372 276 346 Q274 300 254 240 Z"/></clipPath>
+    <clipPath id="puppy-lens-clip"><circle cx="344" cy="120" r="27"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail swung out (wag) -->
+    <g id="puppy-tail" fill="none" transform="rotate(-18 142 340)">
+      <path d="M142 340 Q92 334 82 288 Q80 274 86 266" stroke-width="36"/>
+      <path d="M142 340 Q92 334 82 288 Q80 274 86 266" stroke="#f6d29a" stroke-width="20"/>
+      <path d="M84 284 Q82 272 86 266" stroke="#ffffff" stroke-width="20"/>
+    </g>
+    <g id="puppy-wag-lines" fill="none" stroke-width="6">
+      <path d="M38 262 Q30 280 38 300"/>
+      <path d="M20 250 Q8 278 20 308"/>
+    </g>
+
+    <!-- feet -->
+    <g fill="#f6d29a">
+      <ellipse cx="166" cy="370" rx="28" ry="15"/>
+      <ellipse cx="234" cy="370" rx="28" ry="15"/>
+    </g>
+    <path d="M158 366 v8 M174 366 v8 M226 366 v8 M242 366 v8" fill="none" stroke-width="5"/>
+
+    <!-- body with one shade tone and a cream belly -->
+    <path d="M146 240 Q126 300 124 346 Q122 372 146 372 L254 372 Q278 372 276 346 Q274 300 254 240 Z" fill="#f6d29a" stroke="none"/>
+    <g clip-path="url(#puppy-body-clip)" stroke="none">
+      <rect x="100" y="220" width="200" height="160" fill="#e6b26c"/>
+      <path d="M146 240 Q126 300 124 346 Q122 372 146 372 L254 372 Q278 372 276 346 Q274 300 254 240 Z" transform="translate(-16 0)" fill="#f6d29a"/>
+      <ellipse cx="200" cy="322" rx="44" ry="50" fill="#fff7ea"/>
+    </g>
+    <path d="M146 240 Q126 300 124 346 Q122 372 146 372 L254 372 Q278 372 276 346 Q274 300 254 240 Z" fill="none"/>
+
+    <!-- neckerchief -->
+    <path d="M148 244 Q200 266 252 244 Q250 262 236 266 Q214 296 200 304 Q186 296 164 266 Q150 262 148 244 Z" fill="#e5484d" stroke-width="6"/>
+
+    <!-- head with one soft shade tone and a white muzzle -->
+    <ellipse cx="200" cy="168" rx="114" ry="94" fill="#f6d29a" stroke="none"/>
+    <g clip-path="url(#puppy-head-clip)" stroke="none">
+      <ellipse cx="242" cy="200" rx="114" ry="94" fill="#e6b26c"/>
+      <ellipse cx="192" cy="164" rx="114" ry="94" fill="#f6d29a"/>
+      <ellipse cx="200" cy="226" rx="58" ry="38" fill="#fff7ea"/>
+    </g>
+    <ellipse cx="200" cy="168" rx="114" ry="94" fill="none"/>
+
+    <!-- floppy ears, flipped up a little with joy -->
+    <g id="puppy-ears" fill="#b87a4b">
+      <path id="puppy-ear-left" transform="rotate(14 120 104)" d="M124 100 Q76 96 62 150 Q52 202 74 228 Q96 244 110 216 Q120 184 136 120 Q134 104 124 100 Z"/>
+      <path id="puppy-ear-right" transform="rotate(-14 280 104)" d="M276 100 Q324 96 338 150 Q348 202 326 228 Q304 244 290 216 Q280 184 264 120 Q266 104 276 100 Z"/>
+    </g>
+
+    <!-- detective cap -->
+    <g id="puppy-cap" transform="rotate(-6 200 100)">
+      <path d="M112 112 Q112 46 200 40 Q288 46 288 112 Q200 96 112 112 Z" fill="#4aa3e6"/>
+      <path d="M126 92 Q138 58 186 50" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.5"/>
+      <path d="M200 40 Q186 72 186 104 M200 40 Q214 72 214 104" fill="none" stroke-width="5"/>
+      <path d="M128 112 Q200 92 272 112 Q276 128 256 128 Q200 118 144 128 Q124 128 128 112 Z" fill="#3a86c4"/>
+      <circle cx="200" cy="38" r="10" fill="#ffc83a" stroke-width="6"/>
+    </g>
+
+    <!-- cheeks -->
+    <g stroke="none" fill="#ffb3c0">
+      <ellipse cx="128" cy="210" rx="16" ry="10"/>
+      <ellipse cx="272" cy="210" rx="16" ry="10"/>
+    </g>
+
+    <!-- eyes closed in a smile -->
+    <g id="puppy-eye-left" fill="none"><path d="M139 182 Q158 160 177 182"/></g>
+    <g id="puppy-eye-right" fill="none"><path d="M223 182 Q242 160 261 182"/></g>
+
+    <!-- nose and open, happy mouth -->
+    <g id="puppy-mouth">
+      <ellipse cx="200" cy="210" rx="17" ry="11" fill="#3b2f2c" stroke="none"/>
+      <ellipse cx="194" cy="206" rx="6" ry="3.5" fill="#ffffff" stroke="none"/>
+      <path d="M200 220 v6" fill="none" stroke-width="6"/>
+      <path d="M180 228 Q200 236 220 228 Q220 256 200 258 Q180 256 180 228 Z" fill="#e8637a" stroke-width="6"/>
+      <path d="M190 246 Q200 240 210 246 Q210 256 200 256 Q190 256 190 246 Z" fill="#ffb3c0" stroke="none"/>
+    </g>
+
+    <!-- raised arm (viewer's left), in front of the ear -->
+    <g id="puppy-arm-left">
+      <ellipse cx="112" cy="244" rx="22" ry="42" transform="rotate(-58 112 244)" fill="#f6d29a"/>
+      <circle cx="76" cy="222" r="16" fill="#ffffff"/>
+    </g>
+
+    <!-- arm holding the magnifying glass up (viewer's right); pivot at the shoulder 258 262 -->
+    <g id="puppy-glass">
+      <ellipse cx="288" cy="244" rx="22" ry="42" transform="rotate(58 288 244)" fill="#f6d29a"/>
+      <path d="M326 214 L338 156" fill="none" stroke-width="24"/>
+      <path d="M326 214 L338 156" fill="none" stroke="#d49660" stroke-width="10"/>
+      <circle cx="344" cy="120" r="38" fill="#ffc83a"/>
+      <circle cx="344" cy="120" r="27" fill="#eef8fd" stroke-width="6"/>
+      <g clip-path="url(#puppy-lens-clip)" stroke="none">
+        <path d="M326 104 Q330 96 340 94" fill="none" stroke="#ffffff" stroke-width="7"/>
+      </g>
+      <circle cx="324" cy="220" r="16" fill="#ffffff"/>
+    </g>
+
+    <!-- sparkles: slow twinkle, never flashing -->
+    <g id="puppy-sparkles" fill="#ffc83a" stroke-width="5">
+      <path d="M44 120 Q48 136 60 140 Q48 144 44 160 Q40 144 28 140 Q40 136 44 120 Z"/>
+      <path d="M372 210 Q375 222 384 225 Q375 228 372 240 Q369 228 360 225 Q369 222 372 210 Z"/>
+      <path d="M330 300 Q333 310 340 312 Q333 314 330 324 Q327 314 320 312 Q327 310 330 300 Z"/>
+    </g>
+  </g>
+</svg>

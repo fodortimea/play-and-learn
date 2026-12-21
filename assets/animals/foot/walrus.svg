@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Walrus track (rozmar nyoma): a walrus heaving itself over snow. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 card of foot-wolf.svg in the snow palette of foot-lynx.svg).
+       Foot code flipper. Telling features: a very WIDE BODY DRAG (the heavy body slides in a trough), and at both
+       sides the prints of the BIG FRONT FLIPPERS, which a walrus walks on: broad fans with five digits, set down
+       one side after the other. Much bigger than the seal's track: drag about 90 wide, each flipper print about
+       48 wide and 50 long. Like every print in the game, the track runs "toes up" (up the card, tilted 6 degrees).
+       Ids: foot-ground (the snow card), foot-prints (the drag and the flipper prints). -->
+  <defs>
+    <clipPath id="foot-walrus-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- the inside of the card frame, so the drag never covers the frame -->
+    <clipPath id="foot-walrus-inner-clip"><rect x="8" y="8" width="384" height="284" rx="28"/></clipPath>
+    <!-- a right front-flipper print, digits up, drawn at scale 1: outline 5, digit lines 5 -->
+    <g id="foot-walrus-flipper" stroke="#3b2f2c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="#b4cde4" d="M-14 20 Q-24 4 -22 -14 Q-20 -26 -10 -26 Q-5 -30 0 -27 Q5 -30 10 -26 Q20 -26 22 -14 Q24 4 14 20 Q0 28 -14 20 Z"/>
+      <path fill="none" d="M-8 12 L-13 -16 M-3 10 L-5 -20 M3 10 L5 -20 M8 12 L13 -16"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#f3f8fd"/>
+    <g clip-path="url(#foot-walrus-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#dff1ff"/>
+      <g fill="#b4cde4">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the track, going up the card -->
+  <g id="foot-prints" clip-path="url(#foot-walrus-inner-clip)">
+    <g transform="translate(200 150) rotate(6)">
+      <!-- the body drag: a wide shallow trough (drift colour) with an outline 5 -->
+      <path d="M0 -220 L0 220" fill="none" stroke="#3b2f2c" stroke-width="100"/>
+      <path d="M0 -220 L0 220" fill="none" stroke="#dff1ff" stroke-width="90"/>
+      <!-- the front-flipper prints, one side after the other, turned out a little -->
+      <use href="#foot-walrus-flipper" transform="translate(76 -70) rotate(16)"/>
+      <use href="#foot-walrus-flipper" transform="translate(-76 -8) scale(-1 1) rotate(16)"/>
+      <use href="#foot-walrus-flipper" transform="translate(76 66) rotate(16)"/>
+    </g>
+  </g>
+</svg>

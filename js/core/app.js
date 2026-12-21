@@ -21,6 +21,7 @@ import * as update from './update.js';
 import '../games/demo.js';
 import '../games/dino.js';
 import '../games/lab.js';
+import '../games/animals.js';
 
 const MIN_LOADING_MS = 500;
 
@@ -47,6 +48,8 @@ function show(name, el) {
   root.replaceChildren(el);
   focus.setRoot(el);
   focus.focusFirst();
+  ring = null;
+  paintRing();
   update.screenChanged();
 }
 
@@ -69,6 +72,35 @@ window.addEventListener('popstate', () => {
   // showHome is async: judge by where back is heading, not by state.name, which still names the old screen
   if (target !== 'home' && state.name !== 'home' && state.name !== 'start') pushHistory();
 });
+
+/* ---------- save ring: the parent's progress ring on the start and home screens ---------- */
+let ring = null;          // { el, set } of the screen currently showing it
+let ringDoneAt = 0;       // when the tick appeared (0 = not done)
+let ringGone = false;     // tick faded out: never show it again until a new download starts
+let ringTimer = 0;
+
+function paintRing() {
+  const s = update.ringNow();
+  if (!ring && (state.name === 'start' || state.name === 'home') && state.screenEl && s.mode !== 'hidden' && !(s.mode === 'done' && ringGone)) {
+    ring = screens.saveRing();
+    state.screenEl.append(ring.el);
+  }
+  if (!ring) return;
+  if (s.mode === 'hidden' || (s.mode === 'done' && ringGone)) { ring.el.remove(); ring = null; return; }
+  ring.set(s, ringDoneAt ? performance.now() - ringDoneAt : 0);
+}
+
+function ringChanged(s) {
+  if (s.mode === 'progress') { ringGone = false; ringDoneAt = 0; clearTimeout(ringTimer); }
+  if (s.mode === 'done' && !ringDoneAt) {
+    ringDoneAt = performance.now();
+    ringTimer = setTimeout(() => { ringGone = true; paintRing(); }, screens.RING_HOLD_MS + screens.RING_FADE_MS);
+  }
+  if (s.mode === 'hidden') { clearTimeout(ringTimer); ringDoneAt = 0; }
+  paintRing();
+}
+update.onRing(ringChanged);
+
 
 /* ---------- screens ---------- */
 function showStart() {

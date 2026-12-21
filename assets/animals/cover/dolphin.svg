@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Dolphin skin (delfin, skin-smooth-grey): smooth, glossy grey skin, darker above and paler below, with a soft shine. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md §6 (the magnifier identical to cover-magpie.svg). Only a patch of the coat shows in the
+       lens (no outline, face or body shape of the animal), so the cover never gives the answer away. Outside the glass is transparent.
+       Ids: cover-handle, cover-glass (rim, lens edge, glint: identical in every cover file), cover-detail (inside the lens). -->
+  <defs>
+    <clipPath id="cover-dolphin-lens-clip"><circle cx="170" cy="134" r="100"/></clipPath><clipPath id="cover-dolphin-c1"><path d="M52 186 Q100 80 236 20 L300 10 L300 260 L50 260 Z"/></clipPath>
+  </defs>
+  <g stroke="#3b2f2c" stroke-linecap="round" stroke-linejoin="round">
+    <!-- handle (behind the rim) -->
+    <g id="cover-handle">
+      <path d="M252 216 L330 276" fill="none" stroke-width="36"/>
+      <path d="M252 216 L330 276" fill="none" stroke="#d49660" stroke-width="20"/>
+    </g>
+    <!-- rim -->
+    <circle cx="170" cy="134" r="118" fill="#ffc83a" stroke-width="8"/>
+
+    <g id="cover-detail" clip-path="url(#cover-dolphin-lens-clip)" stroke-width="6">
+      <rect x="60" y="24" width="220" height="220" fill="#dff1ff" stroke="none"/>
+      <g clip-path="url(#cover-dolphin-c1)" stroke="none"><path d="M52 186 Q100 80 236 20 L300 10 L300 260 L50 260 Z" fill="#76838f"/><g transform="translate(-8 -8)"><path d="M52 186 Q100 80 236 20 L300 10 L300 260 L50 260 Z" fill="#8996a2"/></g><path d="M40 214 Q150 150 300 166 L300 260 L40 260 Z" fill="#d3dae0"/><path d="M40 214 Q150 150 300 166" fill="none" stroke="#a9b4be" stroke-width="10"/><path d="M108 122 Q150 80 230 66" fill="none" stroke="#ffffff" stroke-width="12" stroke-opacity="0.75"/><path d="M130 134 Q170 108 214 100" fill="none" stroke="#ffffff" stroke-width="6" stroke-opacity="0.5"/><ellipse cx="242" cy="98" rx="10" ry="5" fill="#ffffff" fill-opacity="0.7"/><path d="M150 218 Q200 200 250 204" fill="none" stroke="#ffffff" stroke-width="8" stroke-opacity="0.7"/></g><path d="M52 186 Q100 80 236 20 L300 10 L300 260 L50 260 Z" fill="none" stroke-width="6"/>
+    </g>
+
+    <!-- lens edge and glint -->
+    <g id="cover-glass">
+      <circle cx="170" cy="134" r="100" fill="none" stroke-width="6"/>
+      <path d="M92 108 Q102 70 140 52" fill="none" stroke="#ffffff" stroke-width="10"/>
+    </g>
+  </g>
+</svg>

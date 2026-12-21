@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Frogspawn in the pond (bekapete): frog. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       Pond water seen from above: a big clump of clear round jelly eggs, each with a black dot, between lily pads.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-frogspawn-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-frogspawn-c1"><path d="M14 120 A54 40 0 1 1 64 160 L50 118 Z"/></clipPath>
+    <clipPath id="home-frogspawn-c2"><path d="M330 280 A60 42 0 1 1 392 220 L346 236 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-frogspawn-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#4aa3e6"/>
+      <path d="M0 180 Q200 150 400 190 V300 H0 Z" fill="#3a86c4"/>
+      <path d="M30 60 h40 M320 40 h50 M300 270 h60 M30 250 h50" fill="none" stroke="#dff1ff" stroke-width="6"/>
+      <g clip-path="url(#home-frogspawn-c1)"><path d="M14 120 A54 40 0 1 1 64 160 L50 118 Z" fill="#6cc48a"/><path d="M14 120 A54 40 0 1 1 64 160 L50 118 Z" transform="translate(6 6)" fill="#3cae6c"/></g><path d="M14 120 A54 40 0 1 1 64 160 L50 118 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-frogspawn-c2)"><path d="M330 280 A60 42 0 1 1 392 220 L346 236 Z" fill="#6cc48a"/><path d="M330 280 A60 42 0 1 1 392 220 L346 236 Z" transform="translate(6 6)" fill="#3cae6c"/></g><path d="M330 280 A60 42 0 1 1 392 220 L346 236 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M372 0 Q360 60 368 120 M392 0 Q384 50 390 90" fill="none" stroke="#3b2f2c" stroke-width="16"/><path d="M372 0 Q360 60 368 120 M392 0 Q384 50 390 90" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M82 156 a118 90 0 1 0 236 0 a118 90 0 1 0 -236 0 Z" fill="#dff1ff"/>
+      <circle cx="183" cy="85" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="142" cy="89" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="221" cy="91" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="250" cy="97" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="199" cy="103" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="286" cy="104" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="142" cy="114" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="169" cy="116" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="112" cy="120" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="230" cy="125" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="266" cy="126" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="192" cy="133" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="136" cy="136" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="301" cy="137" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="219" cy="147" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="245" cy="147" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="173" cy="154" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="268" cy="155" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="91" cy="155" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="238" cy="170" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="188" cy="173" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="307" cy="173" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="142" cy="174" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="212" cy="175" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="110" cy="177" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="280" cy="185" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="174" cy="197" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="247" cy="201" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="220" cy="202" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="113" cy="203" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="152" cy="208" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="262" cy="219" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="131" cy="220" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="201" cy="227" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="224" cy="233" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="178" cy="238" r="15" fill="#f3f8fd" stroke="#b4cde4" stroke-width="5"/>
+      <circle cx="183" cy="85" r="4.5" fill="#3b2f2c"/>
+      <circle cx="142" cy="89" r="4.5" fill="#3b2f2c"/>
+      <circle cx="221" cy="91" r="4.5" fill="#3b2f2c"/>
+      <circle cx="250" cy="97" r="4.5" fill="#3b2f2c"/>
+      <circle cx="199" cy="103" r="4.5" fill="#3b2f2c"/>
+      <circle cx="286" cy="104" r="4.5" fill="#3b2f2c"/>
+      <circle cx="142" cy="114" r="4.5" fill="#3b2f2c"/>
+      <circle cx="169" cy="116" r="4.5" fill="#3b2f2c"/>
+      <circle cx="112" cy="120" r="4.5" fill="#3b2f2c"/>
+      <circle cx="230" cy="125" r="4.5" fill="#3b2f2c"/>
+      <circle cx="266" cy="126" r="4.5" fill="#3b2f2c"/>
+      <circle cx="192" cy="133" r="4.5" fill="#3b2f2c"/>
+      <circle cx="136" cy="136" r="4.5" fill="#3b2f2c"/>
+      <circle cx="301" cy="137" r="4.5" fill="#3b2f2c"/>
+      <circle cx="219" cy="147" r="4.5" fill="#3b2f2c"/>
+      <circle cx="245" cy="147" r="4.5" fill="#3b2f2c"/>
+      <circle cx="173" cy="154" r="4.5" fill="#3b2f2c"/>
+      <circle cx="268" cy="155" r="4.5" fill="#3b2f2c"/>
+      <circle cx="91" cy="155" r="4.5" fill="#3b2f2c"/>
+      <circle cx="238" cy="170" r="4.5" fill="#3b2f2c"/>
+      <circle cx="188" cy="173" r="4.5" fill="#3b2f2c"/>
+      <circle cx="307" cy="173" r="4.5" fill="#3b2f2c"/>
+      <circle cx="142" cy="174" r="4.5" fill="#3b2f2c"/>
+      <circle cx="212" cy="175" r="4.5" fill="#3b2f2c"/>
+      <circle cx="110" cy="177" r="4.5" fill="#3b2f2c"/>
+      <circle cx="280" cy="185" r="4.5" fill="#3b2f2c"/>
+      <circle cx="174" cy="197" r="4.5" fill="#3b2f2c"/>
+      <circle cx="247" cy="201" r="4.5" fill="#3b2f2c"/>
+      <circle cx="220" cy="202" r="4.5" fill="#3b2f2c"/>
+      <circle cx="113" cy="203" r="4.5" fill="#3b2f2c"/>
+      <circle cx="152" cy="208" r="4.5" fill="#3b2f2c"/>
+      <circle cx="262" cy="219" r="4.5" fill="#3b2f2c"/>
+      <circle cx="131" cy="220" r="4.5" fill="#3b2f2c"/>
+      <circle cx="201" cy="227" r="4.5" fill="#3b2f2c"/>
+      <circle cx="224" cy="233" r="4.5" fill="#3b2f2c"/>
+      <circle cx="178" cy="238" r="4.5" fill="#3b2f2c"/>
+      <path d="M82 156 a118 90 0 1 0 236 0 a118 90 0 1 0 -236 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M120 110 Q140 86 170 80" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.9"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

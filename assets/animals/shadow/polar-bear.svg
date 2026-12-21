@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: polar bear (jegesmedve), walking on all fours, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs brown bear): no shoulder hump (the rump is the highest point), long neck stretched forward, small
+       long head with a straight "Roman" nose, small ears, long body; very thick legs on big paws.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: very thick; hocks back, wrists in front, big paws -->
+    <path d="M 168 210 Q 180.3 242.9 162.3 267 L 140.8 302.1 L 138.2 335 Q 151.8 335 155.6 346.9 Q 157.3 354 144.9 354 L 117.8 354 Q 111.6 354 115 344.5 L 123 308.6 Q 119.6 302.1 115.8 295.5 Q 110 251.6 107.4 210 Z"/>
+    <path d="M 205 210 Q 224 242.9 210.6 267 L 196.2 302.1 L 202.1 335 Q 215.6 335 221.9 346.9 Q 225.1 354 212.8 354 L 185.6 354 Q 179.5 354 180.9 344.5 L 180 308.6 Q 174.9 302.1 169.8 295.5 Q 155.3 251.6 144.4 210 Z"/>
+    <path d="M 256.1 226 Q 256.4 265 245.4 298.3 L 241.3 329.5 Q 243.1 338.4 249.9 341.8 Q 258.7 347.3 252.3 354 L 219.6 354 Q 213.7 354 217 342.9 L 223.3 327.3 L 226.3 298.3 Q 227.5 253.8 218.9 226 Z"/>
+    <path d="M 305.8 226 Q 312.5 265 307.2 298.3 L 308.8 329.5 Q 312.2 338.4 319.5 341.8 Q 329.5 347.3 324.3 354 L 291.6 354 Q 285.7 354 286.9 342.9 L 290.2 327.3 L 288.1 298.3 Q 281.9 253.8 268.7 226 Z"/>
+    <!-- /legs -->
+    <!-- tiny tail -->
+    <circle cx="102" cy="180" r="9"/>
+    <!-- long body, the rump higher than the shoulders -->
+    <path d="M102 202 Q100 156 150 152 Q210 150 250 180 Q284 194 298 208 Q312 236 300 264 Q260 280 200 276 L140 270 Q104 260 102 202 Z"/>
+    <!-- long neck stretched forward -->
+    <path d="M262 188 Q312 198 342 222 L350 262 Q320 270 286 262 Z"/>
+    <!-- small ears -->
+    <circle cx="332" cy="221" r="9"/>
+    <!-- small long head, straight nose -->
+    <ellipse cx="342" cy="244" rx="26" ry="21"/>
+    <path d="M348 230 L380 244 Q394 252 390 264 L378 270 L348 268 Z"/>
+    <ellipse cx="388" cy="254" rx="7" ry="6"/>
+  </g>
+</svg>

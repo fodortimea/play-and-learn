@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <!-- Forest home scene (erdő): a calm Carpathian mixed forest with a clearing in the middle. Original art for
+       play-and-learn. Style: docs/spikes/animal-art/style.md. Far layers (mountains, far forest) have no outline and
+       paler colours; near things have the ink outline. The middle stays calm: the animal stands on the path, paws on y 688.
+       Ids: scene-sky, scene-far, scene-ground, scene-near-left, scene-near-right (static); reveal-animal (the animal,
+       here the wolf at scale 1, translate(400 330); code fades or walks it in), reveal-animal-spot (where any animal stands). -->
+  <defs>
+    <!-- far trees: no outline, fill comes from the <use> -->
+    <path id="scene-forest-far-spruce" d="M-46 0 Q-30 -40 -10 -60 Q-26 -62 -30 -66 Q-14 -90 -5 -112 Q0 -122 5 -112 Q14 -90 30 -66 Q26 -62 10 -60 Q30 -40 46 0 Z"/>
+    <path id="scene-forest-far-beech" d="M-54 0 Q-74 -30 -50 -56 Q-56 -96 -14 -100 Q8 -126 36 -100 Q70 -90 60 -56 Q78 -28 54 0 Z"/>
+    <clipPath id="scene-forest-crown-clip"><path d="M-40 384 Q-60 300 4 282 Q-6 200 84 190 Q116 112 204 140 Q262 100 312 160 Q372 170 362 240 Q402 292 340 340 Q330 402 260 392 Q220 440 160 410 Q110 450 60 410 Q0 440 -40 384 Z"/></clipPath>
+    <clipPath id="scene-forest-trunk-clip"><path d="M72 800 L88 420 Q92 398 112 398 L128 398 Q150 400 152 424 L168 800 Z"/></clipPath>
+    <clipPath id="scene-wolf-torso-clip"><path d="M98 174 Q160 160 230 164 Q258 160 270 118 L322 150 Q328 202 302 236 Q288 254 252 262 Q170 274 108 262 Q72 252 68 220 Q66 184 98 174 Z"/></clipPath>
+    <clipPath id="scene-wolf-tail-clip"><path d="M86 178 Q54 186 46 232 Q40 282 52 318 Q62 334 76 320 Q88 290 88 250 Q88 214 100 188 Z"/></clipPath>
+    <clipPath id="scene-wolf-head-clip"><path d="M252 150 Q244 104 292 96 Q342 94 350 136 Q354 176 318 188 Q286 196 266 184 Q256 178 252 150 Z"/></clipPath>
+    <clipPath id="scene-wolf-muzzle-clip"><path d="M318 132 Q352 126 370 138 Q384 150 378 164 Q370 176 344 176 Q318 176 304 166 Z"/></clipPath>
+  </defs>
+
+  <rect id="scene-sky" width="1200" height="800" fill="#dff1ff"/>
+
+  <g id="scene-far">
+    <!-- a soft sun and two calm clouds -->
+    <circle cx="930" cy="130" r="54" fill="#ffe08a"/>
+    <g fill="#ffffff">
+      <path d="M560 150 Q560 120 592 122 Q606 96 636 108 Q664 100 670 128 Q694 132 690 152 Z"/>
+      <path d="M300 96 Q302 74 326 76 Q338 58 360 68 Q384 64 386 86 Q404 90 400 104 L300 104 Z"/>
+    </g>
+    <!-- Carpathian ridges -->
+    <path d="M0 400 Q90 300 190 330 Q300 190 440 290 Q540 236 620 280 Q740 170 890 290 Q1000 240 1070 280 Q1140 250 1200 290 L1200 800 L0 800 Z" fill="#cfe5e0"/>
+    <path d="M0 470 Q160 380 330 430 Q470 470 600 420 Q760 360 940 420 Q1080 460 1200 400 L1200 800 L0 800 Z" fill="#b7d8cf"/>
+    <!-- far forest band -->
+    <g fill="#9fd3a9">
+      <use href="#scene-forest-far-spruce" x="250" y="500"/>
+      <use href="#scene-forest-far-beech" x="340" y="506"/>
+      <use href="#scene-forest-far-spruce" x="430" y="498"/>
+      <use href="#scene-forest-far-beech" x="760" y="498"/>
+      <use href="#scene-forest-far-spruce" x="850" y="494"/>
+      <use href="#scene-forest-far-beech" x="940" y="500"/>
+      <use href="#scene-forest-far-spruce" x="1030" y="492"/>
+    </g>
+    <g fill="#8cc79a">
+      <use href="#scene-forest-far-beech" x="200" y="540"/>
+      <use href="#scene-forest-far-spruce" x="296" y="548"/>
+      <use href="#scene-forest-far-beech" x="390" y="550"/>
+      <use href="#scene-forest-far-spruce" x="480" y="546"/>
+      <use href="#scene-forest-far-spruce" x="720" y="544"/>
+      <use href="#scene-forest-far-beech" x="810" y="550"/>
+      <use href="#scene-forest-far-spruce" x="900" y="546"/>
+      <use href="#scene-forest-far-beech" x="990" y="544"/>
+    </g>
+  </g>
+
+  <g id="scene-ground">
+    <!-- the clearing -->
+    <path d="M0 580 Q300 540 600 556 Q900 572 1200 540 L1200 800 L0 800 Z" fill="#bfe39b"/>
+    <path d="M0 700 Q300 650 620 690 Q900 726 1200 680 L1200 800 L0 800 Z" fill="#addb89"/>
+    <!-- a soft earth path that leads to the middle -->
+    <path d="M440 800 Q500 720 560 680 Q620 640 700 600 Q740 584 790 588 Q760 612 740 650 Q712 712 780 800 Z" fill="#ecd7ae"/>
+    <!-- a few calm grass tufts -->
+    <g fill="none" stroke="#7cbf62" stroke-width="6" stroke-linecap="round">
+      <path d="M340 640 q-2 -14 -10 -20 M346 640 q4 -14 12 -18"/>
+      <path d="M880 620 q-2 -14 -10 -20 M886 620 q4 -14 12 -18"/>
+      <path d="M260 740 q-2 -14 -10 -20 M266 740 q4 -14 12 -18"/>
+      <path d="M940 760 q-2 -14 -10 -20 M946 760 q4 -14 12 -18"/>
+    </g>
+  </g>
+
+  <g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- near left: a big beech -->
+    <g id="scene-near-left">
+      <path d="M72 800 L88 420 Q92 398 112 398 L128 398 Q150 400 152 424 L168 800 Z" fill="#b0784a" stroke="none"/>
+      <g clip-path="url(#scene-forest-trunk-clip)" stroke="none">
+        <rect x="120" y="380" width="60" height="440" fill="#95623a"/>
+      </g>
+      <path d="M72 800 L88 420 Q92 398 112 398 L128 398 Q150 400 152 424 L168 800" fill="none"/>
+      <path d="M148 480 Q190 450 220 380 M94 510 Q60 480 40 420" fill="none" stroke-width="28"/>
+      <path d="M148 480 Q190 450 220 380 M94 510 Q60 480 40 420" fill="none" stroke="#b0784a" stroke-width="12"/>
+      <path d="M-40 384 Q-60 300 4 282 Q-6 200 84 190 Q116 112 204 140 Q262 100 312 160 Q372 170 362 240 Q402 292 340 340 Q330 402 260 392 Q220 440 160 410 Q110 450 60 410 Q0 440 -40 384 Z" fill="#3cae6c" stroke="none"/>
+      <g clip-path="url(#scene-forest-crown-clip)" stroke="none">
+        <path d="M-40 384 Q-60 300 4 282 Q-6 200 84 190 Q116 112 204 140 Q262 100 312 160 Q372 170 362 240 Q402 292 340 340 Q330 402 260 392 Q220 440 160 410 Q110 450 60 410 Q0 440 -40 384 Z" transform="translate(-16 -22)" fill="#6cc48a"/>
+      </g>
+      <path d="M-40 384 Q-60 300 4 282 Q-6 200 84 190 Q116 112 204 140 Q262 100 312 160 Q372 170 362 240 Q402 292 340 340 Q330 402 260 392 Q220 440 160 410 Q110 450 60 410 Q0 440 -40 384 Z" fill="none"/>
+      <!-- a fern and two flowers at its foot -->
+      <g fill="#3cae6c" stroke-width="6">
+        <path d="M200 780 Q206 720 250 690 Q236 740 214 784 Z"/>
+        <path d="M214 784 Q250 740 300 734 Q266 770 222 790 Z"/>
+        <path d="M196 784 Q170 734 186 690 Q206 740 206 784 Z"/>
+      </g>
+      <g stroke-width="5">
+        <path d="M330 760 v-30 M362 770 v-24" fill="none"/>
+        <circle cx="330" cy="724" r="10" fill="#ffffff"/>
+        <circle cx="362" cy="742" r="9" fill="#ffffff"/>
+        <circle cx="330" cy="724" r="3.5" fill="#ffc83a" stroke="none"/>
+        <circle cx="362" cy="742" r="3" fill="#ffc83a" stroke="none"/>
+      </g>
+    </g>
+
+    <!-- near right: a tall spruce with soft, rounded tiers, and two mushrooms -->
+    <g id="scene-near-right">
+      <rect x="1086" y="700" width="36" height="100" rx="10" fill="#95623a"/>
+      <g fill="#2f8a5a">
+        <path d="M976 726 Q1030 640 1092 568 Q1104 554 1116 568 Q1178 640 1232 726 Q1104 750 976 726 Z"/>
+        <path d="M1000 598 Q1046 510 1092 430 Q1104 414 1116 430 Q1162 510 1208 598 Q1104 618 1000 598 Z"/>
+        <path d="M1026 472 Q1060 380 1092 296 Q1104 276 1116 296 Q1148 380 1182 472 Q1104 490 1026 472 Z"/>
+      </g>
+      <path d="M1086 320 Q1070 380 1056 440 M1080 460 Q1060 520 1040 572 M1074 590 Q1050 650 1024 700" fill="none" stroke="#3f9e68" stroke-width="8"/>
+      <g stroke-width="6">
+        <rect x="964" y="736" width="16" height="26" rx="6" fill="#fff9ee"/>
+        <path d="M946 740 Q948 712 972 710 Q996 712 998 740 Z" fill="#e5484d"/>
+        <circle cx="964" cy="726" r="4" fill="#ffffff" stroke="none"/>
+        <circle cx="982" cy="728" r="3" fill="#ffffff" stroke="none"/>
+        <rect x="1006" y="748" width="12" height="18" rx="5" fill="#fff9ee"/>
+        <path d="M994 752 Q996 732 1012 730 Q1028 732 1030 752 Z" fill="#e5484d"/>
+        <circle cx="1012" cy="742" r="3" fill="#ffffff" stroke="none"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- where the animal stands (code can place any animal here, scale 1, paws on y 688) -->
+  <ellipse id="reveal-animal-spot" cx="590" cy="688" rx="150" ry="11" fill="#3b2f2c" opacity="0"/>
+
+  <!-- the revealed animal: the wolf, exactly as animal-wolf.svg, with prefixed clip ids -->
+  <g id="reveal-animal" transform="translate(400 330)">
+    <ellipse cx="182" cy="358" rx="150" ry="11" fill="#3b2f2c" opacity="0.1"/>
+    <g transform="translate(-12 0)" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <g fill="#8a847e">
+        <path d="M204 226 Q204 300 208 340 Q206 356 222 356 L242 356 Q254 356 250 344 Q242 338 236 334 Q234 290 238 226 Z"/>
+        <path d="M130 222 Q126 264 150 288 Q156 294 154 304 L150 340 Q148 356 164 356 L184 356 Q196 356 192 344 Q184 340 178 336 L180 296 Q186 262 180 228 Z"/>
+      </g>
+      <g>
+        <path d="M86 178 Q54 186 46 232 Q40 282 52 318 Q62 334 76 320 Q88 290 88 250 Q88 214 100 188 Z" fill="#a59f99" stroke="none"/>
+        <g clip-path="url(#scene-wolf-tail-clip)" stroke="none">
+          <path d="M30 170 Q70 180 104 176 L104 214 Q74 206 30 216 Z" fill="#77716c"/>
+          <rect x="30" y="292" width="80" height="50" fill="#5b5550"/>
+        </g>
+        <path d="M86 178 Q54 186 46 232 Q40 282 52 318 Q62 334 76 320 Q88 290 88 250 Q88 214 100 188 Z" fill="none"/>
+      </g>
+      <g fill="#a59f99">
+        <path d="M246 220 Q248 300 250 340 Q248 358 264 358 L286 358 Q298 358 294 346 Q284 340 278 336 Q276 290 282 220 Z"/>
+        <path d="M78 206 Q74 262 102 286 Q110 292 108 304 L104 342 Q102 358 118 358 L140 358 Q152 358 148 346 Q140 342 134 338 L136 296 Q142 262 140 214 Z"/>
+      </g>
+      <path d="M98 174 Q160 160 230 164 Q258 160 270 118 L322 150 Q328 202 302 236 Q288 254 252 262 Q170 274 108 262 Q72 252 68 220 Q66 184 98 174 Z" fill="#a59f99" stroke="none"/>
+      <g clip-path="url(#scene-wolf-torso-clip)" stroke="none">
+        <rect x="60" y="110" width="280" height="170" fill="#8a847e"/>
+        <path d="M98 174 Q160 160 230 164 Q258 160 270 118 L322 150 Q328 202 302 236 Q288 254 252 262 Q170 274 108 262 Q72 252 68 220 Q66 184 98 174 Z" transform="translate(-6 -12)" fill="#a59f99"/>
+        <path d="M92 150 Q170 140 262 146 L258 186 Q170 178 88 194 Z" fill="#77716c"/>
+        <ellipse cx="176" cy="278" rx="100" ry="24" fill="#f2ece4"/>
+        <path d="M300 160 Q330 180 320 220 Q306 250 270 258 Q296 222 300 160 Z" fill="#f2ece4"/>
+      </g>
+      <path d="M98 174 Q160 160 230 164 Q258 160 270 118 M322 150 Q328 202 302 236 Q288 254 252 262 Q170 274 108 262 Q72 252 68 220 Q66 184 98 174" fill="none"/>
+      <path d="M140 214 Q150 246 130 270 M244 224 Q240 244 250 258" fill="none" stroke-width="6"/>
+      <g transform="translate(282 176) scale(1.12) translate(-282 -176)" stroke-width="7.14">
+        <path d="M306 104 Q312 68 326 58 Q338 76 336 112 Z" fill="#8a847e"/>
+        <path d="M264 116 Q262 78 276 62 Q294 70 306 106 Z" fill="#a59f99"/>
+        <path d="M274 106 Q274 88 280 80 Q290 88 294 102 Z" fill="#f2ece4" stroke="none"/>
+        <path d="M252 150 Q244 104 292 96 Q342 94 350 136 Q354 176 318 188 Q286 196 266 184 Q256 178 252 150 Z" fill="#a59f99" stroke="none"/>
+        <g clip-path="url(#scene-wolf-head-clip)" stroke="none">
+          <path d="M250 150 Q280 156 300 150 Q330 140 356 150 L356 200 L250 200 Z" fill="#f2ece4"/>
+          <path d="M250 112 Q290 92 340 104 L340 86 L250 86 Z" fill="#8a847e"/>
+        </g>
+        <path d="M252 150 Q244 104 292 96 Q342 94 350 136 Q354 176 318 188 Q286 196 266 184 Q256 178 252 150 Z" fill="none"/>
+        <path d="M318 132 Q352 126 370 138 Q384 150 378 164 Q370 176 344 176 Q318 176 304 166 Z" fill="#f2ece4" stroke="none"/>
+        <g clip-path="url(#scene-wolf-muzzle-clip)" stroke="none">
+          <path d="M300 122 Q342 118 386 136 L386 146 Q344 142 300 148 Z" fill="#a59f99"/>
+        </g>
+        <path d="M318 132 Q352 126 370 138 Q384 150 378 164 Q370 176 344 176 Q324 176 310 170" fill="none"/>
+        <ellipse cx="374" cy="148" rx="11" ry="9" fill="#3b2f2c" stroke="none"/>
+        <circle cx="370" cy="145" r="3" fill="#ffffff" stroke="none"/>
+        <path d="M372 162 Q360 170 346 166" fill="none" stroke-width="5.36"/>
+        <ellipse cx="292" cy="160" rx="11" ry="6" fill="#ffb3c0" stroke="none"/>
+        <g stroke="none">
+          <ellipse cx="290" cy="136" rx="11" ry="13" fill="#3b2f2c"/>
+          <circle cx="286" cy="131" r="4.5" fill="#ffffff"/>
+          <circle cx="294" cy="141" r="2" fill="#ffffff"/>
+          <ellipse cx="326" cy="134" rx="10" ry="12.5" fill="#3b2f2c"/>
+          <circle cx="322" cy="129" r="4.2" fill="#ffffff"/>
+          <circle cx="330" cy="139" r="1.9" fill="#ffffff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

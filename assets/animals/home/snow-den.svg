@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Den dug in a snowdrift (hobarlang): polar bear. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A big white snowdrift under a pale sky with ice hills; a round den entrance dug into it, with a pale blue snow lip.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-snow-den-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-snow-den-c1"><path d="M-10 310 L-10 210 Q40 110 170 90 Q300 80 360 150 Q410 190 410 230 L410 310 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-snow-den-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 170 L40 140 L90 150 L130 120 L170 160 V300 H0 Z" fill="#b4cde4"/>
+      <path d="M240 170 L290 130 L340 146 L400 110 V300 H240 Z" fill="#dff1ff"/>
+      <g clip-path="url(#home-snow-den-c1)"><path d="M-10 310 L-10 210 Q40 110 170 90 Q300 80 360 150 Q410 190 410 230 L410 310 Z" fill="#dff1ff"/><path d="M-10 310 L-10 210 Q40 110 170 90 Q300 80 360 150 Q410 190 410 230 L410 310 Z" transform="translate(12 12)" fill="#f3f8fd"/></g><path d="M-10 310 L-10 210 Q40 110 170 90 Q300 80 360 150 Q410 190 410 230 L410 310 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M-10 260 Q200 240 410 262 V310 H-10 Z" fill="#dff1ff"/>
+      <path d="M-10 260 Q200 240 410 262" fill="none" stroke="#b4cde4" stroke-width="5"/>
+      <path d="M130 262 Q128 176 200 170 Q272 176 270 262 Z" fill="#b4cde4" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M150 262 Q150 196 200 192 Q250 196 250 262 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M80 150 q20 -8 40 -4 M260 120 q20 -2 36 6 M320 200 q14 4 24 14" fill="none" stroke="#b4cde4" stroke-width="5"/>
+      <path d="M20 290 q20 -8 40 0 M330 290 q20 -8 40 0" fill="none" stroke="#b4cde4" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

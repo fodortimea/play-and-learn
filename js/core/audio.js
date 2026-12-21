@@ -5,6 +5,11 @@
    API
      unlock()          call from a real key press, click or tap (browsers allow sound only after one)
      useFiles(map)     optional recorded files: { name: 'relative/path.m4a' }
+     loadClip(path)    -> Promise<boolean>  fetch + decode a recorded clip once (cached); false on failure, never rejects.
+                       Before unlock it waits for the first unlock, then loads (one fetch, however often it is asked)
+     playClip(path)    -> Promise<void>     play a clip (through the same quiet master gain); resolves when it has finished, or
+                       at once if sound is off, the clip is not loaded, or the context is not running. A clip already playing
+                       is stopped first, so repeated presses never stack
      play(name)        name: 'move' | 'tap' | 'correct' | 'wrong' | 'pop' | 'celebrate'; never throws
    Respects the sound on/off setting. Nothing here is loud: everything goes through a quiet master gain.
 */
@@ -32,10 +37,15 @@ function context() {
   return ctx;
 }
 
+const clips = new Map();     // path -> Promise<AudioBuffer|null>
+const clipWaiting = [];     // loadClip calls made before the context existed
+let clipSource = null;      // { src, done } of the clip playing now
+
 export function unlock() {
   const c = context();
   if (!c) return;
   if (c.state === 'suspended') c.resume().catch(() => {});
+  while (clipWaiting.length) clipWaiting.shift()(c);
   if (pending) {
     const files = pending;
     pending = null;
@@ -59,6 +69,42 @@ async function loadFiles(c, files) {
       buffers.set(name, await c.decodeAudioData(await res.arrayBuffer()));
     } catch (e) { /* this effect keeps its generated sound */ }
   }));
+}
+
+export function loadClip(path) {
+  if (!clips.has(path)) {
+    clips.set(path, new Promise((resolve) => {
+      const run = async (c) => {
+        try {
+          const res = await fetch(path);
+          resolve(res.ok ? await c.decodeAudioData(await res.arrayBuffer()) : null);
+        } catch (e) { resolve(null); }
+      };
+      if (ctx) run(ctx);
+      else clipWaiting.push(run);
+    }));
+  }
+  return clips.get(path).then((buf) => buf !== null);
+}
+
+export async function playClip(path) {
+  if (clipSource) { clipSource.stop(); }
+  if (!isSoundOn()) return;
+  const c = ctx;
+  if (!c || c.state !== 'running' || !clips.has(path)) return;
+  const buf = await clips.get(path);
+  if (!buf) return;
+  await new Promise((resolve) => {
+    try {
+      const src = c.createBufferSource();
+      src.buffer = buf;
+      src.connect(master);
+      const mine = { stop() { try { src.stop(); } catch (e) { /* already over */ } resolve(); } };
+      clipSource = mine;
+      src.onended = () => { if (clipSource === mine) clipSource = null; resolve(); };
+      src.start();
+    } catch (e) { resolve(); }
+  });
 }
 
 /* One soft note: sine/triangle with a quick fade-in and a smooth fade-out (no clicks, nothing harsh). */

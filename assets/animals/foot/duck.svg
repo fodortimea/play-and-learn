@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Duck footprints (kacsa nyoma): a short waddling trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code bird-webbed. Telling features: three forward toes JOINED BY WEBBING (the print is a filled triangle
+       with a scalloped front edge curving in between the toe tips), the toes as deeper lines inside it, a tiny dot
+       of a hind toe behind, small claw marks at the tips, and a strong pigeon-toed waddle (toes turned in).
+       About 80 wide and 82 long; smaller than the goose's.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-duck-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one left foot, toes up, centred on 0 0, drawn at scale 1: the web and toes get an ink layer 10 wider than
+         the pressed layer on top (outline 5); toe lines and claw marks 5. -->
+    <g id="foot-duck-print" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 4 L-29 -33 Q-10 -30 0 -48 Q10 -30 29 -33 Z" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="10"/>
+      <path d="M0 4 L0 -48 M-29 -33 L0 0 L29 -33" fill="none" stroke="#3b2f2c" stroke-width="18"/>
+      <path d="M0 4 L-29 -33 Q-10 -30 0 -48 Q10 -30 29 -33 Z" fill="#8f6947"/>
+      <path d="M0 4 L0 -48 M-29 -33 L0 0 L29 -33" fill="none" stroke="#8f6947" stroke-width="8"/>
+      <path d="M0 -8 L0 -42 M-5 -7 L-24 -28 M5 -7 L24 -28" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+      <ellipse cx="-6" cy="17" rx="3.5" ry="4.5" fill="#8f6947" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M0 -61 L0 -66 M-37.6 -42.8 L-40.9 -46.5 M37.6 -42.8 L40.9 -46.5" fill="none" stroke="#3b2f2c" stroke-width="5"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-duck-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, waddling up and to the right: left foot, then right foot (mirrored), toes turned in -->
+  <g id="foot-prints">
+    <use href="#foot-duck-print" transform="translate(134 186) rotate(16)"/>
+    <use href="#foot-duck-print" transform="translate(266 108) rotate(-4) scale(-1 1)"/>
+  </g>
+</svg>

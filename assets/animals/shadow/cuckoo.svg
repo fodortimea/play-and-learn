@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: cuckoo (kakukk), perched on a branch, side view facing right. Original art for play-and-learn (A-A1a),
+       drawn directly as a silhouette (not traced). One flat ink fill. Branch on y 358.
+       Telling features (vs dove and magpie): slim, long body held level, small head, slightly down-curved bill, long
+       pointed wings drooping below the body, very long rounded tail (as long as the body) held a little raised,
+       short legs on a branch.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- branch with a twig -->
+    <path d="M150 349 L376 349 M330 349 L352 326" fill="none" stroke-width="18"/>
+    <!-- short legs gripping the branch -->
+    <path d="M236 300 L238 336 M262 298 L266 336" fill="none" stroke-width="12"/>
+    <ellipse cx="240" cy="338" rx="13" ry="6"/>
+    <ellipse cx="268" cy="338" rx="13" ry="6"/>
+    <!-- very long tail, a little raised -->
+    <path d="M176 270 L36 236 Q24 248 34 260 L176 300 Z"/>
+    <!-- slim body -->
+    <path d="M150 284 Q186 252 248 240 Q300 230 322 244 Q332 270 302 290 Q262 312 204 310 Q168 306 150 284 Z"/>
+    <!-- long pointed wing drooping below the body -->
+    <path d="M270 258 Q214 280 166 330 Q190 334 236 304 Q262 288 276 276 Z"/>
+    <!-- small head, slightly down-curved bill -->
+    <circle cx="320" cy="232" r="23"/>
+    <path d="M336 224 Q356 226 364 240 Q350 238 338 240 Z"/>
+  </g>
+</svg>

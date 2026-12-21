@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Sheep footprints (juh nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code hoof-cloven. Telling features: a hoof SPLIT into two halves with a narrow, even gap, no dewclaw
+       marks; the halves are slim with blunt-pointed tips that lean towards each other, so the print is a small
+       heart shape. Small: about 60 wide and 76 long (the cow print is almost twice as big).
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-sheep-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one hoof half (the right toe), toes up; the left toe is its mirror. Scale 1 (outline 5) -->
+    <path id="foot-sheep-half" fill="#8f6947" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round"
+          d="M4 -34 Q8 -42 14 -36 Q27 -20 29 4 Q30 26 22 34 Q14 41 7 36 Q3 32 4 18 Q5 0 4 -16 Q3 -28 4 -34 Z"/>
+    <g id="foot-sheep-print">
+      <use href="#foot-sheep-half"/>
+      <use href="#foot-sheep-half" transform="scale(-1 1)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-sheep-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-sheep-print" transform="translate(134 188) rotate(6)"/>
+    <use href="#foot-sheep-print" transform="translate(266 110) rotate(6)"/>
+  </g>
+</svg>

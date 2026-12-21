@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: brown hare (mezei nyúl), poised on all fours, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs rabbit, which sits hunched like a loaf): standing up on long, thin, shaped front legs with
+       daylight under the belly, long powerful hind legs with a very long hind foot, a lean body, very long ears held up
+       and back (longer than the rabbit's), small tail held up.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- very long ears, held up and back -->
+    <ellipse cx="268" cy="126" rx="15" ry="76" transform="rotate(-24 268 126)"/>
+    <ellipse cx="292" cy="130" rx="14" ry="72" transform="rotate(-8 292 130)"/>
+    <!-- small tail held up -->
+    <circle cx="96" cy="230" r="14"/>
+    <!-- lean body, raised -->
+    <path d="M108 268 Q100 212 150 198 Q220 186 270 210 Q300 226 302 258 Q292 284 252 286 L170 292 Q116 296 108 268 Z"/>
+    <!-- long hind leg: big haunch, shin, very long hind foot -->
+    <ellipse cx="152" cy="282" rx="56" ry="50" transform="rotate(-10 152 282)"/>
+    <path d="M110 300 Q104 330 116 344" fill="none" stroke-width="26"/>
+    <path d="M110 347 L206 347" fill="none" stroke-width="14"/>
+    <!-- thin but shaped front legs: elbow, wrist, paw -->
+    <path d="M 266.4 252 Q 266.6 282.9 262.5 309.4 L 261 334.1 Q 261.9 341.3 265.4 344.1 Q 269.9 348.6 266.7 354 L 250 354 Q 247 354 248.7 345 L 252 332.3 L 254 309.4 Q 254.8 274.1 251.3 252 Z"/>
+    <path d="M 299.3 252 Q 302.1 282.9 300.3 309.4 L 301.8 334.1 Q 303.5 341.3 307.3 344.1 Q 312.4 348.6 309.7 354 L 293.1 354 Q 290.1 354 290.7 345 L 292.4 332.3 L 291.8 309.4 Q 289.5 274.1 284.2 252 Z"/>
+    <!-- head, blunt nose -->
+    <ellipse cx="306" cy="206" rx="36" ry="28" transform="rotate(18 306 206)"/>
+    <circle cx="336" cy="224" r="14"/>
+  </g>
+</svg>

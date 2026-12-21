@@ -1,0 +1,325 @@
+/* Animal Detective (js/games/animals.js). Tokens from tokens.css only.
+
+   Layout (one grid, no fixed frame): the stage holds .an = two rows.
+     row 1  the puppy and its speech bubble with the clue(s), as a group centred over the cards: takes what is left
+     row 2  the suspect cards, as big as the screen allows (--card)
+   TV and desktop: one row of 3 or 4 cards (about 36% of the height). Tablet held upright: a 2-wide grid (2 x 2, or 2 + 1 centred).
+   Reveal: .an-reveal fills the whole .an, the cards and the clue go hidden (hidden = not focusable) behind it. */
+
+.an {
+  --vh: 100vh;
+  --gap: var(--space-4);
+  --row-gap: var(--space-5);
+  --n: 3;
+  --card: min(calc(var(--unit) * 36), calc((100vw - var(--space-4) * 2 - var(--gap) * (var(--n) - 1)) / var(--n)));
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  row-gap: var(--row-gap);
+  justify-items: center;
+}
+@supports (height: 100dvh) {
+  .an { --vh: 100dvh; }
+}
+.an[data-count="4"] { --n: 4; }
+
+@media (max-aspect-ratio: 11/10) {
+  .an__top { --puppy: min(100cqh, calc(var(--unit) * 28)); }
+  /* three clues need the width: a small puppy and a tighter bubble keep each clue card about 200 px wide on a 820 px screen */
+  .an[data-clues="3"] .an__top { --puppy: min(100cqh, calc(var(--unit) * 14)); --pad-in: var(--space-1); }
+  .an {
+    --card: min(calc((100vw - var(--space-4) * 2 - var(--gap)) / 2),
+                calc((var(--vh) - var(--size-icon-btn) - var(--space-4) * 5 - var(--unit) * 28) / 2));
+  }
+  .an .an__cards { width: calc(var(--card) * 2 + var(--gap)); min-height: calc(var(--card) * 2 + var(--gap)); }
+}
+
+/* ---------- top: the puppy and its bubble ---------- */
+/* The group (puppy + bubble) is centred over the cards. .an__top is a size container: the clue size --sh is worked out from its
+   width and height so that 1, 2 or 3 clue cards (4 : 3) always fit next to the puppy, at every screen. */
+.an__top {
+  --nc: 1;
+  --pad-in: var(--space-2);                                 /* the bubble's padding */
+  --pad: calc(var(--pad-in) + var(--unit) * 0.6);           /* padding and border */
+  --puppy: min(100cqh, calc(var(--unit) * 42));
+  --sh: max(calc(var(--unit) * 8),
+            min(calc((100cqw - var(--puppy) - var(--space-4) - var(--pad) * 2 - var(--space-2) * (var(--nc) - 1)) / var(--nc) * 0.75),
+                calc(100cqh - var(--pad) * 2),
+                calc(var(--unit) * 50 - var(--pad) * 2)));
+  --bw: calc(var(--sh) * 4 / 3 * var(--nc) + var(--space-2) * (var(--nc) - 1) + var(--pad) * 2);   /* the bubble's width */
+  position: relative;
+  container-type: size;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.an[data-clues="2"] .an__top { --nc: 2; }
+.an[data-clues="3"] .an__top { --nc: 3; }
+.an__puppy {
+  flex: none;
+  height: var(--puppy);
+  aspect-ratio: 1;
+}
+.an__puppy-img { width: 100%; height: 100%; object-fit: contain; animation: an-bob var(--dur-drift) var(--ease-soft) infinite alternate; }
+.an[data-phase="wait"] .an__puppy-img { animation: an-sniff calc(var(--dur-slow) * 2.5) var(--ease-soft) infinite alternate; transform-origin: 50% 90%; }
+@keyframes an-bob { from { transform: translateY(0); } to { transform: translateY(calc(var(--unit) * -0.8)); } }
+@keyframes an-sniff { from { transform: rotate(-3deg); } to { transform: rotate(2deg) translateY(calc(var(--unit) * -0.6)); } }
+
+/* the loading dots sit where the bubble will be */
+.an__wait {
+  position: absolute;
+  top: 50%;
+  left: calc(50% - (var(--puppy) + var(--space-4) + var(--bw)) / 2 + var(--puppy) + var(--space-4) + var(--bw) / 2);
+  translate: -50% -50%;
+  animation: an-in var(--dur-slow) var(--ease-out) var(--dur-slow) backwards;
+}
+
+.an-bubble {
+  position: relative;
+  flex: none;
+  display: flex;
+  padding: var(--pad-in);
+  background: var(--c-surface);
+  border: calc(var(--unit) * 0.6) solid var(--c-ink);
+  border-radius: var(--r-l);
+  box-shadow: var(--shadow-2);
+  cursor: pointer;
+}
+.an[data-phase="wait"] .an-bubble { visibility: hidden; }
+.an:not([data-phase="wait"]) .an-bubble { animation: an-in var(--dur-slow) var(--ease-out) backwards; }
+/* the tail towards the puppy: an ink triangle with a white one on top of it */
+.an-bubble::before,
+.an-bubble::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  transform: translateY(-50%);
+}
+.an-bubble::before {
+  left: calc(var(--unit) * -2.6);
+  border-width: calc(var(--unit) * 1.8) calc(var(--unit) * 2.6) calc(var(--unit) * 1.8) 0;
+  border-color: transparent var(--c-ink) transparent transparent;
+}
+.an-bubble::after {
+  left: calc(var(--unit) * -1.6);
+  border-width: calc(var(--unit) * 1.2) calc(var(--unit) * 2) calc(var(--unit) * 1.2) 0;
+  border-color: transparent var(--c-surface) transparent transparent;
+}
+.an-bubble.is-pulse { animation: an-pulse calc(var(--dur-slow) * 2) var(--ease-pop) 1; }
+@keyframes an-pulse {
+  40% { transform: scale(1.05); box-shadow: var(--shadow-3); }
+}
+
+.an-clues { display: flex; gap: var(--space-2); }
+.an-clue {
+  position: relative;
+  flex: none;
+  height: var(--sh);
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-m);
+  overflow: hidden;
+}
+.an-clue__img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
+.an-cover__frame { stroke: var(--c-ink); }
+.an-cover__rim { fill: var(--c-sun); }
+.an-cover__glint { stroke: var(--c-surface); }
+
+/* the sound clue: a big speaker button; its waves move while the recording plays */
+.an-clue--sound {
+  padding: 0;
+  background: var(--tile-soft);
+  color: var(--tile);
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.an-clue__sound-art { display: block; height: 62%; aspect-ratio: 1; }
+.an-wave { opacity: 0.45; transition: opacity var(--dur-base) var(--ease-soft); }
+.an-clue--sound.is-playing .an-wave { opacity: 1; animation: an-wave calc(var(--dur-slow) * 1.5) var(--ease-soft) infinite alternate; }
+.an-clue--sound.is-playing .an-wave--2 { animation-delay: var(--dur-base); }
+@keyframes an-wave { from { opacity: 0.3; } to { opacity: 1; } }
+
+/* ---------- star 3: the clue strip ---------- */
+/* a fixed slot per clue, so nothing moves when a card arrives; every kind has the same frame (the cards' own ink outline) */
+.an-slot {
+  position: relative;
+  flex: none;
+  height: var(--sh);
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-m);
+  background: var(--c-surface-soft);
+  box-shadow: inset 0 0 0 calc(var(--unit) * 0.4) var(--c-line);
+}
+.an-slot .an-clue {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  transform: translateY(var(--space-2)) scale(0.96);
+  transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.an-slot .an-clue.is-in { opacity: 1; transform: none; }
+/* a filled slot shows no placeholder frame. The drawn pictures carry their own ink outline; the magnifier cover and the sound
+   card get the same box and outline, so all three kinds look like siblings */
+.an-slot:has(.an-clue.is-in) { background: none; box-shadow: none; }
+.an-slot .an-clue--sound,
+.an-slot .an-clue:has(.an-clue__cover) { border: calc(var(--unit) * 0.6) solid var(--c-ink); }
+.an-slot .an-clue:has(.an-clue__cover) { background: var(--c-surface-soft); }
+/* the card being spoken or tapped lifts gently */
+.an-slot .an-clue.is-in.is-speaking { transform: scale(1.06); box-shadow: var(--shadow-3); z-index: 1; }
+/* "this clue does not fit that animal": a soft amber outline and a small nudge, no red, no cross */
+.an-slot .an-clue.is-in.is-ruled {
+  box-shadow: 0 0 0 var(--ring-gap) var(--c-surface), 0 0 0 calc(var(--ring-gap) + var(--ring-width) * 0.6) var(--c-sun-deep);
+  animation: an-nudge calc(var(--dur-slow) * 2) var(--ease-soft) 1;
+  z-index: 1;
+}
+@keyframes an-nudge {
+  25% { transform: translateX(calc(var(--unit) * -0.5)); }
+  75% { transform: translateX(calc(var(--unit) * 0.5)); }
+}
+
+.an-missing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: var(--c-surface-soft);
+  color: var(--c-line);
+  border-radius: var(--r-m);
+}
+.an-missing svg { width: 40%; height: 40%; }
+
+/* ---------- bottom: the suspects ---------- */
+.an__cards {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  justify-content: center;
+  gap: var(--gap);
+  min-height: var(--card);
+}
+.an-card {
+  width: var(--card);
+  height: var(--card);
+  padding: var(--space-2);
+  border-radius: var(--r-l);
+  animation: an-in var(--dur-slow) var(--ease-out) backwards;
+}
+.an-card:nth-child(2) { animation-delay: var(--dur-fast); }
+.an-card:nth-child(3) { animation-delay: calc(var(--dur-fast) * 2); }
+.an-card:nth-child(4) { animation-delay: calc(var(--dur-fast) * 3); }
+.an-card__img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: var(--r-m); pointer-events: none; }
+
+/* ruled out: calm and quiet, still there */
+.an .btn.an-card.is-wrong {
+  opacity: 0.38;
+  filter: saturate(0.4);
+  transform: none;
+  box-shadow: var(--shadow-1);
+  cursor: default;
+}
+.an .btn.an-card.is-away { opacity: 0.5; filter: saturate(0.6); }
+/* the right one */
+.an .btn.an-card.is-right,
+body:not(.using-pointer) .an .btn.an-card.is-right.is-focused {
+  opacity: 1;
+  filter: none;
+  transform: scale(var(--focus-scale));
+  box-shadow: 0 0 0 var(--ring-gap) var(--c-surface),
+              0 0 0 calc(var(--ring-gap) + var(--ring-width)) var(--c-right),
+              0 0 calc(var(--unit) * 3) calc(var(--ring-gap) + var(--ring-width) + var(--unit) * 0.6) var(--c-right-glow);
+}
+
+/* the suspects are on screen from the start but inert until the last clue was presented: slightly softened, no focus ring */
+.an[data-hold] .btn.an-card { opacity: 0.86; cursor: default; }
+body:not(.using-pointer) .an[data-hold] .btn.an-card.is-focused { transform: none; box-shadow: var(--shadow-2); }
+
+@keyframes an-in { from { opacity: 0; transform: translateY(var(--space-2)); } }
+
+/* ---------- the reveal ---------- */
+
+.an-reveal {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  border-radius: var(--r-l);
+  background: var(--c-ink);
+  box-shadow: var(--shadow-3);
+  opacity: 0;
+  transition: opacity calc(var(--dur-slow) * 2) var(--ease-soft);
+}
+.an-reveal.is-in { opacity: 1; }
+.an-reveal__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.an-reveal.is-in .an-reveal__img { animation: an-zoom calc(var(--dur-drift) * 3) var(--ease-soft) forwards; }
+/* the slow zoom crops into the photo (object-view-box) instead of scaling the box, so the layout never grows past the stage;
+   a browser without object-view-box simply shows the photo still */
+@keyframes an-zoom { from { object-view-box: inset(0); } to { object-view-box: inset(6%); } }
+
+.an-reveal__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: linear-gradient(to top, var(--c-scrim), transparent);
+}
+.an-reveal__puppy-wrap { flex: none; width: calc(var(--unit) * 24); aspect-ratio: 1; }
+.an-reveal__puppy { display: block; width: 100%; height: 100%; object-fit: contain; animation: an-bob var(--dur-drift) var(--ease-soft) infinite alternate; }
+.an-reveal__name {
+  padding-bottom: var(--space-3);
+  color: var(--c-surface);
+  font-size: var(--fs-title);
+  font-weight: var(--fw-strong);
+}
+
+.an-next {
+  position: absolute;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  width: calc(var(--size-icon-btn) * 1.7);
+  height: calc(var(--size-icon-btn) * 1.7);
+  padding: calc(var(--size-icon-btn) * 0.46);
+  border-radius: var(--r-pill);
+  background: var(--c-primary);
+  color: var(--c-on-primary);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--dur-slow) var(--ease-soft), visibility 0s linear var(--dur-slow), transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+}
+.an .btn.an-next,
+body:not(.using-pointer) .an .btn.an-next.is-focused { z-index: 3; }   /* above the reveal, also while focused (the core focus rule sets z-index 1) */
+.an-next.is-in { opacity: 1; visibility: visible; transition-delay: 0s; }
+
+/* while the reveal shows, the cards and the clue are hidden and so not focusable */
+.an[data-phase="reveal"] .an__top,
+.an[data-phase="reveal"] .an__cards {
+  visibility: hidden;
+  transition: visibility 0s linear calc(var(--dur-slow) * 2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .an__puppy-img, .an-reveal__puppy, .an[data-phase="wait"] .an__puppy-img,
+  .an-bubble, .an:not([data-phase="wait"]) .an-bubble, .an-bubble.is-pulse, .an-card, .an__wait, .an-slot .an-clue.is-in.is-ruled,
+  .an-reveal.is-in .an-reveal__img, .an-clue--sound.is-playing .an-wave { animation: none; }
+  .an-bubble.is-pulse { box-shadow: var(--shadow-3); }
+  .an-slot .an-clue.is-in.is-speaking { transform: none; }
+}

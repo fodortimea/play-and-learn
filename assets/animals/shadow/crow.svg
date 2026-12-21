@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: hooded crow (dolmányos varjú), standing on the ground, side view facing right. Original art for
+       play-and-learn (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs dove and magpie): upright stance, flat head, long heavy bill (deep at the base, as long as the
+       head), shaggy throat, longer legs with feathered thighs, medium tail angled down.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- longer legs with feathered thighs, toes -->
+    <g fill="none" stroke-width="12">
+      <path d="M232 280 L226 348"/>
+      <path d="M258 278 L264 348"/>
+      <path d="M206 352 L246 352 M246 352 L286 352" stroke-width="10"/>
+      <path d="M226 352 L212 346 M264 352 L250 346" stroke-width="9"/>
+    </g>
+    <ellipse cx="246" cy="282" rx="24" ry="14"/>
+    <!-- medium tail angled down -->
+    <path d="M160 282 L84 324 Q78 338 92 340 L176 302 Z"/>
+    <!-- upright body -->
+    <path d="M130 300 Q156 248 212 212 Q258 184 290 192 Q318 210 308 250 Q294 284 250 292 Q196 304 150 314 Z"/>
+    <!-- thick neck, shaggy throat -->
+    <path d="M262 200 Q272 170 286 150 L334 156 Q336 188 318 222 Z"/>
+    <!-- flat head -->
+    <path d="M276 172 Q282 144 310 142 L334 148 L338 182 L300 196 Z"/>
+    <!-- long heavy bill -->
+    <path d="M330 146 Q372 152 386 170 Q370 184 334 186 Z"/>
+  </g>
+</svg>

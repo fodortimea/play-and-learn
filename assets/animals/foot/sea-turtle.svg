@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Sea turtle track (tengeri teknos nyoma): a turtle crawling over soft ground. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code flipper-track. Telling features: a wide track like a TRACTOR's: the shell's belly drags a smooth
+       band down the middle, with a thin wavy TAIL-DRAG line in its centre, and on BOTH sides a long row of slanting
+       FLIPPER MARKS in matching pairs, forming V shapes that point the way the turtle went. No toes, no pads.
+       Track about 134 wide. Like every print in the game, it runs "toes up" (up the card, tilted 6 degrees).
+       Ids: foot-ground (the mud card), foot-prints (the track). -->
+  <defs>
+    <clipPath id="foot-sea-turtle-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- the inside of the card frame, so the track never covers the frame -->
+    <clipPath id="foot-sea-turtle-inner-clip"><rect x="8" y="8" width="384" height="284" rx="28"/></clipPath>
+    <!-- one pair of flipper marks, drawn at scale 1: an ink stroke 18 under a pressed stroke 8 (outline 5) -->
+    <g id="foot-sea-turtle-pair" fill="none" stroke-linecap="round">
+      <path stroke="#3b2f2c" stroke-width="18" d="M40 -6 L62 10 M-40 -6 L-62 10"/>
+      <path stroke="#8f6947" stroke-width="8" d="M40 -6 L62 10 M-40 -6 L-62 10"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-sea-turtle-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the track, going up the card -->
+  <g id="foot-prints" clip-path="url(#foot-sea-turtle-inner-clip)">
+    <g transform="translate(200 150) rotate(6)">
+      <!-- the shell drag: a smooth shallow band (wet-mud colour) with an outline 5 -->
+      <path d="M0 -220 L0 220" fill="none" stroke="#3b2f2c" stroke-width="80"/>
+      <path d="M0 -220 L0 220" fill="none" stroke="#b88f66" stroke-width="70"/>
+      <!-- the tail drag: a thin wavy groove, ink 13 under pressed 3 (outline 5) -->
+      <path fill="none" stroke="#3b2f2c" stroke-width="13" stroke-linecap="round"
+            d="M0 -200 Q-6 -180 0 -160 T0 -120 T0 -80 T0 -40 T0 0 T0 40 T0 80 T0 120 T0 160 T0 200"/>
+      <path fill="none" stroke="#8f6947" stroke-width="3" stroke-linecap="round"
+            d="M0 -200 Q-6 -180 0 -160 T0 -120 T0 -80 T0 -40 T0 0 T0 40 T0 80 T0 120 T0 160 T0 200"/>
+      <!-- the flipper marks, a pair every 34 -->
+      <use href="#foot-sea-turtle-pair" transform="translate(0 -170)"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 -136)"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 -102)"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 -68)"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 -34)"/>
+      <use href="#foot-sea-turtle-pair"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 34)"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 68)"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 102)"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 136)"/>
+      <use href="#foot-sea-turtle-pair" transform="translate(0 170)"/>
+    </g>
+  </g>
+</svg>

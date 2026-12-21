@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: dog (kutya), an ordinary medium village / shepherd-type dog standing, side view facing right.
+       Original art for play-and-learn (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs cat and rabbit): long muzzle with a stop, half-pricked ears with the tips folded forward,
+       deep chest and a tucked-up belly, strong jointed legs on oval paws, bushy tail hanging low with a slight upward curve.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: strong; hocks back, wrists in front, oval paws -->
+    <path d="M151.1 200 Q161.6 235.5 146.3 261.6 L128.1 299.5 L126.3 335 Q136.8 335 139.7 346.9 Q141 354 131.5 354 L110.6 354 Q105.9 354 108.5 344.5 L113.3 306.6 Q110.1 299.5 106.9 292.4 Q102 245 99.8 200 Z"/>
+    <path d="M177.1 200 Q193.2 235.5 181.9 261.6 L169.7 299.5 L173.4 335 Q183.8 335 188.5 346.9 Q191 354 181.5 354 L160.6 354 Q155.9 354 157 344.5 L156 306.6 Q151.6 299.5 147.3 292.4 Q135 245 125.8 200 Z"/>
+    <path d="M260.6 226 Q260.9 265 251.6 298.3 L247.8 329.5 Q249.1 338.4 254.3 341.8 Q261.1 347.3 256.2 354 L231 354 Q226.5 354 229 342.9 L233.6 327.3 L235.4 298.3 Q236.4 253.8 229.1 226 Z"/>
+    <path d="M294.6 226 Q300.3 265 295.8 298.3 L296.4 329.5 Q298.9 338.4 304.5 341.8 Q312.2 347.3 308.2 354 L283 354 Q278.5 354 279.4 342.9 L281.8 327.3 L279.6 298.3 Q274.3 253.8 263.1 226 Z"/>
+    <!-- /legs -->
+    <!-- bushy tail hanging low, the end curving up a little -->
+    <path d="M110 196 Q76 220 76 270 Q78 300 96 306 Q100 296 96 280 Q96 240 122 214 Z"/>
+    <!-- body: deep chest, tucked-up belly -->
+    <path d="M112 188 Q170 176 240 180 Q282 176 298 198 Q314 230 298 260 Q284 274 252 272 L206 264 Q166 258 134 256 Q102 250 98 220 Q98 196 112 188 Z"/>
+    <!-- neck -->
+    <path d="M250 194 Q278 160 300 142 L344 160 Q340 198 306 242 Z"/>
+    <!-- half-pricked ear: upright base, tip folded forward -->
+    <path d="M298 136 Q296 106 312 94 Q330 94 338 110 Q340 120 330 122 L322 134 Z"/>
+    <!-- skull -->
+    <ellipse cx="318" cy="150" rx="33" ry="29"/>
+    <!-- long, blunt muzzle with a stop, nose -->
+    <path d="M330 138 L370 148 Q386 154 382 168 L370 178 L334 184 Z"/>
+    <ellipse cx="380" cy="156" rx="9" ry="8"/>
+  </g>
+</svg>

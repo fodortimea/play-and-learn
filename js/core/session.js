@@ -14,6 +14,8 @@
      later(fn, ms)    a timer that is cancelled when the child leaves
      wait(ms)         Promise version of later (never resolves after leaving)
      setMove(fn)      take over "move": fn(dir) returns true when handled, false to let focus navigation do it
+     setHear(fn)      take over "hear again" (Y / R / the top-bar speaker): fn() runs instead of speaking the round's prompt
+                      line. setHear(null) gives it back. Cleared when a new round starts and on stop(); ignored while locked.
      runRounds(total, playRound)
         playRound(i, round) is called for every round with an empty stage:
           round.say(key)           speak the prompt (remembered for "hear again"); the first one waits for game.introKey
@@ -32,6 +34,7 @@ export function createSession({ game, level, host }) {
   let alive = true;
   let locked = false;
   let promptKey = null;
+  let hearFn = null;
   let introDone = Promise.resolve(true);
   let retryToken = 0;
   const timers = new Set();
@@ -85,6 +88,7 @@ export function createSession({ game, level, host }) {
 
     function ask(i) {
       locked = false;
+      hearFn = null;
       retryToken++;
       host.stage.replaceChildren();
       host.stage.dataset.state = 'ask';
@@ -113,6 +117,7 @@ export function createSession({ game, level, host }) {
     later,
     wait,
     setMove: (fn) => host.setMove(fn),
+    setHear: (fn) => { hearFn = typeof fn === 'function' ? fn : null; },
     runRounds,
   };
 
@@ -123,11 +128,14 @@ export function createSession({ game, level, host }) {
       game.start(ctx);
     },
     hear() {
-      if (locked || !promptKey) return;
+      if (locked) return;
+      if (hearFn) { hearFn(); return; }
+      if (!promptKey) return;
       voice.say(promptKey);
     },
     stop() {
       alive = false;
+      hearFn = null;
       timers.forEach(clearTimeout);
       timers.clear();
       host.setMove(null);

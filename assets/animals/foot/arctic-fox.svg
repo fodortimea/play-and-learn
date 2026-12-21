@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Arctic fox footprints (sarki roka nyoma): a short trail in snow. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 card of foot-wolf.svg in the snow palette of foot-lynx.svg).
+       Foot code paw-claws. Telling features: the small dog-family print (FOUR toes, the two middle ones ahead, a
+       CLAW MARK in front of each toe), but the soles are thick with FUR: the edge is a soft furry blur and the pads
+       are small dots half hidden in the fur. About 74 wide and 96 long (the fur makes it look as big as the red fox print).
+       Ids: foot-ground (the snow card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-arctic-fox-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one print, toes up, centred on 0 0, placed at scale 1.15 (strokes divided by 1.15, so they render 5 and 7): a soft fur halo (drift colour, no outline, like far
+         scenery), fur brush marks 5, pads outline 5, claw marks 7 -->
+    <g id="foot-arctic-fox-print" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="#dff1ff" d="M0 -40 Q20 -40 26 -22 Q34 -6 30 12 Q26 32 14 38 Q0 42 -14 38 Q-26 32 -30 12 Q-34 -6 -26 -22 Q-20 -40 0 -40 Z"/>
+      <path fill="none" stroke="#b4cde4" stroke-width="4.35" d="M-33 -10 l-6 -1 M-33 6 l-6 1 M-28 24 l-5 3 M33 -10 l6 -1 M33 6 l6 1 M28 24 l5 3 M-8 40 l-1 6 M8 40 l1 6 M-24 -32 l-4 -4 M24 -32 l4 -4"/>
+      <g fill="#b4cde4" stroke="#3b2f2c" stroke-width="4.35">
+        <ellipse cx="0" cy="22" rx="9" ry="7"/>
+        <ellipse cx="-8" cy="-20" rx="5.5" ry="7"/>
+        <ellipse cx="8" cy="-20" rx="5.5" ry="7"/>
+        <ellipse cx="-19" cy="0" rx="5" ry="6.5" transform="rotate(-14 -19 0)"/>
+        <ellipse cx="19" cy="0" rx="5" ry="6.5" transform="rotate(14 19 0)"/>
+      </g>
+      <!-- claw marks: short, blunt, in front of each toe -->
+      <path d="M-8.5 -33 l-0.5 -7 M8.5 -33 l0.5 -7 M-21 -12 l-1.5 -6 M21 -12 l1.5 -6" fill="none" stroke="#3b2f2c" stroke-width="6.09"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#f3f8fd"/>
+    <g clip-path="url(#foot-arctic-fox-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#dff1ff"/>
+      <g fill="#b4cde4">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-arctic-fox-print" transform="translate(134 188) rotate(6) scale(1.15)"/>
+    <use href="#foot-arctic-fox-print" transform="translate(266 110) rotate(6) scale(1.15)"/>
+  </g>
+</svg>

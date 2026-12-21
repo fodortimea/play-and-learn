@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: rooster (kakas), standing tall, side view facing right. Original art for play-and-learn (A-A1a), drawn
+       directly as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs hen): big comb with
+       round lobes, long wattles, upright proud posture, hackle feathers down the neck, long arching sickle tail feathers,
+       spurs on the legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs with spurs, toes -->
+    <g fill="none" stroke-width="13">
+      <path d="M212 290 L206 350"/>
+      <path d="M244 290 L250 350"/>
+      <path d="M206 318 L194 314 M250 318 L238 314" stroke-width="9"/>
+      <path d="M192 352 L230 352 M236 352 L274 352" stroke-width="10"/>
+    </g>
+    <!-- long arching sickle feathers, cascading back -->
+    <g fill="none" stroke-width="17">
+      <path d="M176 222 Q142 112 80 122 Q62 128 66 146"/>
+      <path d="M170 234 Q118 150 64 180 Q52 190 58 204"/>
+      <path d="M168 248 Q116 202 76 232 Q68 242 74 254"/>
+    </g>
+    <path d="M140 230 L104 196 Q120 168 150 186 L190 230 Z"/>
+    <!-- body, breast forward -->
+    <path d="M150 220 Q200 172 266 186 Q304 204 300 248 Q290 294 240 300 Q186 302 158 276 Q138 252 150 220 Z"/>
+    <!-- upright neck with hackles flowing over the shoulders -->
+    <path d="M238 204 Q246 152 280 112 L322 112 Q320 156 298 214 Z"/>
+    <path d="M280 104 Q248 128 240 176 Q232 200 216 214 L254 216 Z"/>
+    <!-- head, short beak -->
+    <circle cx="302" cy="106" r="24"/>
+    <path d="M322 98 L348 110 L322 120 Z"/>
+    <!-- big comb with round lobes -->
+    <circle cx="280" cy="86" r="11"/>
+    <circle cx="292" cy="72" r="12"/>
+    <circle cx="308" cy="66" r="12"/>
+    <circle cx="322" cy="74" r="11"/>
+    <path d="M276 92 Q300 76 326 86" fill="none" stroke-width="14"/>
+    <!-- long wattles -->
+    <ellipse cx="318" cy="138" rx="10" ry="18"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Rooster footprints (kakas nyoma): a short walking trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code bird-3toe. Telling features: a bird foot with THREE thick toes pointing forward (the middle one
+       longest), NO webbing, a small round pad where they meet, a SHORT hind toe behind (a ground bird's hind toe is
+       small), and a blunt claw mark at every toe tip. Walks, so the prints come one after the other, toes turned
+       a little inwards. Big for a bird: about 70 wide and 115 long, a little bigger than the hen's.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-rooster-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one left foot, toes up, centred on 0 0, drawn at scale 1. Toes: an ink stroke 10 wider than the pressed
+         stroke on top, so every toe has outline 5. Claw marks 7. -->
+    <g id="foot-rooster-print" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 6 L0 -50 M-26 -33 L0 0 L26 -33 M0 6 L-3 22" stroke="#3b2f2c" stroke-width="20"/>
+      <circle cx="0" cy="2" r="13" fill="#3b2f2c"/>
+      <path d="M0 6 L0 -50 M-26 -33 L0 0 L26 -33 M0 6 L-3 22" stroke="#8f6947" stroke-width="10"/>
+      <circle cx="0" cy="2" r="8" fill="#8f6947"/>
+      <path d="M0 -65 L0 -73 M-35.3 -44.8 L-40.3 -51.1 M35.3 -44.8 L40.3 -51.1 M-5.7 36.7 L-7 44" stroke="#3b2f2c" stroke-width="7"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-rooster-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right: left foot, then right foot (mirrored), toes turned in a little -->
+  <g id="foot-prints">
+    <use href="#foot-rooster-print" transform="translate(134 192) rotate(14)"/>
+    <use href="#foot-rooster-print" transform="translate(266 112) rotate(-2) scale(-1 1)"/>
+  </g>
+</svg>

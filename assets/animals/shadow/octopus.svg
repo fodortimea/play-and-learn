@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: octopus (polip), sitting on the sea floor, seen from the front. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Arms on y 358.
+       Telling features: a big round soft head (mantle) and eight curling arms spread out on the ground, each arm curling up
+       at the tip (all eight show with a gap between them).
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- eight curling arms -->
+    <g fill="none" stroke-width="18">
+      <path d="M154 214 Q92 240 58 290 Q38 326 60 334 Q80 336 76 314 M164 226 Q124 272 110 320 Q104 348 124 346 Q138 340 130 326 M178 232 Q156 290 150 334 Q148 354 166 350 Q176 344 170 334 M192 236 Q182 300 186 342 Q190 356 204 350"/>
+      <path d="M246 214 Q308 240 342 290 Q362 326 340 334 Q320 336 324 314 M236 226 Q276 272 290 320 Q296 348 276 346 Q262 340 270 326 M222 232 Q244 290 250 334 Q252 354 234 350 Q224 344 230 334 M208 236 Q218 300 214 342 Q210 356 196 350"/>
+    </g>
+    <!-- big round soft head (mantle) -->
+    <path d="M200 60 Q284 62 284 150 Q284 206 248 232 L152 232 Q116 206 116 150 Q116 62 200 60 Z"/>
+  </g>
+</svg>

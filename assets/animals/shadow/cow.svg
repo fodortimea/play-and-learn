@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: cow (tehén), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features: boxy deep body, straight back with
+       hip bones, short curved horns, ears out sideways, broad muzzle, dewlap, udder, thin tail with an end tuft to the hocks,
+       sturdy jointed legs (hocks angled back, knees in front) on small cloven hooves.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs -->
+    <path d="M138.8 196 Q151.6 227.6 136.4 252.4 L116.5 286.3 L110.3 326.9 Q110.7 337.1 114.2 341.6 L117 354 L92.3 354 L95.9 342.7 Q89.9 337.1 93.5 325.8 L97.7 293.1 Q93.3 284 88.9 275 Q85.6 238.9 76.4 196 Z"/>
+    <path d="M170.8 196 Q188.4 227.6 177 252.4 L162.2 286.3 L162.2 326.9 Q164.1 337.1 168.3 341.6 L173 354 L148.3 354 L150.2 342.7 Q143.3 337.1 145.2 325.8 L144.4 293.1 Q138.7 284 132.9 275 Q124.1 238.9 108.4 196 Z"/>
+    <path d="M257.3 220 Q258 255.7 246.5 287 Q249.3 295.9 242.9 304.9 L237.8 327.2 Q238.2 337.3 240.1 341.7 L242.7 354 L220.8 354 L223.9 342.8 Q218.6 337.3 221.7 326.1 L225.6 304.9 Q222.8 295.9 227 287 Q226.5 246.8 218.2 220 Z"/>
+    <path d="M295.3 220 Q300.8 255.7 293.5 287 Q297.5 295.9 292.3 304.9 L290.2 327.2 Q291.9 337.3 294.5 341.7 L298.7 354 L276.8 354 L278.4 342.8 Q272.4 337.3 274 326.1 L275 304.9 Q271 295.9 274 287 Q268.1 246.8 256.2 220 Z"/>
+    <!-- /legs -->
+    <!-- tail with a tuft -->
+    <path d="M80 164 Q62 196 64 288" fill="none" stroke-width="11"/>
+    <ellipse cx="64" cy="298" rx="10" ry="20"/>
+    <!-- body: boxy barrel, hip bone bump, straight back -->
+    <path d="M84 162 Q94 144 124 150 L262 150 Q296 150 304 178 L306 232 Q302 262 270 266 L118 268 Q84 266 78 236 L76 184 Q76 168 84 162 Z"/>
+    <!-- udder and teats -->
+    <ellipse cx="206" cy="272" rx="22" ry="15"/>
+    <path d="M198 284 v8 M214 284 v8" fill="none" stroke-width="9"/>
+    <!-- neck with dewlap -->
+    <path d="M258 158 Q296 140 328 146 L348 196 Q334 236 300 254 Q286 252 278 240 Z"/>
+    <!-- ear (out to the side, behind the horn) -->
+    <ellipse cx="300" cy="134" rx="27" ry="12" transform="rotate(-20 300 134)"/>
+    <!-- short horn curving up and forward -->
+    <path d="M326 142 Q326 114 348 104" fill="none" stroke-width="18"/>
+    <!-- long head, broad muzzle -->
+    <path d="M334 160 L362 208" fill="none" stroke-width="54"/>
+  </g>
+</svg>

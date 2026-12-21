@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: white stork (gólya), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn
+       directly as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs heron): neck held straight and upright, long thick straight bill (deep at the base), no crest,
+       big body held level with the long black wing feathers drooping over the tail, very long legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- very long legs with backward-bending ankles, long toes -->
+    <g fill="none" stroke-width="12">
+      <path d="M204 234 L198 290 L202 350"/>
+      <path d="M232 234 L240 290 L236 350"/>
+      <path d="M180 352 L226 352 M214 352 L262 352" stroke-width="10"/>
+    </g>
+    <!-- wing feathers drooping over the tail -->
+    <path d="M150 196 L70 220 Q62 232 74 236 L160 232 Z"/>
+    <!-- big body held level -->
+    <path d="M110 188 Q160 152 236 156 Q290 162 302 196 Q298 232 250 240 Q190 246 150 232 L104 214 Q90 204 110 188 Z"/>
+    <!-- straight upright neck -->
+    <path d="M282 182 L298 84" fill="none" stroke-width="28"/>
+    <!-- head, long thick straight bill -->
+    <circle cx="300" cy="78" r="20"/>
+    <path d="M312 66 L380 104 Q386 114 376 116 L308 94 Z"/>
+  </g>
+</svg>

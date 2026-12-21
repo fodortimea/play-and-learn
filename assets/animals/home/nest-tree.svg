@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Stick nests high in trees, a colony (gemtelep): heron. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       Two tall trees by the water with four flat stick nests high in the branches (a colony).
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-nest-tree-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-nest-tree-c1"><path d="M-10 40 a70 52.5 0 1 0 140 0 a70 52.5 0 1 0 -140 0 Z"/></clipPath>
+    <clipPath id="home-nest-tree-c2"><path d="M120 20 a60 45.0 0 1 0 120 0 a60 45.0 0 1 0 -120 0 Z"/></clipPath>
+    <clipPath id="home-nest-tree-c3"><path d="M290 30 a70 52.5 0 1 0 140 0 a70 52.5 0 1 0 -140 0 Z"/></clipPath>
+    <clipPath id="home-nest-tree-c4"><path d="M340 120 a40 30.0 0 1 0 80 0 a40 30.0 0 1 0 -80 0 Z"/></clipPath>
+    <clipPath id="home-nest-tree-c5"><path d="M-20 130 a40 30.0 0 1 0 80 0 a40 30.0 0 1 0 -80 0 Z"/></clipPath>
+    <clipPath id="home-nest-tree-c6"><path d="M40 110 Q46 86 110 86 Q174 86 180 110 Q174 130 110 130 Q46 130 40 110 Z"/></clipPath>
+    <clipPath id="home-nest-tree-c7"><path d="M230 80 Q236 56 296 56 Q356 56 362 80 Q356 100 296 100 Q236 100 230 80 Z"/></clipPath>
+    <clipPath id="home-nest-tree-c8"><path d="M228 180 Q234 156 290 156 Q346 156 352 180 Q346 200 290 200 Q234 200 228 180 Z"/></clipPath>
+    <clipPath id="home-nest-tree-c9"><path d="M40 196 Q46 172 96 172 Q146 172 152 196 Q146 216 96 216 Q46 216 40 196 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-nest-tree-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 240 H400 V300 H0 Z" fill="#4aa3e6"/>
+      <path d="M30 262 h40 M300 270 h50 M150 284 h40" fill="none" stroke="#dff1ff" stroke-width="6"/>
+      <path d="M110 310 L120 60 M120 140 L60 90 M118 200 L40 170 M280 310 L290 40 M288 120 L360 80 M286 190 L370 170" fill="none" stroke="#3b2f2c" stroke-width="26"/><path d="M110 310 L120 60 M120 140 L60 90 M118 200 L40 170 M280 310 L290 40 M288 120 L360 80 M286 190 L370 170" fill="none" stroke="#95623a" stroke-width="16"/>
+      <g clip-path="url(#home-nest-tree-c1)"><path d="M-10 40 a70 52.5 0 1 0 140 0 a70 52.5 0 1 0 -140 0 Z" fill="#6cc48a"/><path d="M-10 40 a70 52.5 0 1 0 140 0 a70 52.5 0 1 0 -140 0 Z" transform="translate(10 10)" fill="#3cae6c"/></g><path d="M-10 40 a70 52.5 0 1 0 140 0 a70 52.5 0 1 0 -140 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-nest-tree-c2)"><path d="M120 20 a60 45.0 0 1 0 120 0 a60 45.0 0 1 0 -120 0 Z" fill="#6cc48a"/><path d="M120 20 a60 45.0 0 1 0 120 0 a60 45.0 0 1 0 -120 0 Z" transform="translate(10 10)" fill="#3cae6c"/></g><path d="M120 20 a60 45.0 0 1 0 120 0 a60 45.0 0 1 0 -120 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-nest-tree-c3)"><path d="M290 30 a70 52.5 0 1 0 140 0 a70 52.5 0 1 0 -140 0 Z" fill="#6cc48a"/><path d="M290 30 a70 52.5 0 1 0 140 0 a70 52.5 0 1 0 -140 0 Z" transform="translate(10 10)" fill="#3cae6c"/></g><path d="M290 30 a70 52.5 0 1 0 140 0 a70 52.5 0 1 0 -140 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-nest-tree-c4)"><path d="M340 120 a40 30.0 0 1 0 80 0 a40 30.0 0 1 0 -80 0 Z" fill="#6cc48a"/><path d="M340 120 a40 30.0 0 1 0 80 0 a40 30.0 0 1 0 -80 0 Z" transform="translate(10 10)" fill="#3cae6c"/></g><path d="M340 120 a40 30.0 0 1 0 80 0 a40 30.0 0 1 0 -80 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-nest-tree-c5)"><path d="M-20 130 a40 30.0 0 1 0 80 0 a40 30.0 0 1 0 -80 0 Z" fill="#6cc48a"/><path d="M-20 130 a40 30.0 0 1 0 80 0 a40 30.0 0 1 0 -80 0 Z" transform="translate(10 10)" fill="#3cae6c"/></g><path d="M-20 130 a40 30.0 0 1 0 80 0 a40 30.0 0 1 0 -80 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <g clip-path="url(#home-nest-tree-c6)"><path d="M40 110 Q46 86 110 86 Q174 86 180 110 Q174 130 110 130 Q46 130 40 110 Z" fill="#8f6947"/><path d="M40 110 Q46 86 110 86 Q174 86 180 110 Q174 130 110 130 Q46 130 40 110 Z" transform="translate(0 6)" fill="#95623a"/></g><path d="M40 110 Q46 86 110 86 Q174 86 180 110 Q174 130 110 130 Q46 130 40 110 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M117 106 L162 102" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M117 106 L162 102" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M131 113 L86 117" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M131 113 L86 117" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M117 103 L76 102" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M117 103 L76 102" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M116 112 L153 109" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M116 112 L153 109" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M155 102 L117 105" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M155 102 L117 105" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M46 118 L24 132 M174 118 L194 134" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M46 118 L24 132 M174 118 L194 134" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <g clip-path="url(#home-nest-tree-c7)"><path d="M230 80 Q236 56 296 56 Q356 56 362 80 Q356 100 296 100 Q236 100 230 80 Z" fill="#8f6947"/><path d="M230 80 Q236 56 296 56 Q356 56 362 80 Q356 100 296 100 Q236 100 230 80 Z" transform="translate(0 6)" fill="#95623a"/></g><path d="M230 80 Q236 56 296 56 Q356 56 362 80 Q356 100 296 100 Q236 100 230 80 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M291 86 L340 85" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M291 86 L340 85" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M266 76 L309 69" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M266 76 L309 69" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M290 89 L328 83" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M290 89 L328 83" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M316 74 L276 70" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M316 74 L276 70" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M351 84 L300 77" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M351 84 L300 77" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M236 88 L214 102 M356 88 L376 104" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M236 88 L214 102 M356 88 L376 104" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <g clip-path="url(#home-nest-tree-c8)"><path d="M228 180 Q234 156 290 156 Q346 156 352 180 Q346 200 290 200 Q234 200 228 180 Z" fill="#8f6947"/><path d="M228 180 Q234 156 290 156 Q346 156 352 180 Q346 200 290 200 Q234 200 228 180 Z" transform="translate(0 6)" fill="#95623a"/></g><path d="M228 180 Q234 156 290 156 Q346 156 352 180 Q346 200 290 200 Q234 200 228 180 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M334 188 L278 183" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M334 188 L278 183" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M249 189 L297 182" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M249 189 L297 182" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M311 183 L348 183" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M311 183 L348 183" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M332 188 L294 190" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M332 188 L294 190" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M296 182 L345 184" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M296 182 L345 184" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M234 188 L212 202 M346 188 L366 204" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M234 188 L212 202 M346 188 L366 204" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <g clip-path="url(#home-nest-tree-c9)"><path d="M40 196 Q46 172 96 172 Q146 172 152 196 Q146 216 96 216 Q46 216 40 196 Z" fill="#8f6947"/><path d="M40 196 Q46 172 96 172 Q146 172 152 196 Q146 216 96 216 Q46 216 40 196 Z" transform="translate(0 6)" fill="#95623a"/></g><path d="M40 196 Q46 172 96 172 Q146 172 152 196 Q146 216 96 216 Q46 216 40 196 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M141 200 L101 205" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M141 200 L101 205" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M163 196 L105 200" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M163 196 L105 200" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M113 196 L64 202" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M113 196 L64 202" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M74 188 L113 189" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M74 188 L113 189" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M47 189 L96 196" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M47 189 L96 196" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M46 204 L24 218 M146 204 L166 220" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M46 204 L24 218 M146 204 L166 220" fill="none" stroke="#b0784a" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

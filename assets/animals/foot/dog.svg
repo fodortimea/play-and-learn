@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Dog footprints (kutya nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg; same canid anatomy).
+       Foot code paw-claws. Telling features: FOUR toes, the two middle toes ahead of the side toes, a triangular heel
+       pad (one lobe in front, two behind), and a CLAW MARK in front of every toe (dogs cannot pull their claws in).
+       A little rounder and smaller than the wolf print: about 88 wide, 120 long with the claws.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-dog-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one print, toes up, centred on 0 0; placed at scale 1.15, so widths are 5 / 1.15 and 7 / 1.15 (render 5 and 7) -->
+    <g id="foot-dog-print" stroke="#3b2f2c" stroke-linecap="round" stroke-linejoin="round">
+      <g fill="#8f6947" stroke-width="4.35">
+        <path d="M0 2 Q10 2 16 13 Q26 29 23 38 Q20 46 11 42 Q5 40 0 44 Q-5 40 -11 42 Q-20 46 -23 38 Q-26 29 -16 13 Q-10 2 0 2 Z"/>
+        <ellipse cx="-11" cy="-29" rx="10" ry="13"/>
+        <ellipse cx="11" cy="-29" rx="10" ry="13"/>
+        <ellipse cx="-29" cy="-8" rx="9.5" ry="12.5" transform="rotate(-24 -29 -8)"/>
+        <ellipse cx="29" cy="-8" rx="9.5" ry="12.5" transform="rotate(24 29 -8)"/>
+      </g>
+      <!-- claw marks: short, blunt, in front of each toe -->
+      <path d="M-11.5 -47 l-1 -7 M11.5 -47 l1 -7 M-35 -24.5 l-3 -6 M35 -24.5 l3 -6" fill="none" stroke-width="6.09"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-dog-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-dog-print" transform="translate(134 188) rotate(6) scale(1.15)"/>
+    <use href="#foot-dog-print" transform="translate(266 110) rotate(6) scale(1.15)"/>
+  </g>
+</svg>

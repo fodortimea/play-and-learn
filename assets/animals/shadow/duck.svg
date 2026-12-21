@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: duck (kacsa), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs goose): short thick neck,
+       long flat spoon-shaped bill, low boat-shaped body held level, pointed tail tipped up, short legs, webbed feet.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- short legs, webbed feet -->
+    <path d="M196 296 L194 346 M226 296 L228 346" fill="none" stroke-width="14"/>
+    <path d="M178 346 L214 340 L218 354 L176 354 Z"/>
+    <path d="M212 346 L248 340 L252 354 L210 354 Z"/>
+    <!-- pointed tail, tipped up -->
+    <path d="M110 240 L56 206 Q46 214 54 226 L96 276 Z"/>
+    <!-- low, boat-shaped body -->
+    <path d="M86 248 Q102 208 170 206 L250 208 Q306 214 312 258 Q306 300 252 306 L160 308 Q110 306 92 282 Q80 266 86 248 Z"/>
+    <!-- short thick neck -->
+    <path d="M254 222 Q264 184 280 160 L318 166 Q310 196 304 232 Z"/>
+    <!-- round head, long flat bill -->
+    <ellipse cx="300" cy="150" rx="30" ry="26"/>
+    <path d="M318 146 Q350 146 366 156 Q374 168 360 172 L322 168 Z"/>
+  </g>
+</svg>

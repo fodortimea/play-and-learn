@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: hedgehog (sün), walking, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features: a round dome of short spines (drawn with rounded tips) over the back, a pointed snout sticking
+       out in front, a small round ear, tiny legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tiny legs -->
+    <path d="M 159.6 312 Q 165.9 317.8 156.7 322.1 L 145.8 328.3 L 144.3 335 Q 151.6 335 153.7 346.9 Q 154.6 354 147.9 354 L 133.3 354 Q 130 354 131.8 344.5 L 136.6 329.5 Q 135 328.3 133.1 327.2 Q 130.1 319.4 128.8 312 Z"/>
+    <path d="M 181 312 Q 190.6 317.8 183.8 322.1 L 176.5 328.3 L 180 335 Q 187.2 335 190.7 346.9 Q 192.4 354 185.8 354 L 171.2 354 Q 167.9 354 168.7 344.5 L 168.2 329.5 Q 165.7 328.3 163.1 327.2 Q 155.7 319.4 150.2 312 Z"/>
+    <path d="M 273.6 314 Q 273.8 321.2 268.2 327.4 L 266.3 333.2 Q 267.3 338.4 270.9 341.8 Q 275.7 347.3 272.2 354 L 254.6 354 Q 251.4 354 253.2 342.9 L 256.7 332.8 L 258.5 327.4 Q 259.1 319.1 254.7 314 Z"/>
+    <path d="M 302.8 314 Q 306.2 321.2 303.5 327.4 L 304.6 333.2 Q 306.5 338.4 310.4 341.8 Q 315.8 347.3 313 354 L 295.4 354 Q 292.2 354 292.9 342.9 L 294.7 332.8 L 293.8 327.4 Q 290.6 319.1 283.9 314 Z"/>
+    <!-- /legs -->
+    <!-- dome of the body -->
+    <path d="M78 322 Q66 236 136 208 Q210 180 278 210 Q324 232 330 300 L330 322 Z"/>
+    <!-- short spines with rounded tips, leaning back -->
+    <path d="M80 310 L60 307 L84 288 Z M85 286 L65 280 L93 265 Z M93 265 L74 256 L104 246 Z M103 247 L87 234 L118 232 Z M117 233 L105 216 L135 221 Z M134 221 L126 203 L155 214 Z M155 214 L150 194 L177 210 Z M179 210 L177 189 L201 210 Z M206 210 L207 189 L228 212 Z M237 214 L239 193 L258 218 Z M270 221 L274 201 L291 228 Z" stroke-width="14"/>
+    <!-- face and pointed snout -->
+    <path d="M296 258 Q332 266 346 292 L378 304 Q390 312 380 318 L320 324 L292 322 Z"/>
+    <circle cx="382" cy="310" r="7"/>
+    <!-- small round ear -->
+    <circle cx="306" cy="252" r="10"/>
+  </g>
+</svg>

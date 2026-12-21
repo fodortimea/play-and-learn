@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Beaver footprints (hod nyoma): a short trail in soft river mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg; the web drawing of duck.svg).
+       Foot code hindfoot-webbed. Telling features: a BIG HIND foot with FIVE long toes fanned out and JOINED BY
+       WEBBING right to the tips (a scalloped front edge between the toes), a long heel, small claw marks; a SMALL
+       FRONT foot with five short, unwebbed fingers beside it; and the flat TAIL dragged along, leaving a broad,
+       soft smear down the middle of the trail. Hind print about 82 wide and 118 long, front print about 36 by 32.
+       Ids: foot-ground (the mud card), foot-prints (the trail and tail drag; could fade in step by step). -->
+  <defs>
+    <clipPath id="foot-beaver-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- the inside of the card frame, for the tail drag (so it never covers the frame) -->
+    <clipPath id="foot-beaver-inner-clip"><rect x="8" y="8" width="384" height="284" rx="28"/></clipPath>
+    <!-- the big webbed hind foot (a right foot), toes up, drawn at scale 1: one pressed shape (web and heel)
+         outlined 5, toe lines 5 inside it, claw marks 5 -->
+    <g id="foot-beaver-hind" stroke="#3b2f2c" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="#8f6947" stroke-width="5" d="M-8 48 Q-18 32 -20 8 L-37 -36 Q-25 -37 -18 -50 Q-8 -43 0 -57 Q8 -43 18 -50 Q25 -37 37 -36 L20 8 Q18 32 8 48 Q0 56 -8 48 Z"/>
+      <path fill="none" stroke-width="5" d="M-11 2 L-31 -33 M-6 -4 L-16 -45 M0 -6 L0 -50 M6 -4 L16 -45 M11 2 L31 -33"/>
+      <path fill="none" stroke-width="5" d="M-40 -44 l-3 -5 M-20 -59 l-1 -6 M0 -66 l0 -6 M20 -59 l1 -6 M40 -44 l3 -5"/>
+    </g>
+    <!-- the small front foot (a right foot), toes up, drawn at scale 1: an ink layer (palm stroke 10, finger
+         lines 14) under the pressed layer (palm fill, finger lines 4), so it renders as one shape with outline 5 -->
+    <g id="foot-beaver-front" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#3b2f2c">
+        <ellipse cx="0" cy="3" rx="8" ry="7" fill="#3b2f2c" stroke-width="10"/>
+        <path fill="none" stroke-width="14" d="M-4 2 L-17 -5 M-3 -1 L-11 -13 M0 -1 L0 -17 M3 -1 L11 -13 M4 2 L17 -5"/>
+      </g>
+      <g stroke="#8f6947">
+        <ellipse cx="0" cy="3" rx="8" ry="7" fill="#8f6947" stroke="none"/>
+        <path fill="none" stroke-width="4" d="M-4 2 L-17 -5 M-3 -1 L-11 -13 M0 -1 L0 -17 M3 -1 L11 -13 M4 2 L17 -5"/>
+      </g>
+    </g>
+    <!-- one step, toes up, centred on 0 0: the hind foot, with the front foot beside its toes on the outer side -->
+    <g id="foot-beaver-step">
+      <use href="#foot-beaver-hind" transform="translate(-6 8)"/>
+      <use href="#foot-beaver-front" transform="translate(48 -30) rotate(10)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-beaver-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right, with the tail drag under it -->
+  <g id="foot-prints">
+    <!-- the tail drag: a broad soft smear in the wet-mud colour, no outline (like the owl's feather halo) -->
+    <path clip-path="url(#foot-beaver-inner-clip)" fill="none" stroke="#b88f66" stroke-width="30" stroke-linecap="round"
+          d="M92 266 C130 238 166 210 200 188 S272 128 312 86"/>
+    <use href="#foot-beaver-step" transform="translate(150 184) rotate(6) scale(-1 1)"/>
+    <use href="#foot-beaver-step" transform="translate(252 112) rotate(6)"/>
+  </g>
+</svg>

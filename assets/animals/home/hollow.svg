@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Form: a shallow dip of pressed grass in a field, no hole (vacok): hare. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       An open field: a shallow oval dip of flattened, swirled, dry grass with standing grass all round; no hole and no roof.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-hollow-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-hollow-c1"><path d="M64 210 a136 52 0 1 0 272 0 a136 52 0 1 0 -272 0 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-hollow-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 70 Q100 56 200 66 Q300 76 400 60 V300 H0 Z" fill="#b7d8cf"/>
+      <path d="M0 100 Q100 90 200 96 Q300 102 400 92 V300 H0 Z" fill="#bfe39b"/>
+      <path d="M10 118 q-2 -12 -6 -18 M15 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M36 118 q-2 -12 -6 -18 M41 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M62 118 q-2 -12 -6 -18 M67 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M88 118 q-2 -12 -6 -18 M93 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M114 118 q-2 -12 -6 -18 M119 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M140 118 q-2 -12 -6 -18 M145 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M166 118 q-2 -12 -6 -18 M171 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M192 118 q-2 -12 -6 -18 M197 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M218 118 q-2 -12 -6 -18 M223 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M244 118 q-2 -12 -6 -18 M249 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M270 118 q-2 -12 -6 -18 M275 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M296 118 q-2 -12 -6 -18 M301 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M322 118 q-2 -12 -6 -18 M327 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M348 118 q-2 -12 -6 -18 M353 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M374 118 q-2 -12 -6 -18 M379 118 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M10 140 q-2 -12 -6 -18 M15 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M36 140 q-2 -12 -6 -18 M41 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M62 140 q-2 -12 -6 -18 M67 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M88 140 q-2 -12 -6 -18 M93 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M114 140 q-2 -12 -6 -18 M119 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M140 140 q-2 -12 -6 -18 M145 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M166 140 q-2 -12 -6 -18 M171 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M192 140 q-2 -12 -6 -18 M197 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M218 140 q-2 -12 -6 -18 M223 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M244 140 q-2 -12 -6 -18 M249 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M270 140 q-2 -12 -6 -18 M275 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M296 140 q-2 -12 -6 -18 M301 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M322 140 q-2 -12 -6 -18 M327 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M348 140 q-2 -12 -6 -18 M353 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <path d="M374 140 q-2 -12 -6 -18 M379 140 q3 -12 8 -16" fill="none" stroke="#7cbf62" stroke-width="5"/>
+      <g clip-path="url(#home-hollow-c1)"><path d="M64 210 a136 52 0 1 0 272 0 a136 52 0 1 0 -272 0 Z" fill="#c9a27a"/><path d="M64 210 a136 52 0 1 0 272 0 a136 52 0 1 0 -272 0 Z" transform="translate(0 12)" fill="#ecd7ae"/></g><path d="M64 210 a136 52 0 1 0 272 0 a136 52 0 1 0 -272 0 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M88 212 A112 40 0 0 1 312 212" fill="none" stroke="#e59a00" stroke-width="5"/>
+      <path d="M116 212 A84 28 0 0 1 284 212" fill="none" stroke="#e59a00" stroke-width="5"/>
+      <path d="M146 212 A54 17 0 0 1 254 212" fill="none" stroke="#e59a00" stroke-width="5"/>
+      <path d="M118 218 Q160 240 200 238 M226 236 Q266 236 290 216 M170 226 Q200 230 228 224" fill="none" stroke="#e59a00" stroke-width="5"/>
+      <path d="M346 222 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M340 238 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M323 253 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M296 266 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M261 275 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M221 279 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M179 279 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M139 275 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M104 266 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M77 253 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M60 238 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M54 222 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M60 206 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M77 191 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M104 178 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M139 169 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M179 165 q-5 -18 -10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M221 165 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M261 169 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M296 178 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M323 191 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M340 206 q5 -18 10 -30" fill="none" stroke="#3cae6c" stroke-width="6"/>
+      <path d="M32 270 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 Z" fill="#ffffff" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M37 270 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z" fill="#ffc83a"/>
+      <path d="M352 276 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 Z" fill="#ffffff" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M357 276 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z" fill="#ffc83a"/>
+      <path d="M102 290 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 Z" fill="#ffffff" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M107 290 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z" fill="#ffc83a"/>
+      <path d="M282 292 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 Z" fill="#ffffff" stroke="#3b2f2c" stroke-width="5"/>
+      <path d="M287 292 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z" fill="#ffc83a"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

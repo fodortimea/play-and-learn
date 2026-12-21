@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Cat footprints (macska nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg; the cat anatomy of foot-lynx.svg).
+       Foot code paw-noclaws. Telling features: a ROUND print (as wide as long), four teardrop toes in an uneven arc
+       (one toe leads), a big heel pad with two lobes in front and THREE lobes behind, and NO claw marks (cats pull
+       their claws in). Small: about 76 wide and 78 long, clearly smaller than the dog print.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-cat-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one print, toes up, centred on 0 0; placed at scale 0.82, so the width is 5 / 0.82 (renders 5) -->
+    <g id="foot-cat-print" fill="#8f6947" stroke="#3b2f2c" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-28 10 Q-22 -6 -9 -2 Q0 2 9 -2 Q22 -6 28 10 Q35 28 30 37 Q25 44 17 40 Q11 37 7 43 Q0 48 -7 43 Q-11 37 -17 40 Q-25 44 -30 37 Q-35 28 -28 10 Z"/>
+      <ellipse cx="-33" cy="-12" rx="10.5" ry="12.5" transform="rotate(-30 -33 -12)"/>
+      <ellipse cx="-12" cy="-30" rx="11" ry="13.5" transform="rotate(-8 -12 -30)"/>
+      <ellipse cx="12" cy="-34" rx="11" ry="13.5" transform="rotate(8 12 -34)"/>
+      <ellipse cx="33" cy="-15" rx="10.5" ry="12.5" transform="rotate(30 33 -15)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-cat-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-cat-print" transform="translate(134 188) rotate(6) scale(0.82)"/>
+    <use href="#foot-cat-print" transform="translate(266 110) rotate(6) scale(0.82)"/>
+  </g>
+</svg>

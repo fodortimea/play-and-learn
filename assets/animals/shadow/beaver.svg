@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: Eurasian beaver (hód), on all fours, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs otter, badger, hedgehog): a big flat paddle-shaped tail lying on the ground behind it, a
+       hunched round body, short legs with a big webbed hind foot, small round ears, a blunt round muzzle.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- flat paddle tail on the ground -->
+    <path d="M140 332 L96 336" fill="none" stroke-width="22"/>
+    <ellipse cx="72" cy="338" rx="58" ry="16" transform="rotate(-6 72 338)"/>
+    <!-- hunched round body -->
+    <path d="M122 344 Q100 282 140 232 Q190 192 250 202 Q300 214 316 262 Q322 302 300 332 L150 346 Z"/>
+    <!-- haunch and big webbed hind foot -->
+    <ellipse cx="184" cy="302" rx="52" ry="44"/>
+    <ellipse cx="196" cy="350" rx="42" ry="6"/>
+    <!-- short front leg -->
+    <path d="M296 300 Q302 324 302 344" fill="none" stroke-width="20"/>
+    <ellipse cx="310" cy="350" rx="16" ry="6"/>
+    <!-- small round ear -->
+    <circle cx="304" cy="222" r="9"/>
+    <!-- head, blunt round muzzle -->
+    <circle cx="320" cy="252" r="34"/>
+    <ellipse cx="350" cy="266" rx="22" ry="19"/>
+  </g>
+</svg>

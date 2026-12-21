@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: sheep (juh), standing, side view facing right. Original art for play-and-learn (A-A1a), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358. Telling features (vs goat): round bumpy wool body,
+       thin legs, no horns, no beard, head held forward and low with ears out sideways, tail hanging down.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: thin below the wool; hocks back, knees in front, small hooves -->
+    <path d="M135.6 240 Q144.2 262.8 134.4 280.7 L121.7 305.1 L117.9 334.5 Q118.3 341.8 120.6 345 L122.5 354 L106.4 354 L108.6 345.9 Q104.7 341.8 106.9 333.6 L109.4 310 Q106.5 303.5 103.6 297 Q101.1 270.9 94.8 240 Z"/>
+    <path d="M163.6 240 Q175.4 262.8 168.2 280.7 L158.8 305.1 L159.2 334.5 Q160.5 341.8 163.3 345 L166.5 354 L150.4 354 L151.5 345.9 Q146.9 341.8 148.1 333.6 L147.3 310 Q143.4 303.5 139.6 297 Q133.5 270.9 122.8 240 Z"/>
+    <path d="M246 250 Q246.8 277.7 239 302 Q241 308.9 236.6 315.9 L233.2 333.2 Q233.6 341 235 344.5 L236.8 354 L221.6 354 L223.7 345.3 Q220 341 222.1 332.3 L224.6 315.9 Q222.6 308.9 225.4 302 Q224.8 270.8 218.8 250 Z"/>
+    <path d="M280 250 Q284.5 277.7 280 302 Q282.9 308.9 279.5 315.9 L278.4 333.2 Q279.8 341 281.7 344.5 L284.8 354 L269.6 354 L270.5 345.3 Q266.2 341 267.1 332.3 L267.5 315.9 Q264.5 308.9 266.4 302 Q261.6 270.8 252.8 250 Z"/>
+    <!-- /legs -->
+    <!-- woolly tail hanging down -->
+    <ellipse cx="78" cy="238" rx="15" ry="30" transform="rotate(10 78 238)"/>
+    <!-- wool: a cloud of round bumps -->
+    <ellipse cx="190" cy="212" rx="104" ry="54"/>
+    <circle cx="104" cy="198" r="34"/>
+    <circle cx="136" cy="168" r="34"/>
+    <circle cx="182" cy="160" r="34"/>
+    <circle cx="228" cy="162" r="34"/>
+    <circle cx="268" cy="180" r="32"/>
+    <circle cx="286" cy="220" r="30"/>
+    <circle cx="262" cy="252" r="30"/>
+    <circle cx="210" cy="262" r="30"/>
+    <circle cx="160" cy="262" r="30"/>
+    <circle cx="112" cy="244" r="30"/>
+    <circle cx="90" cy="222" r="26"/>
+    <!-- ear out to the side and down -->
+    <ellipse cx="316" cy="188" rx="22" ry="9" transform="rotate(-30 316 188)"/>
+    <!-- woolly top-knot and smooth, slim head held forward and low -->
+    <circle cx="314" cy="170" r="24"/>
+    <path d="M300 166 Q320 150 342 166 L368 194 Q376 212 360 216 L330 216 Q306 208 300 192 Z"/>
+  </g>
+</svg>

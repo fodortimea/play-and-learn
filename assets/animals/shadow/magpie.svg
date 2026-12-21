@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: magpie (szarka), standing on the ground, side view facing right. Original art for play-and-learn (A-A1a),
+       drawn directly as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs crow and cuckoo): very long, narrow, graduated tail (longer than the body) held up at an angle,
+       compact body, medium bill shorter and slimmer than a crow's, long legs, standing on the ground.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- long legs, toes -->
+    <g fill="none" stroke-width="12">
+      <path d="M252 284 L246 348"/>
+      <path d="M278 282 L284 348"/>
+      <path d="M228 352 L266 352 M266 352 L304 352" stroke-width="10"/>
+    </g>
+    <!-- very long graduated tail, held up at an angle -->
+    <path d="M196 254 L40 196 Q20 196 22 212 Q28 222 46 228 L194 286 Z"/>
+    <!-- compact body -->
+    <path d="M170 262 Q200 226 254 212 Q302 202 316 228 Q320 262 286 280 Q246 294 206 288 Q178 282 170 262 Z"/>
+    <!-- head, medium bill -->
+    <path d="M276 212 Q290 194 300 180 L330 190 Q326 214 314 234 Z"/>
+    <circle cx="310" cy="190" r="25"/>
+    <path d="M328 182 L360 194 L330 204 Z"/>
+  </g>
+</svg>

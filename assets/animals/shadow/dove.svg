@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: dove / pigeon (galamb), standing on the ground, side view facing right. Original art for play-and-learn
+       (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs crow): plump round body with a full, puffed chest, small round head, short thin bill with a
+       bump at the base, body held level, medium straight tail, short legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- short legs, toes -->
+    <g fill="none" stroke-width="12">
+      <path d="M222 306 L218 348"/>
+      <path d="M250 304 L254 348"/>
+      <path d="M204 352 L240 352 M238 352 L274 352" stroke-width="10"/>
+    </g>
+    <!-- medium straight tail -->
+    <path d="M134 240 L48 230 Q38 240 48 252 L134 274 Z"/>
+    <!-- plump round body -->
+    <path d="M96 242 Q132 196 200 188 Q272 182 304 208 Q330 236 316 274 Q298 308 248 310 Q196 312 156 294 L106 266 Z"/>
+    <!-- full, puffed chest and short neck -->
+    <circle cx="290" cy="236" r="44"/>
+    <path d="M262 206 Q276 182 292 168 L326 178 Q328 206 318 230 Z"/>
+    <!-- small round head, short thin bill with a cere bump -->
+    <circle cx="308" cy="166" r="21"/>
+    <path d="M324 162 L344 168 L324 173 Z"/>
+    <circle cx="326" cy="161" r="5"/>
+  </g>
+</svg>

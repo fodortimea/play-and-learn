@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: chamois (zerge), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs goat, roe deer, red deer): short upright horns that hook backwards at the tip (no branches),
+       stocky goat-like body, no beard, pointed ears, short tail, strong legs with small hooves.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: strong; hocks back, knees in front, small hooves -->
+    <path d="M 160.5 216 Q 168.3 243 157.9 264.2 L 144.3 293.2 L 139.5 327.9 Q 139.6 337.1 141.8 341.6 L 143.4 354 L 127.3 354 L 129.8 342.7 Q 126 337.1 128.5 327 L 131.9 299 Q 129.2 291.2 126.5 283.6 Q 124.9 252.7 119.7 216 Z"/>
+    <path d="M 184.5 216 Q 196.3 243 189.1 264.2 L 179.7 293.2 L 180.1 327.9 Q 181.4 337.1 184.2 341.6 L 187.4 354 L 171.3 354 L 172.4 342.7 Q 167.8 337.1 169 327 L 168.2 299 Q 164.3 291.2 160.5 283.6 Q 154.4 252.7 143.7 216 Z"/>
+    <path d="M 261.5 236 Q 261.8 267.2 253.5 294.4 Q 255.4 302.2 250.8 310 L 247.1 329.5 Q 247.3 338.5 248.6 342.6 L 250.3 354 L 235.1 354 L 237.4 343.7 Q 233.7 338.5 236 328.5 L 238.8 310 Q 237 302.2 239.9 294.4 Q 239.9 259.4 234.3 236 Z"/>
+    <path d="M 293.5 236 Q 298 267.2 293.5 294.4 Q 296.4 302.2 293 310 L 291.9 329.5 Q 293.3 338.5 295.2 342.6 L 298.3 354 L 283.1 354 L 284 343.7 Q 279.7 338.5 280.6 328.5 L 281 310 Q 278 302.2 279.9 294.4 Q 275.1 259.4 266.3 236 Z"/>
+    <!-- /legs -->
+    <!-- short tail -->
+    <path d="M108 192 Q94 192 92 206 Q102 210 110 202 Z"/>
+    <!-- stocky body -->
+    <path d="M118 188 Q150 172 206 176 L254 176 Q286 178 294 204 Q298 238 278 250 Q236 258 190 256 L136 252 Q108 246 104 218 Q104 194 118 188 Z"/>
+    <!-- neck -->
+    <path d="M254 184 Q276 160 292 138 L322 144 Q322 180 296 238 L266 242 Z"/>
+    <!-- pointed ear -->
+    <ellipse cx="290" cy="128" rx="17" ry="7" transform="rotate(-34 290 128)"/>
+    <!-- head -->
+    <circle cx="310" cy="140" r="19"/>
+    <path d="M312 138 L344 166" fill="none" stroke-width="28"/>
+    <!-- short horns hooked backwards at the tip -->
+    <g fill="none" stroke-width="10">
+      <path d="M300 124 L298 86 Q296 70 282 72"/>
+      <path d="M316 124 L318 88 Q318 70 304 70"/>
+    </g>
+  </g>
+</svg>

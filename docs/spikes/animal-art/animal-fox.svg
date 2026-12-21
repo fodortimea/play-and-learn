@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Red fox (vörös róka), standing, facing right, head turned a little to the viewer. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md. Paws on y 358. Ids: animal-ground (contact shadow, not part of the
+       silhouette), animal-body (everything else: the shadow tool fills it dark), animal-tail, animal-head, animal-eyes. -->
+  <defs>
+    <clipPath id="fox-torso-clip"><path d="M130 214 Q190 200 248 202 Q272 196 280 160 L330 188 Q336 230 312 258 Q298 276 262 282 Q190 292 138 282 Q106 274 106 248 Q106 220 130 214 Z"/></clipPath>
+    <clipPath id="fox-tail-clip"><path d="M128 220 Q90 200 50 214 Q14 228 16 256 Q22 280 60 278 Q102 274 134 254 Z"/></clipPath>
+    <clipPath id="fox-head-clip"><path d="M260 178 Q252 136 296 128 Q340 126 348 162 Q352 192 320 206 Q290 214 272 204 Q260 196 260 178 Z"/></clipPath>
+    <clipPath id="fox-muzzle-clip"><path d="M318 166 Q352 160 376 176 Q386 184 376 190 Q352 200 320 196 Q306 190 306 182 Z"/></clipPath>
+    <clipPath id="fox-legs-clip"><rect x="0" y="314" width="400" height="60"/></clipPath>
+  </defs>
+  <ellipse id="animal-ground" cx="200" cy="358" rx="140" ry="11" fill="#3b2f2c" opacity="0.1"/>
+  <g id="animal-body" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- far legs (shade, black socks) -->
+    <g>
+      <path d="M232 248 Q232 310 234 342 Q232 356 246 356 L264 356 Q274 356 270 346 Q262 340 258 336 Q258 300 262 248 Z" fill="#c9611f"/>
+      <path d="M164 250 Q160 280 178 298 Q184 304 182 312 L180 342 Q178 356 192 356 L210 356 Q220 356 216 346 Q208 340 204 338 L206 304 Q210 280 206 252 Z" fill="#c9611f"/>
+      <g clip-path="url(#fox-legs-clip)" fill="#4f3c37" stroke="none">
+        <path d="M232 248 Q232 310 234 342 Q232 356 246 356 L264 356 Q274 356 270 346 Q262 340 258 336 Q258 300 262 248 Z"/>
+        <path d="M164 250 Q160 280 178 298 Q184 304 182 312 L180 342 Q178 356 192 356 L210 356 Q220 356 216 346 Q208 340 204 338 L206 304 Q210 280 206 252 Z"/>
+      </g>
+      <path d="M232 248 Q232 310 234 342 Q232 356 246 356 L264 356 Q274 356 270 346 Q262 340 258 336 Q258 300 262 248 Z" fill="none"/>
+      <path d="M164 250 Q160 280 178 298 Q184 304 182 312 L180 342 Q178 356 192 356 L210 356 Q220 356 216 346 Q208 340 204 338 L206 304 Q210 280 206 252 Z" fill="none"/>
+    </g>
+
+    <!-- tail: big and bushy, held out behind, white tip -->
+    <g id="animal-tail">
+      <path d="M128 220 Q90 200 50 214 Q14 228 16 256 Q22 280 60 278 Q102 274 134 254 Z" fill="#e3772f" stroke="none"/>
+      <g clip-path="url(#fox-tail-clip)" stroke="none">
+        <path d="M0 260 Q60 270 140 250 L140 290 L0 290 Z" fill="#c9611f"/>
+        <ellipse cx="22" cy="248" rx="30" ry="40" fill="#fff7ee"/>
+      </g>
+      <path d="M128 220 Q90 200 50 214 Q14 228 16 256 Q22 280 60 278 Q102 274 134 254 Z" fill="none"/>
+      <path d="M52 220 Q44 236 50 256 Q54 268 48 276" fill="none" stroke-width="6"/>
+    </g>
+
+    <!-- near legs: slim, black socks -->
+    <g>
+      <path d="M254 244 Q256 310 258 342 Q256 358 270 358 L290 358 Q300 358 296 346 Q288 340 284 336 Q282 300 288 244 Z" fill="#e3772f"/>
+      <path d="M118 236 Q114 278 136 298 Q142 304 140 312 L138 342 Q136 358 150 358 L170 358 Q180 358 176 346 Q168 340 162 338 L164 304 Q170 276 164 242 Z" fill="#e3772f"/>
+      <g clip-path="url(#fox-legs-clip)" fill="#4f3c37" stroke="none">
+        <path d="M254 244 Q256 310 258 342 Q256 358 270 358 L290 358 Q300 358 296 346 Q288 340 284 336 Q282 300 288 244 Z"/>
+        <path d="M118 236 Q114 278 136 298 Q142 304 140 312 L138 342 Q136 358 150 358 L170 358 Q180 358 176 346 Q168 340 162 338 L164 304 Q170 276 164 242 Z"/>
+      </g>
+      <path d="M254 244 Q256 310 258 342 Q256 358 270 358 L290 358 Q300 358 296 346 Q288 340 284 336 Q282 300 288 244 Z" fill="none"/>
+      <path d="M118 236 Q114 278 136 298 Q142 304 140 312 L138 342 Q136 358 150 358 L170 358 Q180 358 176 346 Q168 340 162 338 L164 304 Q170 276 164 242 Z" fill="none"/>
+    </g>
+
+    <!-- slender torso and neck, one shade tone, white chest -->
+    <path d="M130 214 Q190 200 248 202 Q272 196 280 160 L330 188 Q336 230 312 258 Q298 276 262 282 Q190 292 138 282 Q106 274 106 248 Q106 220 130 214 Z" fill="#e3772f" stroke="none"/>
+    <g clip-path="url(#fox-torso-clip)" stroke="none">
+      <rect x="100" y="150" width="240" height="150" fill="#c9611f"/>
+      <path d="M130 214 Q190 200 248 202 Q272 196 280 160 L330 188 Q336 230 312 258 Q298 276 262 282 Q190 292 138 282 Q106 274 106 248 Q106 220 130 214 Z" transform="translate(-6 -10)" fill="#e3772f"/>
+      <path d="M306 180 Q340 210 322 248 Q306 274 272 282 Q300 240 306 180 Z" fill="#fff7ee"/>
+    </g>
+    <path d="M130 214 Q190 200 248 202 Q272 196 280 160 M330 188 Q336 230 312 258 Q298 276 262 282 Q190 292 138 282 Q106 274 106 248 Q106 220 130 214" fill="none"/>
+    <path d="M164 244 Q172 266 160 284 M252 250 Q250 266 258 276" fill="none" stroke-width="6"/>
+
+    <g id="animal-head">
+      <!-- big pointed ears: far ear shows its black back, near ear its white inside and black tip -->
+      <path d="M304 140 Q314 90 340 70 Q352 104 342 148 Z" fill="#4f3c37"/>
+      <path d="M266 148 Q256 98 276 70 Q304 92 314 138 Z" fill="#e3772f"/>
+      <path d="M276 136 Q272 106 280 90 Q296 106 300 132 Z" fill="#fff7ee" stroke="none"/>
+      <path d="M262 96 Q268 78 276 70 Q286 78 292 86 Q276 84 262 96 Z" fill="#4f3c37" stroke="none"/>
+      <path d="M266 148 Q256 98 276 70 Q304 92 314 138" fill="none"/>
+
+      <!-- head: wide fluffy white cheeks -->
+      <path d="M260 178 Q252 136 296 128 Q340 126 348 162 Q352 192 320 206 Q290 214 272 204 Q260 196 260 178 Z" fill="#e3772f" stroke="none"/>
+      <g clip-path="url(#fox-head-clip)" stroke="none">
+        <path d="M256 176 Q284 186 306 178 Q330 170 356 178 L356 220 L256 220 Z" fill="#fff7ee"/>
+      </g>
+      <path d="M260 178 Q252 136 296 128 Q340 126 348 162 Q352 192 320 206 Q290 214 272 204 Q260 196 260 178 Z" fill="none"/>
+
+      <!-- muzzle: narrow and pointed, white below -->
+      <path d="M318 166 Q352 160 376 176 Q386 184 376 190 Q352 200 320 196 Q306 190 306 182 Z" fill="#fff7ee" stroke="none"/>
+      <g clip-path="url(#fox-muzzle-clip)" stroke="none">
+        <path d="M300 156 Q344 156 390 176 L390 182 Q344 176 300 184 Z" fill="#e3772f"/>
+      </g>
+      <path d="M318 166 Q352 160 376 176 Q386 184 376 190 Q352 200 326 198" fill="none"/>
+
+      <!-- nose, smile, cheek -->
+      <ellipse cx="380" cy="181" rx="8" ry="7" fill="#3b2f2c" stroke="none"/>
+      <circle cx="377" cy="178.5" r="2.4" fill="#ffffff" stroke="none"/>
+      <path d="M374 191 Q364 196 352 193" fill="none" stroke-width="6"/>
+      <ellipse cx="292" cy="186" rx="10" ry="6" fill="#ffb3c0" stroke="none"/>
+
+      <g id="animal-eyes" stroke="none" transform="translate(-2 -6)">
+        <ellipse cx="292" cy="164" rx="11" ry="13" fill="#3b2f2c"/>
+        <circle cx="288" cy="159" r="4.5" fill="#ffffff"/>
+        <circle cx="296" cy="169" r="2" fill="#ffffff"/>
+        <ellipse cx="327" cy="162" rx="10" ry="12.5" fill="#3b2f2c"/>
+        <circle cx="323" cy="157" r="4.2" fill="#ffffff"/>
+        <circle cx="331" cy="167" r="1.9" fill="#ffffff"/>
+      </g>
+    </g>
+  </g>
+</svg>

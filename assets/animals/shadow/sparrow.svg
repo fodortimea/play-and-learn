@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: house sparrow (házi veréb), perched on a branch, side view facing right. Original art for play-and-learn
+       (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. Branch on y 358.
+       Telling features (vs dove and swallow): small round chunky body, big round head with no visible neck, short thick
+       cone-shaped seed bill, short square tail cocked up, short wings, short legs.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- branch with a twig -->
+    <path d="M110 349 L376 349 M150 349 L128 326" fill="none" stroke-width="18"/>
+    <!-- short legs -->
+    <path d="M220 306 L218 336 M248 306 L250 336" fill="none" stroke-width="12"/>
+    <ellipse cx="220" cy="338" rx="13" ry="6"/>
+    <ellipse cx="252" cy="338" rx="13" ry="6"/>
+    <!-- short square tail, cocked up -->
+    <path d="M150 248 L74 196 Q64 204 66 216 L132 290 Z"/>
+    <!-- small round chunky body -->
+    <ellipse cx="222" cy="256" rx="94" ry="62" transform="rotate(-8 222 256)"/>
+    <!-- big round head, no visible neck -->
+    <circle cx="298" cy="190" r="50"/>
+    <!-- short thick cone bill -->
+    <path d="M340 172 L374 192 L342 210 Z"/>
+  </g>
+</svg>

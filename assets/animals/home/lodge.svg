@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Lodge of sticks and mud in a pond (hodvar): beaver. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A big dome of crossed sticks and mud standing in a pond, with a gnawed pencil-point stump on the shore.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-lodge-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-lodge-c1"><path d="M60 222 Q70 120 200 90 Q330 120 340 222 Z"/></clipPath>
+    <clipPath id="home-lodge-c2"><path d="M342 150 L342 118 L352 104 L356 118 L364 96 L374 118 L374 150 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-lodge-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M-4 150 Q-10 110 16 96 Q30 72 48 96 Q72 110 64 150 Z" fill="#8cc79a"/>
+      <path d="M56 150 Q50 110 76 96 Q90 72 108 96 Q132 110 124 150 Z" fill="#9fd3a9"/>
+      <path d="M116 150 Q110 110 136 96 Q150 72 168 96 Q192 110 184 150 Z" fill="#8cc79a"/>
+      <path d="M216 150 Q210 110 236 96 Q250 72 268 96 Q292 110 284 150 Z" fill="#9fd3a9"/>
+      <path d="M276 150 Q270 110 296 96 Q310 72 328 96 Q352 110 344 150 Z" fill="#8cc79a"/>
+      <path d="M336 150 Q330 110 356 96 Q370 72 388 96 Q412 110 404 150 Z" fill="#9fd3a9"/>
+      <path d="M0 150 H400 V300 H0 Z" fill="#8cc79a"/>
+      <path d="M0 168 Q200 156 400 168 V300 H0 Z" fill="#4aa3e6"/>
+      <path d="M0 250 H400 V300 H0 Z" fill="#3a86c4"/>
+      <g clip-path="url(#home-lodge-c1)"><path d="M60 222 Q70 120 200 90 Q330 120 340 222 Z" fill="#8f6947"/><path d="M60 222 Q70 120 200 90 Q330 120 340 222 Z" transform="translate(10 12)" fill="#b88f66"/></g><path d="M60 222 Q70 120 200 90 Q330 120 340 222 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M244 186 L315 207" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M244 186 L315 207" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M198 198 L252 161" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M198 198 L252 161" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M163 169 L211 119" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M163 169 L211 119" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M185 179 L129 134" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M185 179 L129 134" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M197 130 L120 129" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M197 130 L120 129" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M301 223 L239 170" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M301 223 L239 170" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M295 192 L225 196" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M295 192 L225 196" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M265 147 L336 193" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M265 147 L336 193" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M334 170 L255 161" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M334 170 L255 161" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M224 130 L170 147" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M224 130 L170 147" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M231 180 L171 164" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M231 180 L171 164" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M150 190 L112 153" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M150 190 L112 153" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M245 169 L306 221" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M245 169 L306 221" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M118 118 L175 161" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M118 118 L175 161" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M313 125 L254 158" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M313 125 L254 158" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M125 120 L210 146" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M125 120 L210 146" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M81 200 L169 183" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M81 200 L169 183" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M134 170 L192 196" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M134 170 L192 196" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M295 224 L231 170" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M295 224 L231 170" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M276 153 L221 181" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M276 153 L221 181" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M77 142 L135 186" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M77 142 L135 186" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M199 154 L150 189" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M199 154 L150 189" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M244 140 L206 182" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M244 140 L206 182" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M262 204 L202 137" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M262 204 L202 137" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M171 148 L103 180" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M171 148 L103 180" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M238 208 L303 179" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M238 208 L303 179" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M153 116 L203 137" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M153 116 L203 137" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M155 124 L95 156" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M155 124 L95 156" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M194 165 L116 207" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M194 165 L116 207" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M280 163 L228 162" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M280 163 L228 162" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M120 120 L96 96 M280 120 L306 98 M196 92 L190 62 M234 96 L254 70" fill="none" stroke="#3b2f2c" stroke-width="15"/><path d="M120 120 L96 96 M280 120 L306 98 M196 92 L190 62 M234 96 L254 70" fill="none" stroke="#b0784a" stroke-width="5"/>
+      <path d="M30 226 Q200 210 370 226" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M50 240 h60 M260 244 h70 M140 270 h70 M20 286 h40 M320 282 h50" fill="none" stroke="#dff1ff" stroke-width="6"/>
+      <g clip-path="url(#home-lodge-c2)"><path d="M342 150 L342 118 L352 104 L356 118 L364 96 L374 118 L374 150 Z" fill="#95623a"/><path d="M342 150 L342 118 L352 104 L356 118 L364 96 L374 118 L374 150 Z" transform="translate(-4 0)" fill="#b0784a"/></g><path d="M342 150 L342 118 L352 104 L356 118 L364 96 L374 118 L374 150 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M338 152 a20 6 0 1 0 40 0 a20 6 0 1 0 -40 0 Z" fill="#ecd7ae" stroke="#3b2f2c" stroke-width="5"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

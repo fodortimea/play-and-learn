@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Chamois footprints (zerge nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code hoof-cloven. Telling features: a hoof SPLIT into two halves, no dewclaw marks; the halves are
+       slim with POINTED tips that SPREAD APART at the front (a V-shaped gap, closed at the heels): the chamois
+       splays its toes to grip rock and snow. About 62 wide and 78 long.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-chamois-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one hoof half (the right toe), toes up; the left toe is its mirror, both turned out around the heel.
+         Scale 1 (outline 5) -->
+    <path id="foot-chamois-half" fill="#8f6947" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round"
+          d="M4 -38 Q11 -36 17 -25 Q25 -9 24 10 Q24 28 17 34 Q10 39 5 34 Q2 30 3 18 Q4 0 3 -16 Q3 -30 4 -38 Z"/>
+    <g id="foot-chamois-print">
+      <use href="#foot-chamois-half" transform="rotate(13 4 34)"/>
+      <use href="#foot-chamois-half" transform="scale(-1 1) rotate(13 4 34)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-chamois-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-chamois-print" transform="translate(134 188) rotate(6)"/>
+    <use href="#foot-chamois-print" transform="translate(266 110) rotate(6)"/>
+  </g>
+</svg>

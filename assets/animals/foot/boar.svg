@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Wild boar footprints (vaddiszno nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg; the pig layout of pig.svg).
+       Foot code hoof-cloven-dewclaw. Telling features: a hoof SPLIT into two halves with more POINTED tips than
+       the farm pig's, AND two DEWCLAW marks behind the hoof, set clearly WIDER apart than the hoof itself (the
+       boar's dewclaws always touch the ground). About 90 wide and 98 long with the dewclaws.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-boar-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one side (the right toe and its dewclaw), toes up; the left side is its mirror. Scale 1 (outline 5) -->
+    <g id="foot-boar-half" fill="#8f6947" stroke="#3b2f2c" stroke-width="5" stroke-linejoin="round">
+      <path d="M3 -42 Q13 -38 20 -24 Q28 -8 27 8 Q26 22 19 27 Q11 31 6 26 Q2 20 3 6 Q4 -16 3 -42 Z"/>
+      <ellipse cx="37" cy="44" rx="7.5" ry="10" transform="rotate(-24 37 44)"/>
+    </g>
+    <g id="foot-boar-print">
+      <use href="#foot-boar-half"/>
+      <use href="#foot-boar-half" transform="scale(-1 1)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-boar-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-boar-print" transform="translate(134 184) rotate(6)"/>
+    <use href="#foot-boar-print" transform="translate(266 106) rotate(6)"/>
+  </g>
+</svg>

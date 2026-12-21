@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: tawny owl (macskabagoly), perched upright on a branch, facing right. Original art for play-and-learn
+       (A-A1a), drawn directly as a silhouette (not traced). One flat ink fill. The branch is raised (y 326) so the tail tip
+       hangs below it; lowest point on y 358.
+       Telling features (vs eagle): very big round head with no ear tufts, the facial disc as a flat front with a notch
+       under it, a short hooked beak tip, stout upright egg-shaped body, folded wing tips crossing at the back,
+       a short tail tip below the perch, feathered feet on the branch.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- branch with a twig -->
+    <path d="M40 326 L360 326 M326 326 L348 304" fill="none" stroke-width="18"/>
+    <!-- short tail tip, below the perch -->
+    <path d="M168 300 L162 346 Q180 356 196 346 L204 304 Z"/>
+    <!-- folded wing tips at the back -->
+    <path d="M150 184 Q104 244 120 300 L146 318 L170 296 Z"/>
+    <!-- back of the head runs smoothly into the back -->
+    <path d="M130 130 Q120 180 126 232 L160 230 L152 166 Z"/>
+    <!-- stout egg-shaped body -->
+    <path d="M180 316 Q126 294 124 234 Q126 184 150 166 L264 168 Q292 192 290 238 Q286 292 240 318 Z"/>
+    <!-- feathered feet on the branch -->
+    <ellipse cx="212" cy="314" rx="16" ry="9"/>
+    <ellipse cx="246" cy="312" rx="16" ry="9"/>
+    <!-- very big round head, flat facial disc at the front, notch under it -->
+    <path d="M128 124 Q130 60 208 56 Q264 58 282 90 L286 146 Q284 160 270 164 L150 172 Q128 152 128 124 Z"/>
+    <!-- short hooked beak tip -->
+    <path d="M284 110 Q302 116 296 138 L284 134 Z"/>
+  </g>
+</svg>

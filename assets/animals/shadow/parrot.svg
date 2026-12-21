@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: macaw parrot (papagáj), perched on a branch, facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. The branch is raised (y 258) so the long tail hangs below it;
+       lowest point on y 358.
+       Telling features (vs other birds): a big deeply curved hooked bill, a round head, an upright body, a very long
+       narrow pointed tail hanging below the perch, feet gripping the branch.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- branch with a twig -->
+    <path d="M30 258 L372 258 M320 258 L344 236" fill="none" stroke-width="18"/>
+    <!-- very long narrow tail hanging below the perch -->
+    <path d="M206 254 L156 346 Q162 360 176 354 L240 262 Z"/>
+    <!-- folded wing: a step at the shoulder and the wing tip -->
+    <path d="M222 140 Q180 180 184 240 L200 274 L232 262 Z"/>
+    <!-- upright body -->
+    <path d="M226 266 Q188 246 192 188 Q198 134 246 116 Q288 116 296 158 Q302 210 268 256 Z"/>
+    <!-- feet on the branch -->
+    <path d="M238 258 Q244 240 262 244 L266 260 Z"/>
+    <!-- round head -->
+    <circle cx="272" cy="114" r="30"/>
+    <!-- big deeply curved hooked bill -->
+    <path d="M292 92 Q332 88 340 118 Q342 146 322 156 Q318 138 306 134 L292 132 Z"/>
+  </g>
+</svg>

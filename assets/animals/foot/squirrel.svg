@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Squirrel footprints (mokus nyoma): two bounds in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg; the hop layout of rabbit.svg).
+       Foot code paw-small. Telling features: the BOUNDING group of four prints: the two long HIND feet in front
+       and set wide apart, each with FIVE spread toes, and the two small FRONT feet behind them SIDE BY SIDE (not
+       one behind the other like the rabbit's), each with FOUR toes. Small, thin-toed, hand-like feet.
+       Hind print about 46 wide and 50 long, front print about 38 by 34.
+       Ids: foot-ground (the mud card), foot-prints (the bounds; could fade in bound by bound). -->
+  <defs>
+    <clipPath id="foot-squirrel-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- each foot is one pressed shape with one outline: an ink layer (palm stroke 8, toe lines 11.2) under the
+         pressed layer (palm fill, toe lines 3.2). Placed at scale 1.25, so everything renders as outline 5. -->
+    <g id="foot-squirrel-hind" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#3b2f2c">
+        <ellipse cx="0" cy="6" rx="7" ry="11" fill="#3b2f2c" stroke-width="8"/>
+        <path fill="none" stroke-width="11.2" d="M-5 0 L-18 -6 M-3 -4 L-12 -21 M0 -4 L0 -26 M3 -4 L12 -21 M5 0 L18 -6"/>
+      </g>
+      <g stroke="#8f6947">
+        <ellipse cx="0" cy="6" rx="7" ry="11" fill="#8f6947" stroke="none"/>
+        <path fill="none" stroke-width="3.2" d="M-5 0 L-18 -6 M-3 -4 L-12 -21 M0 -4 L0 -26 M3 -4 L12 -21 M5 0 L18 -6"/>
+      </g>
+    </g>
+    <g id="foot-squirrel-front" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#3b2f2c">
+        <circle cx="0" cy="4" r="6.5" fill="#3b2f2c" stroke-width="8"/>
+        <path fill="none" stroke-width="11.2" d="M-3 0 L-14 -6 M-1 -2 L-6 -16 M1 -2 L6 -16 M3 0 L14 -6"/>
+      </g>
+      <g stroke="#8f6947">
+        <circle cx="0" cy="4" r="6.5" fill="#8f6947" stroke="none"/>
+        <path fill="none" stroke-width="3.2" d="M-3 0 L-14 -6 M-1 -2 L-6 -16 M1 -2 L6 -16 M3 0 L14 -6"/>
+      </g>
+    </g>
+    <!-- one bound, toes up, centred on 0 0: hind feet ahead and wide apart, front feet behind, side by side -->
+    <g id="foot-squirrel-hop">
+      <use href="#foot-squirrel-hind" transform="translate(26 -22) rotate(8)"/>
+      <use href="#foot-squirrel-hind" transform="translate(-26 -22) scale(-1 1) rotate(8)"/>
+      <use href="#foot-squirrel-front" transform="translate(13 22)"/>
+      <use href="#foot-squirrel-front" transform="translate(-13 22) scale(-1 1)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-squirrel-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- two bounds, going up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-squirrel-hop" transform="translate(134 192) rotate(6) scale(1.25)"/>
+    <use href="#foot-squirrel-hop" transform="translate(266 112) rotate(6) scale(1.25)"/>
+  </g>
+</svg>

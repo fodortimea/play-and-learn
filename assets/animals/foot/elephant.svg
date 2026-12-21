@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Elephant footprints (elefant nyoma): a short trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code round-pad. Telling features: a HUGE, almost ROUND print with no toes and no claws (the elephant
+       walks on a thick cushioned pad), small rounded NAIL marks bulging from its front edge, and a net of faint
+       CRACKS across the sole (the wrinkled skin under the foot). The biggest print of the game: about 136 wide
+       and 138 long.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-elephant-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one front foot, toes up, centred on 0 0, drawn at scale 1: nail bumps and the pad outlined 5 (the pad
+         covers the inner half of each nail, so they bulge from the rim); cracks 5 in the wet-mud colour -->
+    <g id="foot-elephant-print" stroke-linecap="round" stroke-linejoin="round">
+      <g fill="#8f6947" stroke="#3b2f2c" stroke-width="5">
+        <ellipse cx="-41" cy="-44" rx="11" ry="8" transform="rotate(-44 -41 -44)"/>
+        <ellipse cx="-15" cy="-59" rx="11" ry="8" transform="rotate(-15 -15 -59)"/>
+        <ellipse cx="15" cy="-59" rx="11" ry="8" transform="rotate(15 15 -59)"/>
+        <ellipse cx="41" cy="-44" rx="11" ry="8" transform="rotate(44 41 -44)"/>
+        <ellipse cx="0" cy="2" rx="64" ry="62"/>
+      </g>
+      <path fill="none" stroke="#b88f66" stroke-width="5" stroke-linejoin="round"
+            d="M-48 -4 L-26 0 L-10 -12 L8 -6 L30 -14 L50 -2 M-26 0 L-32 22 L-12 36 M8 -6 L12 16 L-12 36 M12 16 L38 24 M-10 -12 L-18 -38 M30 -14 L24 -40 M-12 36 L-8 54 M38 24 L44 40"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-elephant-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-elephant-print" transform="translate(124 194) rotate(6)"/>
+    <use href="#foot-elephant-print" transform="translate(262 120) rotate(6)"/>
+  </g>
+</svg>

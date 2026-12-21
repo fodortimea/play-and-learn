@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: shark (cápa), swimming, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Swimming, so it floats: centred in the frame (y 100 to 284), not
+       on the baseline.
+       Telling features (vs dolphin and whale): a tall triangular dorsal fin (rounded tip), a tail fin with a much longer
+       upper lobe, a pointed snout with no beak, large pectoral fins, a small second dorsal fin and a small anal fin.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail fin, the upper lobe much longer -->
+    <path d="M62 206 L24 140 Q16 130 18 146 L36 204 L24 252 Q24 262 32 256 L66 214 Z"/>
+    <!-- tall triangular dorsal fin -->
+    <path d="M196 174 Q218 124 238 104 Q240 142 262 172 Z"/>
+    <!-- small second dorsal and anal fins -->
+    <path d="M96 194 L108 176 L120 194 Z M104 220 L110 236 L128 222 Z"/>
+    <!-- large pectoral fin -->
+    <path d="M262 226 Q250 260 226 282 Q254 276 292 230 Z"/>
+    <!-- small pelvic fin -->
+    <path d="M152 230 L146 248 L170 232 Z"/>
+    <!-- body, pointed snout -->
+    <path d="M44 202 Q90 182 170 172 Q250 164 320 180 Q370 192 388 208 Q370 222 320 228 Q250 238 170 234 Q90 226 44 214 Z"/>
+  </g>
+</svg>

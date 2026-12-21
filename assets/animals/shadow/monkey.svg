@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: monkey (majom), a generic long-tailed monkey sitting, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Sitting on y 358.
+       Telling features: a long thin tail curling up at the end, a round head with a round ear on the side and a short
+       muzzle, long arms reaching to the ground, sitting with the knee up and the long foot flat.
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- long thin tail, curling up at the end -->
+    <path d="M180 326 Q110 352 74 320 Q40 286 62 250 Q84 222 110 236 Q128 252 112 270 Q100 280 90 270" fill="none" stroke-width="13"/>
+    <!-- body, leaning forward -->
+    <ellipse cx="226" cy="266" rx="50" ry="66" transform="rotate(18 226 266)"/>
+    <!-- thigh with the knee up, long foot flat -->
+    <ellipse cx="214" cy="318" rx="50" ry="30" transform="rotate(-12 214 318)"/>
+    <ellipse cx="252" cy="350" rx="34" ry="6"/>
+    <!-- long arm reaching to the ground -->
+    <path d="M262 226 Q292 276 292 340" fill="none" stroke-width="22"/>
+    <ellipse cx="300" cy="350" rx="16" ry="6"/>
+    <!-- round ear on the side of the head -->
+    <circle cx="250" cy="174" r="15"/>
+    <!-- round head, short muzzle -->
+    <circle cx="284" cy="176" r="38"/>
+    <ellipse cx="318" cy="192" rx="20" ry="17"/>
+  </g>
+</svg>

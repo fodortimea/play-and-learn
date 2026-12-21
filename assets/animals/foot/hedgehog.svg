@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Hedgehog footprints (sun nyoma): a short walking trail in soft mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code paw-small. Telling features: TINY prints like little HANDS: FIVE short toes spread around a
+       rounded palm on both feet; the front foot is wide like a star, the hind foot longer and narrower, landing
+       just behind it. Each print about 44 wide; one step (front and hind) about 80 long.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in step by step). -->
+  <defs>
+    <clipPath id="foot-hedgehog-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- each foot is one pressed shape with one outline: an ink layer (palm stroke 7.14, toe lines 9.3) under the
+         pressed layer (palm fill, toe lines 2.14). Placed at scale 1.4, so everything renders as outline 5. -->
+    <g id="foot-hedgehog-front" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#3b2f2c">
+        <ellipse cx="0" cy="3" rx="8" ry="6" fill="#3b2f2c" stroke-width="7.14"/>
+        <path fill="none" stroke-width="9.3" d="M-4 2 L-16 -4 M-3 -1 L-11 -12 M0 -1 L0 -16 M3 -1 L11 -12 M4 2 L16 -4"/>
+      </g>
+      <g stroke="#8f6947">
+        <ellipse cx="0" cy="3" rx="8" ry="6" fill="#8f6947" stroke="none"/>
+        <path fill="none" stroke-width="2.14" d="M-4 2 L-16 -4 M-3 -1 L-11 -12 M0 -1 L0 -16 M3 -1 L11 -12 M4 2 L16 -4"/>
+      </g>
+    </g>
+    <g id="foot-hedgehog-hind" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#3b2f2c">
+        <ellipse cx="0" cy="4" rx="6" ry="9" fill="#3b2f2c" stroke-width="7.14"/>
+        <path fill="none" stroke-width="9.3" d="M-3 0 L-13 -6 M-2 -3 L-9 -15 M0 -3 L0 -19 M2 -3 L9 -15 M3 0 L13 -6"/>
+      </g>
+      <g stroke="#8f6947">
+        <ellipse cx="0" cy="4" rx="6" ry="9" fill="#8f6947" stroke="none"/>
+        <path fill="none" stroke-width="2.14" d="M-3 0 L-13 -6 M-2 -3 L-9 -15 M0 -3 L0 -19 M2 -3 L9 -15 M3 0 L13 -6"/>
+      </g>
+    </g>
+    <!-- one step, toes up, centred on 0 0: the front foot, and the hind foot just behind it -->
+    <g id="foot-hedgehog-step">
+      <use href="#foot-hedgehog-front" transform="translate(-9 -14)"/>
+      <use href="#foot-hedgehog-hind" transform="translate(9 20)"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-hedgehog-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right: a left step, then a right step -->
+  <g id="foot-prints">
+    <use href="#foot-hedgehog-step" transform="translate(134 188) rotate(6) scale(-1.4 1.4)"/>
+    <use href="#foot-hedgehog-step" transform="translate(266 110) rotate(6) scale(1.4)"/>
+  </g>
+</svg>

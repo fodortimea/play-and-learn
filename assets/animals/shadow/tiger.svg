@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Shadow clue: tiger (tigris), standing, side view facing right. Original art for play-and-learn (A-A1b), drawn directly
+       as a silhouette (not traced). One flat ink fill. Feet on y 358.
+       Telling features (vs lion): no mane; a big cat's head with a round, flat face, a short muzzle, small rounded ears set
+       well apart and a ruff of fur flaring at the cheeks along the jaw line; a long, low-slung heavy body (longer and lower
+       than the lion's); a long thick tail without a tuft held in a low curve with the tip turned up.
+       (vs lynx: long tail, round ears without tufts.)
+       Id: shadow-body. -->
+  <g id="shadow-body" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs: strong; hocks back, wrists in front, big round paws -->
+    <path d="M 154.5 230 Q 164.7 258.6 149.5 279.4 L 131.3 309.9 L 129.5 338.5 Q 139.7 338.5 142.6 348.2 Q 143.8 354 134.5 354 L 113.8 354 Q 109.2 354 111.8 346.2 L 116.7 315.6 Q 113.6 309.9 110.5 304.2 Q 105.8 266.1 103.8 230 Z"/>
+    <path d="M 180.5 230 Q 196.5 258.6 185.5 279.4 L 173.6 309.9 L 177.4 338.5 Q 187.8 338.5 192.4 348.2 Q 194.9 354 185.5 354 L 164.9 354 Q 160.3 354 161.3 346.2 L 160.1 315.6 Q 155.8 309.9 151.5 304.2 Q 139.1 266.1 129.9 230 Z"/>
+    <path d="M 267.1 248 Q 267.5 280.5 258.5 308.2 L 254.9 334.1 Q 256.1 341.3 261.3 344.1 Q 267.9 348.6 263.1 354 L 238.6 354 Q 234.3 354 236.6 345 L 241.1 332.3 L 242.8 308.2 Q 243.6 271.1 236.5 248 Z"/>
+    <path d="M 301.2 248 Q 306.8 280.5 302.5 308.2 L 303.2 334.1 Q 305.6 341.3 311.1 344.1 Q 318.6 348.6 314.7 354 L 290.2 354 Q 285.8 354 286.7 345 L 289 332.3 L 286.7 308.2 Q 281.5 271.1 270.6 248 Z"/>
+    <!-- /legs -->
+    <!-- long thick tail in a low curve, tip turned up, no tuft -->
+    <path d="M100 222 Q58 240 50 288 Q48 324 66 330 Q84 334 90 312" fill="none" stroke-width="15"/>
+    <!-- long, low-slung heavy body -->
+    <path d="M100 222 Q124 198 200 202 L270 202 Q306 204 312 232 Q314 264 290 278 Q246 286 190 284 L130 280 Q96 272 92 246 Q92 228 100 222 Z"/>
+    <!-- neck, head carried low -->
+    <path d="M262 212 Q290 196 310 190 L334 228 Q320 258 294 268 Z"/>
+    <!-- small rounded ears set well apart -->
+    <circle cx="304" cy="184" r="10"/>
+    <circle cx="344" cy="182" r="10"/>
+    <!-- round, flat face with a short muzzle -->
+    <ellipse cx="326" cy="210" rx="36" ry="30"/>
+    <path d="M346 198 Q370 200 372 214 Q372 228 354 232 L340 232 Z"/>
+    <!-- cheek ruff flaring at the jaw line -->
+    <path d="M300 212 Q280 244 292 264 Q304 250 314 262 Q320 246 332 254 Q336 238 348 238 Z"/>
+  </g>
+</svg>

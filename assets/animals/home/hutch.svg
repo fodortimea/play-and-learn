@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Rabbit hutch (nyulketrec): rabbit. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A wooden hutch on legs: a wire-mesh run with straw on the left, a closed sleeping room with a round hole on the right.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-hutch-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-hutch-c1"><path d="M64 96 L336 96 L336 214 L64 214 Z"/></clipPath>
+    <clipPath id="home-hutch-c2"><path d="M50 84 L350 84 Q358 84 358 92 L358 100 Q358 108 350 108 L50 108 Q42 108 42 100 L42 92 Q42 84 50 84 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-hutch-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 198 Q60 158 130 178 Q200 142 270 176 Q340 154 400 188 V300 H0 Z" fill="#b7d8cf"/>
+      <path d="M0 238 Q100 224 200 234 Q300 244 400 228 V300 H0 Z" fill="#bfe39b"/>
+      <path d="M0 284 Q120 268 220 282 Q320 294 400 278 V300 H0 Z" fill="#addb89"/>
+      <path d="M76 200 L92 200 L92 270 Q84 276 76 270 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M308 200 L324 200 L324 270 Q316 276 308 270 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-hutch-c1)"><path d="M64 96 L336 96 L336 214 L64 214 Z" fill="#95623a"/><path d="M64 96 L336 96 L336 214 L64 214 Z" transform="translate(-12 0)" fill="#b0784a"/></g><path d="M64 96 L336 96 L336 214 L64 214 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M84 114 H236 V196 H84 Z" fill="#4f3c37"/>
+      <path d="M84 172 Q120 160 160 170 Q200 160 236 170 V196 H84 Z" fill="#ffc83a"/>
+      <path d="M102 114 V196" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M120 114 V196" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M138 114 V196" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M156 114 V196" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M174 114 V196" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M192 114 V196" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M210 114 V196" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M228 114 V196" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M84 130 H236" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M84 148 H236" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M84 166 H236" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M84 184 H236" fill="none" stroke="#a59f99" stroke-width="5"/>
+      <path d="M84 114 H236 V196 H84 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M252 114 L318 114 L318 196 L252 196 Z" fill="#95623a" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M271 146 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M304 170 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 Z" fill="#3b2f2c"/>
+      <g clip-path="url(#home-hutch-c2)"><path d="M50 84 L350 84 Q358 84 358 92 L358 100 Q358 108 350 108 L50 108 Q42 108 42 100 L42 92 Q42 84 50 84 Z" fill="#77716c"/><path d="M50 84 L350 84 Q358 84 358 92 L358 100 Q358 108 350 108 L50 108 Q42 108 42 100 L42 92 Q42 84 50 84 Z" transform="translate(0 -6)" fill="#95623a"/></g><path d="M50 84 L350 84 Q358 84 358 92 L358 100 Q358 108 350 108 L50 108 Q42 108 42 100 L42 92 Q42 84 50 84 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M140 236 l10 -8 M164 240 l12 -2 M230 244 l10 -8 M250 246 l12 -2" fill="none" stroke="#e59a00" stroke-width="6"/>
+      <path d="M30 278 q-2.0 -14.0 -10.0 -20.0 M36.0 278 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+      <path d="M360 280 q-2.0 -14.0 -10.0 -20.0 M366.0 280 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>

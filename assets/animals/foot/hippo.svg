@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Hippo footprints (vizilo nyoma): a short trail in soft river mud. Original art for play-and-learn.
+       Style: docs/spikes/animal-art/style.md (the A-S1 mud card of foot-wolf.svg).
+       Foot code four-toed. Telling features: a big print with FOUR fat, ROUNDED TOES spread in a fan in front of a
+       round sole, all pressed in as one shape (like a four-leaf clover), no claws and no split hoof. About 124
+       wide and 104 long.
+       Ids: foot-ground (the mud card), foot-prints (the trail; could fade in print by print). -->
+  <defs>
+    <clipPath id="foot-hippo-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <!-- one foot, toes up, centred on 0 0, drawn at scale 1 as one pressed shape with one outline: the toes and
+         sole stroked 10 in ink under the same shapes filled pressed (outline 5) -->
+    <g id="foot-hippo-shapes">
+      <ellipse cx="0" cy="14" rx="30" ry="26"/>
+      <ellipse cx="-36" cy="-6" rx="16" ry="22" transform="rotate(-50 -36 -6)"/>
+      <ellipse cx="-14" cy="-30" rx="16" ry="22" transform="rotate(-16 -14 -30)"/>
+      <ellipse cx="14" cy="-30" rx="16" ry="22" transform="rotate(16 14 -30)"/>
+      <ellipse cx="36" cy="-6" rx="16" ry="22" transform="rotate(50 36 -6)"/>
+    </g>
+    <g id="foot-hippo-print">
+      <use href="#foot-hippo-shapes" fill="#3b2f2c" stroke="#3b2f2c" stroke-width="10"/>
+      <use href="#foot-hippo-shapes" fill="#8f6947"/>
+      <!-- fill only: closes the tiny gaps where the toes meet the sole, so no ink shows inside the print -->
+      <ellipse cx="0" cy="-10" rx="30" ry="22" fill="#8f6947"/>
+    </g>
+  </defs>
+
+  <g id="foot-ground">
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="#c9a27a"/>
+    <g clip-path="url(#foot-hippo-card-clip)">
+      <path d="M-10 230 Q90 196 190 236 Q290 276 410 232 L410 310 L-10 310 Z" fill="#b88f66"/>
+      <g fill="#a8825d">
+        <ellipse cx="340" cy="232" rx="12" ry="7"/>
+        <ellipse cx="62" cy="62" rx="9" ry="6"/>
+        <ellipse cx="78" cy="76" rx="6" ry="4"/>
+      </g>
+      <g fill="none" stroke="#3cae6c" stroke-width="8" stroke-linecap="round">
+        <path d="M352 68 Q350 44 340 32 M360 70 Q366 46 380 38 M346 70 Q336 56 324 54"/>
+        <path d="M34 270 Q32 252 22 242 M42 272 Q48 254 60 248"/>
+      </g>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+
+  <!-- the trail, walking up and to the right -->
+  <g id="foot-prints">
+    <use href="#foot-hippo-print" transform="translate(134 188) rotate(6)"/>
+    <use href="#foot-hippo-print" transform="translate(266 114) rotate(6)"/>
+  </g>
+</svg>

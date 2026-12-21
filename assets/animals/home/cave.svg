@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Cave (barlang): bat. Original art for play-and-learn (A-A2c).
+       Style: docs/spikes/animal-art/style.md (the 400x300 rounded clue card, ink outline 8 / 6 / 5).
+       A grey rock face with a big, tall, dark cave mouth; pointed-but-rounded stalactites hang from the ceiling and stalagmites rise from the floor.
+       Ids: home-card (the whole card). -->
+  <defs>
+    <clipPath id="home-cave-card-clip"><rect x="4" y="4" width="392" height="292" rx="32"/></clipPath>
+    <clipPath id="home-cave-c1"><path d="M-10 310 L-10 -10 L410 -10 L410 310 Z"/></clipPath>
+    <clipPath id="home-cave-c2"><path d="M22 120 a40 30 0 1 0 80 0 a40 30 0 1 0 -80 0 Z"/></clipPath>
+    <clipPath id="home-cave-c3"><path d="M296 110 a42 32 0 1 0 84 0 a42 32 0 1 0 -84 0 Z"/></clipPath>
+    <clipPath id="home-cave-c4"><path d="M12 220 a34 28 0 1 0 68 0 a34 28 0 1 0 -68 0 Z"/></clipPath>
+    <clipPath id="home-cave-c5"><path d="M322 220 a34 30 0 1 0 68 0 a34 30 0 1 0 -68 0 Z"/></clipPath>
+    <clipPath id="home-cave-c6"><path d="M140 24 a60 22 0 1 0 120 0 a60 22 0 1 0 -120 0 Z"/></clipPath>
+    <clipPath id="home-cave-c7"><path d="M40 300 Q36 266 70 262 Q104 262 108 296 Z"/></clipPath>
+    <clipPath id="home-cave-c8"><path d="M300 300 Q300 270 334 268 Q366 270 366 300 Z"/></clipPath>
+  </defs>
+  <g id="home-card">
+    <g clip-path="url(#home-cave-card-clip)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 H400 V300 H0 Z" fill="#dff1ff"/>
+      <path d="M0 260 Q200 246 400 262 V300 H0 Z" fill="#bfe39b"/>
+      <g clip-path="url(#home-cave-c1)"><path d="M-10 310 L-10 -10 L410 -10 L410 310 Z" fill="#8a847e"/><path d="M-10 310 L-10 -10 L410 -10 L410 310 Z" transform="translate(0 0)" fill="#a59f99"/></g><path d="M-10 310 L-10 -10 L410 -10 L410 310 Z" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M-10 -10 H410 V40 Q300 60 200 44 Q100 30 -10 50 Z" fill="#8a847e"/>
+      <path d="M70 310 Q60 140 130 76 Q200 30 270 76 Q340 140 330 310 Z" fill="#4f3c37" stroke="#3b2f2c" stroke-width="8"/>
+      <path d="M120 310 Q120 200 160 150 Q200 120 240 150 Q280 200 280 310 Z" fill="#3b2f2c" opacity="0.45"/>
+      <path d="M92 300 Q84 160 140 100 Q200 60 260 100 Q316 160 308 300" fill="none" stroke="#8a847e" stroke-width="10"/>
+      <g clip-path="url(#home-cave-c2)"><path d="M22 120 a40 30 0 1 0 80 0 a40 30 0 1 0 -80 0 Z" fill="#8a847e"/><path d="M22 120 a40 30 0 1 0 80 0 a40 30 0 1 0 -80 0 Z" transform="translate(-6 -6)" fill="#a59f99"/></g><path d="M22 120 a40 30 0 1 0 80 0 a40 30 0 1 0 -80 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-cave-c3)"><path d="M296 110 a42 32 0 1 0 84 0 a42 32 0 1 0 -84 0 Z" fill="#8a847e"/><path d="M296 110 a42 32 0 1 0 84 0 a42 32 0 1 0 -84 0 Z" transform="translate(-6 -6)" fill="#a59f99"/></g><path d="M296 110 a42 32 0 1 0 84 0 a42 32 0 1 0 -84 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-cave-c4)"><path d="M12 220 a34 28 0 1 0 68 0 a34 28 0 1 0 -68 0 Z" fill="#8a847e"/><path d="M12 220 a34 28 0 1 0 68 0 a34 28 0 1 0 -68 0 Z" transform="translate(-6 -6)" fill="#a59f99"/></g><path d="M12 220 a34 28 0 1 0 68 0 a34 28 0 1 0 -68 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-cave-c5)"><path d="M322 220 a34 30 0 1 0 68 0 a34 30 0 1 0 -68 0 Z" fill="#8a847e"/><path d="M322 220 a34 30 0 1 0 68 0 a34 30 0 1 0 -68 0 Z" transform="translate(-6 -6)" fill="#a59f99"/></g><path d="M322 220 a34 30 0 1 0 68 0 a34 30 0 1 0 -68 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-cave-c6)"><path d="M140 24 a60 22 0 1 0 120 0 a60 22 0 1 0 -120 0 Z" fill="#8a847e"/><path d="M140 24 a60 22 0 1 0 120 0 a60 22 0 1 0 -120 0 Z" transform="translate(-6 -6)" fill="#a59f99"/></g><path d="M140 24 a60 22 0 1 0 120 0 a60 22 0 1 0 -120 0 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M60 310 Q200 262 340 310 Z" fill="#addb89"/>
+      <g clip-path="url(#home-cave-c7)"><path d="M40 300 Q36 266 70 262 Q104 262 108 296 Z" fill="#8a847e"/><path d="M40 300 Q36 266 70 262 Q104 262 108 296 Z" transform="translate(-5 -5)" fill="#a59f99"/></g><path d="M40 300 Q36 266 70 262 Q104 262 108 296 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <g clip-path="url(#home-cave-c8)"><path d="M300 300 Q300 270 334 268 Q366 270 366 300 Z" fill="#8a847e"/><path d="M300 300 Q300 270 334 268 Q366 270 366 300 Z" transform="translate(-5 -5)" fill="#a59f99"/></g><path d="M300 300 Q300 270 334 268 Q366 270 366 300 Z" fill="none" stroke="#3b2f2c" stroke-width="6"/>
+      <path d="M30 300 q-2.0 -14.0 -10.0 -20.0 M36.0 300 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+      <path d="M370 300 q-2.0 -14.0 -10.0 -20.0 M376.0 300 q4.0 -14.0 12.0 -18.0" fill="none" stroke="#7cbf62" stroke-width="6"/>
+      <path d="M70 310 Q60 140 130 76 Q200 30 270 76 Q340 140 330 310" fill="none" stroke="#3b2f2c" stroke-width="10"/>
+    </g>
+    <rect x="4" y="4" width="392" height="292" rx="32" fill="none" stroke="#3b2f2c" stroke-width="8"/>
+  </g>
+</svg>
