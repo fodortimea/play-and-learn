@@ -14,7 +14,7 @@
 //   time   value = 'day' | 'night' (only where clear-cut)                  asset assets/animals/time/<value>.svg
 // An animal lacking a kind simply has no entry for it (the design's "-"), so it is never a suspect or target for that kind.
 //
-// Animal shape: { id, family, image, reveal, place, sound?: <path>, clues: { <kind>: { value, asset } }, nameKey, factKey }
+// Animal shape: { id, family, image, reveal, place, sound?: <path>, clues: { <kind>: { value, asset } }, nameKey, factKey (the original), factKeys: [factKey, .1 .. .4] }
 //   image = the card portrait (photo/<id>.jpg), reveal = the 1600x900 photo shown when solved, place = the animal's PLACES value,
 //   face = [x, y] percent of the reveal photo where the head is.
 //
@@ -22,7 +22,7 @@
 //   an.name, an.intro, an.case, an.look-again, an.listen-again, an.solved, an.next-clue, an.done     (FLOW_KEYS)
 //   an.clue.<kind>        lead-in of a clue, kinds sound shadow foot cover home food ("Hallgasd!", "Nezd ezt a nyomot!")
 //   an.animal.<id>        the animal's name ("Ez a hiuz.")
-//   an.fact.<id>          the reveal fact
+//   an.fact.<id>          the reveal fact; an.fact.<id>.1 .. .4 four more, one of the five is told per reveal
 //   an.trait.<id>.<kind>  what is true of THIS animal for the kind, spoken when it is picked wrongly; kinds sound shadow foot cover home
 //   an.food.<food>        "Dot eszik." : the clue line of a food value AND the wrong-pick line for a wrong animal's food
 //   an.where.<place>      "Az erdoben el." : clue line of a place AND the wrong-pick line of an animal living elsewhere
@@ -288,6 +288,7 @@ function buildAnimal([id, family, foot, cover, home, food, where, time]) {
     clues,
     nameKey: `an.animal.${id}`,
     factKey: `an.fact.${id}`,
+    factKeys: [`an.fact.${id}`, ...[1, 2, 3, 4].map((n) => `an.fact.${id}.${n}`)],
   };
   if (clues.sound) animal.sound = clues.sound.asset;
   return animal;
@@ -325,7 +326,7 @@ export function allLineKeys() {
   const keys = new Set(FLOW_KEYS);
   for (const a of ANIMALS) {
     keys.add(a.nameKey);
-    keys.add(a.factKey);
+    for (const k of a.factKeys) keys.add(k);
     for (const kind of Object.keys(a.clues)) keys.add(hintLineKey(a, kind));
   }
   return [...keys];

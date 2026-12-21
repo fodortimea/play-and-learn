@@ -30,7 +30,7 @@ import { preload } from '../core/loader.js';
 import { h, icon, burst } from '../core/ui.js';
 import { t } from '../core/lang.js';
 import { LEVELS, animalById, facePosition, puppyAsset, puppyHappyAsset } from './animals-data.js';
-import { pickCases, judge, hintDue } from './animals-logic.js';
+import { pickCases, judge, hintDue, newFactMemory, pickFact } from './animals-logic.js';
 
 const STALE = { stale: true };           // thrown by guarded awaits after the child left
 const READY_MAX_MS = 8000;               // a case shows even if a file is slow: pictures then fill in, never block the game
@@ -329,8 +329,9 @@ function playCase({ ctx, round, c, index, total, warm, prefetchNext }) {
     await wait(500);
     await say('an.solved');
     await say(res.nameKey);
-    ctx.setHear(() => { speakChain([res.nameKey, res.factKey]).catch(ignoreStale); });   // in the reveal: the name and the fact again
-    await rsay(res.factKey);
+    const factKey = pickFact(target.id, facts, Math.random);   // chosen once: hear-again repeats this same fact
+    ctx.setHear(() => { speakChain([res.nameKey, factKey]).catch(ignoreStale); });   // in the reveal: the name and the fact again
+    await rsay(factKey);
     if (index === total - 1) await say('an.done');
     next.classList.add('is-in');
     await wait(200);
@@ -370,6 +371,8 @@ function ignoreStale(e) {
 }
 
 /* ---------- one play-through ---------- */
+// Facts already told, per animal: lives for the page (not stored, INV-4), so replays in one sitting hear new facts.
+const facts = newFactMemory();
 let endRound = null;
 function start(ctx) {
   const gen = ++generation;

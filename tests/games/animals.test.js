@@ -9,7 +9,7 @@ import {
   facePosition,
 } from '../../js/games/animals-data.js';
 import {
-  suspectCandidates, canBeTarget, suspects, buildCase, caseTargets, pickCases, judge, fitsClue, hintDue,
+  suspectCandidates, canBeTarget, suspects, buildCase, caseTargets, pickCases, judge, fitsClue, hintDue, newFactMemory, pickFact,
 } from '../../js/games/animals-logic.js';
 
 function seeded(seed) {
@@ -47,6 +47,7 @@ test('data: 62 unique animals, ids and fields well-formed', () => {
     assert.equal(a.reveal, `assets/animals/reveal/${a.id}.jpg`);
     assert.equal(a.nameKey, `an.animal.${a.id}`);
     assert.equal(a.factKey, `an.fact.${a.id}`);
+    assert.deepEqual(a.factKeys, [a.factKey, ...[1, 2, 3, 4].map((n) => `an.fact.${a.id}.${n}`)]);
     assert.equal(animalById(a.id), a);
     assert.equal(a.clues.where.value, a.place);
   }
@@ -168,6 +169,7 @@ test('data: line keys are well-formed, unique, complete and only for what exists
   for (const kind of LEAD_KINDS) assert.ok(keys.includes(`an.clue.${kind}`), kind);
   for (const a of ANIMALS) {
     assert.ok(keys.includes(a.nameKey) && keys.includes(a.factKey));
+    for (const k of a.factKeys) assert.ok(keys.includes(k), k);
     for (const kind of TRAIT_KINDS) {
       assert.equal(keys.includes(`an.trait.${a.id}.${kind}`), Boolean(a.clues[kind]), `${a.id} trait ${kind}`);
     }
@@ -183,7 +185,7 @@ test('data: line keys are well-formed, unique, complete and only for what exists
   assert.throws(() => hintLineKey(animalById('bat'), 'sound'));
   // a trait for a kind the animal lacks must not exist
   assert.ok(!keys.includes('an.trait.bat.sound'));
-  assert.ok(keys.length > 300 && keys.length < 600, `key count ${keys.length}`);
+  assert.ok(keys.length === 427 + 62 * 4, `key count ${keys.length}`);
 });
 
 // ---- suspects (levels 1 and 2) ----
@@ -487,4 +489,45 @@ test('facePosition: the face is centred where the photo allows, never past an ed
     }
   }
   assert.deepEqual(facePosition([50, 50], 1600 * 0.88, 900 * 0.88), [50, 50]);   // exact fit: nothing to move
+});
+
+test('pickFact: five facts per animal, none repeated until all are told, then it starts over', () => {
+  const rngs = [() => 0, () => 0.999, () => 0.5];
+  for (const rng of rngs) {
+    const mem = newFactMemory();
+    for (const id of ['cow', 'fox']) {
+      const all = animalById(id).factKeys;
+      const told = [];
+      for (let i = 0; i < 5; i++) told.push(pickFact(id, mem, rng));
+      assert.deepEqual([...told].sort(), [...all].sort(), `${id}: all five, once each`);
+      const again = pickFact(id, mem, rng);
+      assert.ok(all.includes(again), 'after all five it starts over');
+      assert.notEqual(again, told[4], 'the first fact of a new cycle is not the one told last');
+    }
+  }
+});
+
+test('pickFact: deterministic with the injected rng, memory is per animal', () => {
+  const a = newFactMemory(), b = newFactMemory();
+  const seq = [0.1, 0.7, 0.3, 0.9];
+  const run = (mem) => { let i = 0; return [1, 2, 3, 4].map(() => pickFact('cow', mem, () => seq[i++ % seq.length])); };
+  assert.deepEqual(run(a), run(b));
+  const mem = newFactMemory();
+  const first = pickFact('cow', mem, () => 0);
+  assert.equal(first, 'an.fact.cow');
+  assert.equal(pickFact('horse', mem, () => 0), 'an.fact.horse');   // another animal is unaffected
+  assert.notEqual(pickFact('cow', mem, () => 0), first);
+  assert.equal(pickFact('cow', newFactMemory(), () => 0), first);   // a new game run forgets
+});
+
+test('pickFact: the new cycle never opens with the last fact told, over many cycles', () => {
+  let seed = 7;
+  const rng = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+  const mem = newFactMemory();
+  let last = null;
+  for (let i = 0; i < 200; i++) {
+    const k = pickFact('owl', mem, rng);
+    if (i % 5 === 0 && last) assert.notEqual(k, last);
+    last = k;
+  }
 });

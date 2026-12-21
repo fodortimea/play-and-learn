@@ -13,6 +13,8 @@
 //   pickCases(level, rng)                   -> level.cases built cases: distinct targets, kinds and families varied
 //   judge(caseObj, animalId)                -> { right, lineKey, nameKey, factKey?, ruledOutBy? }
 //   fitsClue(animalId, clue)                -> bool
+//   newFactMemory()                         -> Map (animal id -> what was told so far; lives as long as the page)
+//   pickFact(animalId, memory, rng)         -> one of the animal's factKeys, never one already told; starts over once all are told, skipping the last told
 //   hintDue(level, wrongStreak)             -> true once the clue should be played/pulsed again
 import { LEVELS, ANIMALS, animalById, valueOf, poolOf, hintLineKey, clueLineKey } from './animals-data.js';
 
@@ -241,3 +243,24 @@ export function judge(caseObj, animalId) {
 
 // After `wrongStreak` wrong picks in a row the clue is played/pulsed again.
 export const hintDue = (level, wrongStreak) => wrongStreak >= levelCfg(level).hintAfter;
+
+// ---- reveal facts ----
+
+export const newFactMemory = () => new Map();
+
+// Random among the animal's facts that have not been told yet; when all are told the animal starts over, and the fact
+// told last is left out of the first pick of the new cycle. Records the pick in `memory`.
+export function pickFact(animalId, memory, rng) {
+  const keys = animalById(animalId).factKeys;
+  let st = memory.get(animalId);
+  if (!st) { st = { told: new Set(), last: null }; memory.set(animalId, st); }
+  let free = keys.filter((k) => !st.told.has(k));
+  if (!free.length) {
+    st.told.clear();
+    free = keys.filter((k) => k !== st.last);
+  }
+  const key = free[randInt(rng, free.length)];
+  st.told.add(key);
+  st.last = key;
+  return key;
+}
