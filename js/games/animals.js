@@ -29,7 +29,7 @@ import * as audio from '../core/audio.js';
 import { preload } from '../core/loader.js';
 import { h, icon, burst } from '../core/ui.js';
 import { t } from '../core/lang.js';
-import { LEVELS, animalById, puppyAsset, puppyHappyAsset } from './animals-data.js';
+import { LEVELS, animalById, facePosition, puppyAsset, puppyHappyAsset } from './animals-data.js';
 import { pickCases, judge, hintDue } from './animals-logic.js';
 
 const STALE = { stale: true };           // thrown by guarded awaits after the child left
@@ -126,6 +126,7 @@ function warmCase(c) {
 function playCase({ ctx, round, c, index, total, warm, prefetchNext }) {
   const gen = generation;
   let refsAlive = true;
+  let frameWatch = null;                 // ResizeObserver of the reveal (keeps the face centred), disconnected with the case
   const alive = () => gen === generation && refsAlive;
   const guard = async (p) => {
     const value = await p;
@@ -301,6 +302,8 @@ function playCase({ ctx, round, c, index, total, warm, prefetchNext }) {
     await wait(SOLVED_HOLD_MS);
 
     const photo = pic(target.reveal, 'an-reveal__img');
+    photo.style.setProperty('--fx', target.face[0]);   // the head: the photo is framed and zoomed toward it (css)
+    photo.style.setProperty('--fy', target.face[1]);
     const happy = pic(puppyHappyAsset, 'an-reveal__puppy');
     const next = h('button', { class: 'btn an-next', dataset: { nav: '', autofocus: '' }, 'aria-label': t('an.next-clue') }, icon('play'));
     const reveal = h('div', { class: 'an-reveal', 'aria-hidden': 'true' },
@@ -309,6 +312,15 @@ function playCase({ ctx, round, c, index, total, warm, prefetchNext }) {
         h('div', { class: 'an-reveal__puppy-wrap' }, happy),
         h('div', { class: 'an-reveal__name' }, t(target.nameKey))));
     root.append(reveal, next);
+    const frame = () => {
+      const w = reveal.clientWidth, hgt = reveal.clientHeight;
+      if (!w || !hgt) return;
+      const [px, py] = facePosition(target.face, w, hgt);
+      photo.style.setProperty('--px', px.toFixed(2));
+      photo.style.setProperty('--py', py.toFixed(2));
+    };
+    frame();
+    if (typeof ResizeObserver === 'function') { frameWatch = new ResizeObserver(frame); frameWatch.observe(reveal); }
     root.dataset.phase = 'reveal';
     void reveal.offsetWidth;
     reveal.classList.add('is-in');
@@ -342,7 +354,7 @@ function playCase({ ctx, round, c, index, total, warm, prefetchNext }) {
     root.dataset.phase = strip ? 'clue' : 'ask';
     focus.set(buttons[0], true);
     ctx.setMove(() => buttons.includes(focus.current()));
-    await presentClues(true);
+    await presentClues(index === 0);   // the case line opens the first case of a game only
     presented = true;
     ctx.setMove(null);
     delete root.dataset.hold;
@@ -350,7 +362,7 @@ function playCase({ ctx, round, c, index, total, warm, prefetchNext }) {
     focus.set(buttons[0], true);
   })().catch(ignoreStale);
 
-  return () => { refsAlive = false; };
+  return () => { refsAlive = false; if (frameWatch) { frameWatch.disconnect(); frameWatch = null; } };
 }
 
 function ignoreStale(e) {

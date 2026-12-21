@@ -15,7 +15,8 @@
 // An animal lacking a kind simply has no entry for it (the design's "-"), so it is never a suspect or target for that kind.
 //
 // Animal shape: { id, family, image, reveal, place, sound?: <path>, clues: { <kind>: { value, asset } }, nameKey, factKey }
-//   image = the card portrait (photo/<id>.jpg), reveal = the 1600x900 photo shown when solved, place = the animal's PLACES value.
+//   image = the card portrait (photo/<id>.jpg), reveal = the 1600x900 photo shown when solved, place = the animal's PLACES value,
+//   face = [x, y] percent of the reveal photo where the head is.
 //
 // LINE-KEY SCHEME (every key below needs a Hungarian line in lang/hu.json and a voice clip; allLineKeys() lists them all):
 //   an.name, an.intro, an.case, an.look-again, an.listen-again, an.solved, an.next-clue, an.done     (FLOW_KEYS)
@@ -184,6 +185,91 @@ function clueAssetFor(id, kind, value) {
 export const puppyAsset = `${A}/puppy.svg`;
 export const puppyHappyAsset = `${A}/puppy-happy.svg`;
 
+// Face point of every reveal photo: the centre of the animal's head as [x, y] percent of the 1600x900 picture (looked at, one by one).
+// The reveal frames the photo around it (object-position + zoom), so a narrow stage shows the face, never the back.
+const FACE = {
+  'arctic-fox': [51, 60],
+  'badger': [30, 46],
+  'bat': [55, 69],
+  'bear': [58, 40],
+  'beaver': [65, 23],
+  'boar': [34, 51],
+  'cat': [76, 37],
+  'chamois': [63, 33],
+  'cow': [65, 55],
+  'crocodile': [57, 52],
+  'crow': [59, 16],
+  'cuckoo': [34, 27],
+  'dog': [58, 45],
+  'dolphin': [64, 74],
+  'donkey': [76, 53],
+  'dove': [50, 21],
+  'duck': [30, 37],
+  'eagle': [35, 22],
+  'elephant': [65, 38],
+  'fox': [54, 70],
+  'frog': [31, 36],
+  'giraffe': [90, 27],
+  'goat': [40, 20],
+  'goose': [55, 44],
+  'hare': [41, 38],
+  'hedgehog': [31, 58],
+  'hen': [71, 33],
+  'heron': [55, 9],
+  'hippo': [24, 65],
+  'horse': [73, 59],
+  'jackal': [25, 26],
+  'lion': [36, 36],
+  'lynx': [26, 28],
+  'magpie': [76, 30],
+  'monkey': [51, 34],
+  'octopus': [40, 32],
+  'otter': [23, 29],
+  'owl': [53, 24],
+  'parrot': [25, 25],
+  'penguin': [53, 24],
+  'pig': [66, 54],
+  'polar-bear': [68, 15],
+  'rabbit': [41, 43],
+  'red-deer': [58, 42],
+  'reindeer': [36, 62],
+  'roe-deer': [37, 32],
+  'rooster': [74, 26],
+  'sea-turtle': [31, 62],
+  'seal': [84, 35],
+  'shark': [55, 49],
+  'sheep': [65, 37],
+  'sparrow': [55, 22],
+  'squirrel': [66, 30],
+  'stork': [43, 11],
+  'swallow': [44, 35],
+  'tiger': [48, 47],
+  'turkey': [75, 34],
+  'walrus': [34, 43],
+  'whale': [30, 45],
+  'wolf': [60, 28],
+  'woodpecker': [52, 34],
+  'zebra': [33, 30],
+};
+
+// Where to put a reveal photo so the face sits in the middle of the stage as far as the photo allows. The photo is cut in by
+// the zoom (12% per axis, shared out by the face, see css/animals.css), so the face is at fraction (fx) of the cut photo too.
+// Returns object-position as percent [px, py] (0..100): never past an edge, so no edge is ever shown.
+export const REVEAL_SIZE = [1600, 900];
+export const REVEAL_ZOOM = 0.12;
+export function facePosition(face, boxW, boxH, size = REVEAL_SIZE) {
+  const cw = size[0] * (1 - REVEAL_ZOOM);
+  const ch = size[1] * (1 - REVEAL_ZOOM);
+  const scale = Math.max(boxW / cw, boxH / ch);
+  const axis = (fraction, box, rendered) => {
+    const spare = box - rendered;                       // what the cover crop cuts off on this axis (negative)
+    if (spare >= -0.5) return 50;                       // fits: nothing to move
+    const offset = Math.min(0, Math.max(spare, box / 2 - fraction * rendered));
+    return (offset / spare) * 100;
+  };
+  return [axis(face[0] / 100, boxW, cw * scale), axis(face[1] / 100, boxH, ch * scale)];
+}
+
 function buildAnimal([id, family, foot, cover, home, food, where, time]) {
   const values = { foot, cover, home, food, where, time };
   const clues = {};
@@ -197,6 +283,7 @@ function buildAnimal([id, family, foot, cover, home, food, where, time]) {
     family,
     image: `${A}/photo/${id}.jpg`,
     reveal: `${A}/reveal/${id}.jpg`,
+    face: FACE[id],
     place: where,
     clues,
     nameKey: `an.animal.${id}`,

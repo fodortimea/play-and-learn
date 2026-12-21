@@ -33,7 +33,7 @@
 //    headless tests: usually under a second, once about 30 s); the page then reloads by itself.
 //  - Old caches (only play-and-learn-*) are deleted on activate.
 
-const VERSION = 'v8';
+const VERSION = 'v9';
 const PREFIX = 'play-and-learn-'; // the Pages origin is shared with other projects
 const CACHE = PREFIX + VERSION;
 

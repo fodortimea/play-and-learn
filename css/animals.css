@@ -265,11 +265,28 @@ body:not(.using-pointer) .an[data-hold] .btn.an-card.is-focused { transform: non
   transition: opacity calc(var(--dur-slow) * 2) var(--ease-soft);
 }
 .an-reveal.is-in { opacity: 1; }
-.an-reveal__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.an-reveal__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* --fx / --fy: the animal's head, percent (inline). --px / --py: object-position that centres it (js, from the stage size);
+     until js has measured, the head's own percentages are the fallback */
+  object-position: calc(var(--px, var(--fx, 50)) * 1%) calc(var(--py, var(--fy, 50)) * 1%);
+}
 .an-reveal.is-in .an-reveal__img { animation: an-zoom calc(var(--dur-drift) * 3) var(--ease-soft) forwards; }
 /* the slow zoom crops into the photo (object-view-box) instead of scaling the box, so the layout never grows past the stage;
    a browser without object-view-box simply shows the photo still */
-@keyframes an-zoom { from { object-view-box: inset(0); } to { object-view-box: inset(6%); } }
+@keyframes an-zoom {
+  from { object-view-box: inset(0); }
+  /* 12% of the photo is cut in total on each axis, shared out by where the head is, so the zoom closes in on the face */
+  to {
+    object-view-box: inset(
+      calc(var(--fy, 50) * 0.12%) calc((100 - var(--fx, 50)) * 0.12%)
+      calc((100 - var(--fy, 50)) * 0.12%) calc(var(--fx, 50) * 0.12%)
+    );
+  }
+}
 
 .an-reveal__bar {
   position: absolute;

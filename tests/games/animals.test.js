@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import {
   KINDS, TRAIT_KINDS, LEAD_KINDS, LEVELS, PLACES, TIMES, FOODS, FAMILIES, POOLS, NO_SOUND, ANIMALS, FLOW_KEYS,
   animalById, valueOf, membersOf, poolOf, hintLineKey, clueLineKey, valueLineKey, DRAWN_COVERS, allLineKeys,
+  facePosition,
 } from '../../js/games/animals-data.js';
 import {
   suspectCandidates, canBeTarget, suspects, buildCase, caseTargets, pickCases, judge, fitsClue, hintDue,
@@ -27,6 +28,13 @@ const ids = (list) => list.map((a) => a.id);
 const levelKinds = (level) => LEVELS[level - 1].kinds;
 
 // ---- data ----
+
+test('data: every animal has a face point (x, y percent) inside the reveal photo', () => {
+  for (const a of ANIMALS) {
+    assert.ok(Array.isArray(a.face) && a.face.length === 2, `${a.id} face`);
+    for (const v of a.face) assert.ok(Number.isFinite(v) && v >= 0 && v <= 100, `${a.id} face ${v}`);
+  }
+});
 
 test('data: 62 unique animals, ids and fields well-formed', () => {
   assert.equal(ANIMALS.length, 62);
@@ -462,4 +470,21 @@ test('hintDue: after hintAfter wrong picks in a row', () => {
   assert.deepEqual([0, 2, 3].map((n) => hintDue(2, n)), [false, false, true]);
   assert.deepEqual([2, 3].map((n) => hintDue(3, n)), [false, true]);
   assert.throws(() => hintDue(4, 1), /level/);
+});
+
+test('facePosition: the face is centred where the photo allows, never past an edge', () => {
+  const cut = 0.88;
+  for (const [w, h] of [[390, 500], [820, 700], [1920, 1080], [1366, 768]]) {
+    for (const a of ANIMALS) {
+      const [px, py] = facePosition(a.face, w, h);
+      assert.ok(px >= 0 && px <= 100 && py >= 0 && py <= 100, `${a.id} ${w}x${h}`);
+      const scale = Math.max(w / (1600 * cut), h / (900 * cut));
+      const rw = 1600 * cut * scale;
+      const x = (px / 100) * (w - rw) + (a.face[0] / 100) * rw;   // where the face lands on the stage
+      if (rw - w > 1) {
+        assert.ok(Math.abs(x - w / 2) < 1 || px === 0 || px === 100, `${a.id} ${w}x${h}: centred or pinned`);
+      }
+    }
+  }
+  assert.deepEqual(facePosition([50, 50], 1600 * 0.88, 900 * 0.88), [50, 50]);   // exact fit: nothing to move
 });
