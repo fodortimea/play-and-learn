@@ -115,7 +115,10 @@
 .city-guide #guide-arm-left, .city-guide #guide-arm-right { transform-box: fill-box; transform-origin: center; }
 .city-guide.is-walking #guide-arm-left { animation: city-swing calc(var(--dur-slow) * 1.3) var(--ease-soft) infinite alternate; }
 .city-guide.is-walking #guide-arm-right { animation: city-swing calc(var(--dur-slow) * 1.3) var(--ease-soft) infinite alternate-reverse; }
-@keyframes city-swing { from { transform: translateY(-5px); } to { transform: translateY(5px); } }
+@keyframes city-swing { from { transform: translateY(-4px); } to { transform: translateY(4px); } }
+.city-guide--foot svg { display: block; width: 100%; height: 100%; }
+.city-guide.is-walking svg { animation: city-bob calc(var(--dur-slow) * 1.3) var(--ease-soft) infinite alternate; }
+@keyframes city-bob { from { transform: translateY(0); } to { transform: translateY(-3%); } }
 .city-walker { transition: opacity var(--dur-slow) var(--ease-soft); }
 .city-walker.is-gone { opacity: 0; }
 
@@ -252,7 +255,7 @@
 .btn--tile__art > img.city-tile-art, .level-head__art > img.city-tile-art { width: auto; height: 100%; }
 
 @media (prefers-reduced-motion: reduce) {
-  .city-place.is-goal #glow, .city-guide.is-walking #guide-arm-left, .city-guide.is-walking #guide-arm-right, .city-go.is-nope { animation: none; }
+  .city-place.is-goal #glow, .city-guide.is-walking #guide-arm-left, .city-guide.is-walking #guide-arm-right, .city-guide.is-walking svg, .city-go.is-nope { animation: none; }
   .city-light[data-state="flash"] .lamp-green .on { animation: none; opacity: 0.6; }
   .city-bubble, .city-bubble[data-on="yes"] { transition: opacity var(--dur-base) var(--ease-soft); }
   .city-arrow-slot, .city-pop.is-on .city-arrow-slot { transition: opacity var(--dur-base) var(--ease-soft); }

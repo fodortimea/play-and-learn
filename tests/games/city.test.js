@@ -421,7 +421,6 @@ test(`newSession over ${SESSIONS} seeds: shape, chaining, no repeats, variety re
       if (i === 0 || i === 3) assert.equal(m.from, 'home');
       else assert.equal(m.from, s.missions[i - 1].to);
       assert.ok(PLACE_IDS.includes(m.to)); assert.ok(GUIDES.includes(m.guide));
-      if (i > 0) assert.notEqual(m.guide, s.missions[i - 1].guide);
       guideCounts[m.guide]++;
       seenDest.add(m.to);
       // route validity
@@ -474,6 +473,20 @@ test(`newSession over ${SESSIONS} seeds: shape, chaining, no repeats, variety re
   }
   assert.equal(seenDest.size, 5, 'all five places occur as destinations');
   for (const g of Object.values(guideCounts)) assert.ok(g > SESSIONS * 5 * 0.25, 'the three guides take turns');
+});
+
+test('guide per mission is uniform random: repeats happen and every mission slot sees all three guides', () => {
+  const seen = Array.from({ length: 5 }, () => new Set());
+  let repeats = 0;
+  for (let seed = 1; seed <= 300; seed++) {
+    const s = newSession(seeded(seed));
+    s.missions.forEach((m, i) => {
+      seen[i].add(m.guide);
+      if (i > 0 && m.guide === s.missions[i - 1].guide) repeats++;
+    });
+  }
+  assert.ok(repeats > 0, 'the same guide may come twice in a row');
+  seen.forEach((set, i) => assert.equal(set.size, GUIDES.length, `mission ${i} sees every guide`));
 });
 
 test('newSession is deterministic for a seed and varies between seeds; rejects levels that are not built', () => {

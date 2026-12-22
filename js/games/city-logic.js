@@ -426,10 +426,9 @@ function planMission({ index, mode, from, to, prevGuide, startNode }, rng, cfg) 
     if (cand.length) mainRule = cand[0].rule;
   }
 
-  const guides = GUIDES.filter((g) => g !== prevGuide);
   const placeTo = placeById(to);
   return {
-    index, mode, from, to, guide: pick(guides, rng), goKey: placeTo.goKey, start, goal, route, tiles: routeTiles(graph, route),
+    index, mode, from, to, guide: pick(GUIDES, rng), goKey: placeTo.goKey, start, goal, route, tiles: routeTiles(graph, route),
     length: route.length - 1, nominalMs, decisions, stops, crossings, lights, offsets, mustMeet, pedEvents, traffic, mainRule,
   };
 }

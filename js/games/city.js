@@ -8,7 +8,7 @@
                the destination glows and its picture is in a bubble
      moving    the guide walks / drives by itself along the route (calm pace from LEVELS) and stops at the next event:
      decide    a junction: 2-3 big arrows next to the guide (judgeWay); a wrong way dims its arrow and says the rule
-     kerb      on foot at a zebra: left / right (D-pad, arrow keys, or the two look buttons) turn the guide's head, the street on that side
+     kerb      on foot at a zebra: left / right (D-pad, arrow keys, or the two look buttons) slide the guide's face, the street on that side
                is lit; a car moving close on the looked side says city.look.car, left-right-left with a clear street says city.look.clear;
                the one go button asks judgeFootGo
      light     on foot at the pedestrian light: the go button asks judgeFootGo with the light's state
@@ -17,8 +17,9 @@
      arrive    the door opens, the happy guide in a bubble, the recap line; then round.answer(true) (core praise, next mission)
      end       after the last mission city.end, then the core celebration
    A mistake never moves the guide (a car only creeps and brakes), says the rule line, and asks again. No timers punish.
-   Left / right on a zebra are the GUIDE's own left / right (the head turns that way; when the guide faces down or sideways that
+   Left / right on a zebra are the GUIDE's own left / right (the face slides that way; when the guide walks down or east that
    is the other side on screen), because the rule is "look left, right, left" from the walker's own point of view.
+   The guide on foot is drawn upright and never rotated (the car turns); the face slides on screen toward the emphasised street.
 
    Time: the lights run on a virtual clock (vt) that starts when the guide leaves and does not run on while the child thinks
    at a junction for longer than LEVELS.thinkMs, so the light plan of city-logic (first light red / flashing) still holds.
@@ -28,7 +29,7 @@
    Test hooks (data-*) on .city: phase, mission, mode, goal, guide, crossing, rule (last mistake, cleared on success), looks
    (e.g. LRL), danger (1 = a car moves close to the crossing), pedon (1 = somebody is on the zebra). Each light has data-state;
    buttons: .city-arrow[data-to][data-dir], .city-look[data-side], .city-go.
-   prefers-reduced-motion: the guide jumps between stop points, the head turns and the door open at once, lights do not fade.
+   prefers-reduced-motion: the guide jumps between stop points, the face slide and the door open at once, lights do not fade.
    Pictures that fail to load become a calm placeholder, the game stays playable. */
 import { registerGame } from '../core/registry.js';
 import * as focus from '../core/focus.js';
@@ -59,7 +60,8 @@ const HOLD_MARGIN = 12;
 const FOLLOW_GAP = 40;
 const ACCEL = 260;
 const DECEL = 360;
-const LOOK_DEG = 58;
+const LOOK_X = 9;      // the face slides this far (guide art units) toward a street on the left / right of the screen
+const LOOK_Y = 5;     // ... and this far up / down: the street runs up or down the screen
 const AHEAD_TILES = CFG.carDangerTiles;
 const DOOR_STEP = TILE * 0.55;
 
@@ -609,11 +611,24 @@ function createGame(ctx, gen) {
     el.style.height = px(foot ? TILE : CAR_LEN);
     moverLayer.append(el);
     const start = startPath.at(0);
+    el.dataset.guide = m.guide;
+    const faceEl = foot ? el.querySelector('#guide-face') : null;
+    if (faceEl) {
+      // the head clip must stay put while the face slides: move it to a wrapper
+      const clip = faceEl.getAttribute('clip-path');
+      if (clip) {
+        const wrap = document.createElementNS(faceEl.namespaceURI, 'g');
+        wrap.setAttribute('clip-path', clip);
+        faceEl.removeAttribute('clip-path');
+        faceEl.parentNode.insertBefore(wrap, faceEl);
+        wrap.append(faceEl);
+      }
+    }
     const g = {
-      el, foot, s: 0, path: startPath, x: start.x, y: start.y, ang: start.ang, angTarget: start.ang, head: 0, headTarget: 0,
-      face: null, off: 0, offTarget: 0, v: 0, headEl: foot ? el.querySelector('#guide-head') : null,
+      el, foot, s: 0, path: startPath, x: start.x, y: start.y, ang: start.ang, angTarget: start.ang, look: [0, 0], lookTarget: [0, 0],
+      face: null, off: 0, offTarget: 0, v: 0, faceEl,
     };
-    setMover(el, g.x, g.y, g.ang, foot ? sim.boost : 1);
+    setMover(el, g.x, g.y, foot ? 0 : g.ang, foot ? sim.boost : 1);
     requestAnimationFrame(() => el.classList.add('is-in'));
     return g;
   }
@@ -651,14 +666,15 @@ function createGame(ctx, gen) {
     if (moving) guide.angTarget = p.ang;
     else if (guide.face != null) guide.angTarget = guide.face;
     guide.ang += reduced() ? turnDiff(guide.ang, guide.angTarget) : turnDiff(guide.ang, guide.angTarget) * (1 - Math.exp(-dt * 12));
-    guide.head = reduced() ? guide.headTarget : guide.head + (guide.headTarget - guide.head) * (1 - Math.exp(-dt / 0.09));
+    const k = reduced() ? 1 : 1 - Math.exp(-dt / 0.09);
+    guide.look = guide.look.map((v, i) => v + (guide.lookTarget[i] - v) * k);
     guide.off = reduced() ? guide.offTarget : guide.off + (guide.offTarget - guide.off) * (1 - Math.exp(-dt / 0.07));
     const rad = (guide.ang * Math.PI) / 180;
     guide.x = p.x + Math.sin(rad) * guide.off;
     guide.y = p.y - Math.cos(rad) * guide.off;
-    setMover(guide.el, guide.x, guide.y, guide.ang, guide.foot ? sim.boost : 1);
+    setMover(guide.el, guide.x, guide.y, guide.foot ? 0 : guide.ang, guide.foot ? sim.boost : 1);
     guide.el.classList.toggle('is-walking', moving && guide.foot);
-    if (guide.headEl) guide.headEl.setAttribute('transform', `rotate(${guide.head.toFixed(1)} 60 46)`);
+    if (guide.faceEl) guide.faceEl.setAttribute('transform', `translate(${(guide.look[0] * LOOK_X).toFixed(2)} ${(guide.look[1] * LOOK_Y).toFixed(2)})`);
   }
 
   /* ----- the loop ----- */
@@ -998,7 +1014,7 @@ function createGame(ctx, gen) {
         looks = addLook(looks, act.side);
         paintPips();
         ctx.sfx('tap');
-        guide.headTarget = act.side === 'L' ? -LOOK_DEG : LOOK_DEG;
+        guide.lookTarget = sideVec(headingVec, act.side);
         showEmph(c, headingVec, act.side);
         const moving = carsNear(carsForLogic(), c).filter((x) => x.moving);
         const onSide = moving.filter((x) => sideOfCar(c, headingVec, x) === act.side);
@@ -1020,7 +1036,7 @@ function createGame(ctx, gen) {
           root.dataset.rule = '';
           dockOff();
           hideEmph();
-          guide.headTarget = 0;
+          guide.lookTarget = [0, 0];
           sim.cross = null;
           root.dataset.danger = '0';
           const leave = m.route.findIndex((n, k) => k > ev.stop.kerbIndex && edgeBetween(walkGraph, m.route[k - 1], n).leave === c.id);
@@ -1033,7 +1049,7 @@ function createGame(ctx, gen) {
         if (res.resetLooks) {
           looks = newLooks();
           paintPips();
-          guide.headTarget = 0;
+          guide.lookTarget = [0, 0];
           hideEmph();
         }
       }
