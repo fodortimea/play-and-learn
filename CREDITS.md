@@ -342,6 +342,58 @@ Real photographs from Wikimedia Commons, one animal per file, cropped and resize
 | `assets/animals/photo/seal.jpg` | https://commons.wikimedia.org/wiki/File:Harbor_seal_hauled_out_on_the_rocks,_Children's_Pool_Beach,_San_Diego,_California.jpg | Christian David | CC BY-SA 4.0 | cropped and resized |
 | `assets/animals/reveal/seal.jpg` | https://commons.wikimedia.org/wiki/File:Harbor_seal_hauled_out_on_the_rocks,_Children's_Pool_Beach,_San_Diego,_California.jpg | Christian David | CC BY-SA 4.0 | cropped and resized |
 
+## assets/city/ (Közlekedj okosan! / Little City art)
+
+Own work: original, hand-drawn SVG made for play-and-learn (no third-party art, no tracing). Style: `docs/spikes/city-art/style.md`. Listed file by file because third-party road signs will join this folder later with their own credits.
+
+| File | Source | Author | License | Changes |
+|---|---|---|---|---|
+| `assets/city/bench.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/block-flats-n.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/block-flats.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/bush.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/car-blue.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/car-green.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/car-van-white.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/car-yellow.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-bear-car.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-bear-happy.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-bear-map.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-bear-portrait.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-bunny-car.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-bunny-happy.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-bunny-map.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-bunny-portrait.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-squirrel-car.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-squirrel-happy.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-squirrel-map.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/guide-squirrel-portrait.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/house-a-n.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/house-a.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/house-b-n.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/house-b.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/house-home-n.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/house-home.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/icon-bakery.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/icon-greengrocer.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/icon-home.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/icon-library.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/icon-playground.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/light-car.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/light-ped.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/playground-n.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/playground.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/shop-bakery-n.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/shop-bakery.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/shop-greengrocer-n.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/shop-greengrocer.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/shop-library-n.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/shop-library.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/town-1-ground.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/tree.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/walker-cat.svg` | original work for play-and-learn | project author | CC0 | none |
+| `assets/city/walker-duck.svg` | original work for play-and-learn | project author | CC0 | none |
+
 ## assets/voice/
 
 Not third-party. The Hungarian voice clips are generated from `lang/hu.json` with macOS `say` (voice Tünde) by `tools/make-voice.sh`.

@@ -1,0 +1,166 @@
+{
+ "name": "city-l1-keyboard",
+ "path": "index.html",
+ "steps": [
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".screen--home"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "botUntil": "(()=>{const a=document.activeElement,t=document.querySelector('[data-game=city]');if(!t||a===t)return null;if(!a||!a.dataset||!a.dataset.game)return {key:'ArrowDown'};const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;return {key:Math.abs(dy)>20?(dy>0?'ArrowDown':'ArrowUp'):(dx>0?'ArrowRight':'ArrowLeft')}})()",
+   "until": "document.activeElement.dataset.game==='city'",
+   "max": 12,
+   "after": 250
+  },
+  {
+   "shot": "home-city-focused"
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".screen--levels"
+  },
+  {
+   "wait": 1000
+  },
+  {
+   "eval": "(()=>{let a=11;Math.random=()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};return true})()",
+   "equals": true
+  },
+  {
+   "keyUntil": "ArrowRight",
+   "until": "document.activeElement.dataset.level==='1'",
+   "max": 3
+  },
+  {
+   "key": "Enter"
+  },
+  {
+   "waitFor": ".city",
+   "timeout": 20000
+  },
+  {
+   "shot": "intro"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "(document.querySelector('.city')||{dataset:{}}).dataset.phase==='decide'||(document.querySelector('.city')||{dataset:{}}).dataset.phase==='kerb'",
+   "max": 400,
+   "after": 250
+  },
+  {
+   "shot": "first-stop"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "(document.querySelector('.city')||{dataset:{}}).dataset.phase==='kerb'",
+   "max": 400,
+   "after": 250
+  },
+  {
+   "shot": "kerb"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "(document.querySelector('.city').dataset.looks||'').length>=1",
+   "max": 400,
+   "after": 250
+  },
+  {
+   "shot": "looked-once"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "window.__cb&&window.__cb.seen.size>=1",
+   "max": 400,
+   "after": 250
+  },
+  {
+   "wait": 300
+  },
+  {
+   "shot": "first-mistake"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "(document.querySelector('.city')||{dataset:{}}).dataset.phase==='light'||(document.querySelector('.city')||{dataset:{}}).dataset.phase==='carlight'",
+   "max": 400,
+   "after": 250
+  },
+  {
+   "shot": "at-light"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "document.querySelector('.city').dataset.mode==='car'",
+   "max": 400,
+   "after": 250
+  },
+  {
+   "shot": "by-car"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "(document.querySelector('.city')||{dataset:{}}).dataset.phase==='carzebra'||(document.querySelector('.city')||{dataset:{}}).dataset.phase==='carlight'",
+   "max": 400,
+   "after": 250
+  },
+  {
+   "shot": "car-stop"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "(document.querySelector('.city')||{dataset:{}}).dataset.phase==='arrive'",
+   "max": 400,
+   "after": 250
+  },
+  {
+   "wait": 600
+  },
+  {
+   "shot": "arrive"
+  },
+  {
+   "botUntil": "(()=>{const W=window,r=document.querySelector('.city');if(!r)return null;if(!W.__cb){W.__cb={seen:new Set(),tried:new WeakSet(),seq:0,kerb:'',phases:new Set(),errs:0};new MutationObserver(()=>{if(r.dataset.rule)W.__cb.seen.add(r.dataset.rule);W.__cb.phases.add(r.dataset.phase)}).observe(r,{attributes:true,attributeFilter:['data-rule','data-phase']});}const B=W.__cb,p=r.dataset.phase,a=document.activeElement,M='key';const go=()=>M==='key'?(a&&a.classList.contains('city-go')?{key:'Enter'}:null):{tap:'.city-go'};const look=s=>M==='key'?{key:s==='L'?'ArrowLeft':'ArrowRight'}:{tap:'.city-look[data-side=\"'+s+'\"]'};if(p==='decide'){const as=[...document.querySelectorAll('.city-arrow')].filter(b=>b.getAttribute('aria-disabled')!=='true'&&!B.tried.has(b)); as.sort((x,y)=>(y.dataset.kind==='parked')-(x.dataset.kind==='parked'));const t=as[0];if(!t)return null; if(M==='key'){if(a===t){B.tried.add(t);return {key:'Enter'}}if(!a||!a.classList.contains('city-arrow'))return null;  const A=a.getBoundingClientRect(),T=t.getBoundingClientRect(),dx=T.x-A.x,dy=T.y-A.y;  return {key:Math.abs(dx)>=Math.abs(dy)?(dx>0?'ArrowRight':'ArrowLeft'):(dy>0?'ArrowDown':'ArrowUp')}} B.tried.add(t);t.id=t.id||('cb'+(++B.seq));return {tap:'#'+t.id}}if(p==='kerb'){const k=r.dataset.mission+':'+r.dataset.crossing;if(B.kerb!==k){B.kerb=k;B.nl=0;B.fc=0} if(!B.nl){B.nl=1;return go()} const lk=r.dataset.looks||'';if(!/L.*R.*L/.test(lk))return look(/L.*R/.test(lk)?'L':lk.includes('L')?'R':'L'); if(r.dataset.danger==='1'){if(!B.fc){B.fc=1;return go()}return null} return go()}if(p==='light'||p==='carlight'){const id=r.dataset.light;const l=id&&document.querySelector('.city [data-light=\"'+id+'\"]');const st=l&&l.dataset.state; if(st==='green')return go();const k=p+r.dataset.mission+id+st;if(st&&!B[k]){B[k]=1;return go()}return null}if(p==='carzebra'){if(r.dataset.pedon==='1'){const k='Z'+r.dataset.mission;if(!B[k]){B[k]=1;return go()}return null}return go()}return null})()",
+   "until": "!!document.querySelector('.screen--celebration')",
+   "max": 1600,
+   "after": 250
+  },
+  {
+   "wait": 800
+  },
+  {
+   "shot": "celebration"
+  },
+  {
+   "eval": "[...window.__cb.seen].sort().join(',')",
+   "note": "rules met"
+  },
+  {
+   "eval": "['foot-nolook','car-zebra'].every(x=>window.__cb.seen.has(x))",
+   "equals": true
+  },
+  {
+   "eval": "window.__cb.seen.has('foot-parked')",
+   "equals": true
+  },
+  {
+   "eval": "['foot-red','foot-flash'].some(x=>window.__cb.seen.has(x))",
+   "equals": true
+  },
+  {
+   "eval": "['car-red','car-redamber','car-amber'].some(x=>window.__cb.seen.has(x))",
+   "equals": true
+  },
+  {
+   "eval": "['decide','kerb','light','carlight','carzebra','arrive'].every(x=>window.__cb.phases.has(x))",
+   "equals": true
+  }
+ ]
+}

@@ -30,6 +30,7 @@
 //     { "tapEval": "<js returning a selector>" },  // also clickEval: tap/click an element chosen at run time
 //     { "keyUntil": "ArrowRight", "until": "<js boolean>", "max": 8 },  // press until true
 //     { "tapUntil": "<js returning a selector>", "until": "<js boolean>", "max": 8 },  // tap until true; also clickUntil
+//     { "botUntil": "<js returning {key}|{tap}|{click}|null>", "until": "<js boolean>", "max": 200, "after": 250 },  // in-page decision loop
 //     { "offline": true }, { "reload": true }  // emulate no network; reload the page (service worker test)
 //     { "repeat": 4, "steps": [ ... ] }    // nested steps, run n times
 //   ]
@@ -246,6 +247,20 @@ async function runSize(port, baseUrl, scn, sizeName, outDir) {
         await sleep(s.after ?? 300);
       }
       throw new Error(`tapUntil: never true: ${s.until}`);
+    }
+    if ('botUntil' in s) {
+      // an in-page decision loop for games that move by themselves: the expression returns
+      // {key:"ArrowLeft"} (press it), {tap:"<selector>"} (touch tap), {click:"<selector>"}, or null (just wait);
+      // repeated until "until" is true. Input is still real CDP key/touch/mouse events.
+      for (let n = 0; n <= (s.max ?? 200); n++) {
+        if (await evaluate(cdp, s.until)) return `botUntil (${n} rounds)`;
+        const act = await evaluate(cdp, s.botUntil);
+        if (act && act.key) await key(cdp, act.key);
+        else if (act && act.tap) await step({ tap: act.tap }, label);
+        else if (act && act.click) await step({ click: act.click }, label);
+        await sleep(s.after ?? 250);
+      }
+      throw new Error(`botUntil: never true: ${s.until}`);
     }
     if ('keyUntil' in s) {
       // press a key until the expression is true (e.g. focus reached a target); fails after max presses

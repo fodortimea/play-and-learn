@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bubble icon: library (an open book). Original art for play-and-learn. Style: docs/spikes/city-art/style.md -->
+<g stroke="#3b2f2c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="104" cy="106" r="86" fill="#3b2f2c" opacity="0.1" stroke="none"/><circle cx="100" cy="100" r="86" fill="#ffffff"/><g transform="translate(100 102) scale(0.78)" stroke-width="7.69"><path d="M-78 -36 Q-40 -52 0 -36 Q40 -52 78 -36 V46 Q40 32 0 48 Q-40 32 -78 46 Z" transform="translate(0 8)" fill="#4aa3e6"/><path d="M-70 -44 Q-36 -58 0 -40 V40 Q-36 24 -70 36 Z" fill="#ffffff"/><path d="M70 -44 Q36 -58 0 -40 V40 Q36 24 70 36 Z" fill="#ffffff"/><path d="M-58 -24 Q-34 -32 -12 -22 M12 -22 Q34 -32 58 -24 M-58 -6 Q-34 -14 -12 -4 M12 -4 Q34 -14 58 -6 M-58 12 Q-34 4 -12 14 M12 14 Q34 4 58 12 " fill="none" stroke="#ebd8b7" stroke-width="8.461538461538462"/><path d="M0 -40 V40" fill="none"/></g></g>
+</svg>

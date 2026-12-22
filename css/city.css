@@ -1,0 +1,259 @@
+/* Kozlekedj okosan! (js/games/city.js). Tokens from tokens.css only; the picture is the 1920 x 1080 town of
+   docs/spikes/city-art/style.md (120 units per tile), scaled by --s (set by city.js) and centred.
+   Things that must stay big for a child (arrows, go, look buttons, the destination bubble) sit in counter-scaled
+   layers (scale(1 / --s)), so they keep their screen size however small the map is. */
+
+.screen--city {
+  --city-btn: max(calc(var(--unit) * 13), 13dvh);
+  --city-bubble: calc(var(--unit) * 10);
+  --guide-half: 80px;   /* half a guide on the 120-unit grid */
+}
+.screen--city .stage { position: relative; }
+
+.city {
+  --s: 0.4;
+  position: relative;
+  align-self: stretch;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: row;          /* landscape: the map, then the control column on its right */
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+
+.city-view { position: relative; flex: none; }
+
+.city-fit {
+  position: relative;
+  width: calc(1920px * var(--s));
+  height: calc(1080px * var(--s));
+  overflow: hidden;
+  border-radius: var(--r-m);
+  background: var(--c-grass-soft);
+  box-shadow: var(--shadow-2);
+}
+
+/* the controls beside (landscape) or under (held upright) the map: always reserved, so nothing jumps and the map never sits under a button */
+.city-slot {
+  flex: none;
+  display: grid;
+  place-items: center;
+  min-width: calc(var(--city-btn) * 1.25);
+}
+.city-dock__row { flex-direction: column; }
+@media (max-aspect-ratio: 11/10) {
+  .city { flex-direction: column; justify-content: flex-start; gap: var(--space-4); padding-top: var(--space-3); }
+  .city-slot { min-width: 0; min-height: calc(var(--city-btn) * 1.25 + var(--unit) * 4 + var(--space-2)); }
+  .city-dock__row { flex-direction: row; }
+}
+.city-slot > * { grid-area: 1 / 1; }
+
+.city-world {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  transform: scale(var(--s));
+  transform-origin: 0 0;
+}
+
+.city-world img { display: block; -webkit-user-drag: none; user-select: none; }
+.city-ground { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.city-place, .city-filler, .city-filler-clip, .city-tree, .city-light { position: absolute; }
+.city-filler-clip { overflow: hidden; }
+.city-layer { position: absolute; inset: 0; pointer-events: none; }
+.city-mover { position: absolute; left: 0; top: 0; will-change: transform; }
+.city-missing { display: block; background: var(--c-line); border-radius: var(--r-s); }
+
+/* ---------- destination: glow ring and door ---------- */
+.city-place #glow { opacity: 0; transition: opacity var(--dur-slow) var(--ease-soft); }
+.city-place.is-goal #glow { opacity: 1; animation: city-glow calc(var(--dur-slow) * 5) var(--ease-soft) infinite alternate; }
+@keyframes city-glow { from { opacity: 0.45; } to { opacity: 1; } }
+
+.city-place #door-left, .city-place #door-right {
+  transform-box: fill-box;
+  transition: transform var(--dur-slow) var(--ease-out);
+}
+.city-place #door-left { transform-origin: 0 50%; }
+.city-place #door-right { transform-origin: 100% 50%; }
+.city-place.is-open #door-left, .city-place.is-open #door-right { transform: scaleX(0.15); }
+
+/* ---------- lights: the state is also the position and size of the lit lamp ---------- */
+.city-light .lamp .on { display: none; }
+.city-light .lamp .off { display: inline; }
+.city-light[data-state="red"] .lamp-red,
+.city-light[data-state="redamber"] .lamp-red,
+.city-light[data-state="redamber"] .lamp-yellow,
+.city-light[data-state="amber"] .lamp-yellow,
+.city-light[data-state="green"] .lamp-green,
+.city-light[data-state="flash"] .lamp-green { --lit: 1; }
+.city-light[data-state="red"] .lamp-red .on,
+.city-light[data-state="redamber"] .lamp-red .on,
+.city-light[data-state="redamber"] .lamp-yellow .on,
+.city-light[data-state="amber"] .lamp-yellow .on,
+.city-light[data-state="green"] .lamp-green .on,
+.city-light[data-state="flash"] .lamp-green .on { display: inline; }
+.city-light[data-state="red"] .lamp-red .off,
+.city-light[data-state="redamber"] .lamp-red .off,
+.city-light[data-state="redamber"] .lamp-yellow .off,
+.city-light[data-state="amber"] .lamp-yellow .off,
+.city-light[data-state="green"] .lamp-green .off,
+.city-light[data-state="flash"] .lamp-green .off { display: none; }
+/* flashing green = "do not start": a slow fade, never a hard on / off, and no halo */
+.city-light[data-state="flash"] .lamp-green .on { animation: city-fade calc(var(--dur-slow) * 2) var(--ease-soft) infinite alternate; }
+.city-light[data-state="flash"] .lamp-green .on > :first-child { display: none; }
+@keyframes city-fade { from { opacity: 1; } to { opacity: 0.35; } }
+
+/* ---------- the guide ---------- */
+.city-guide { opacity: 0; transition: opacity var(--dur-slow) var(--ease-soft); }
+.city-guide.is-in { opacity: 1; }
+.city-guide.is-in.is-leaving { opacity: 0; transition-duration: calc(var(--dur-slow) * 1.5); }
+.city-guide #guide-arm-left, .city-guide #guide-arm-right { transform-box: fill-box; transform-origin: center; }
+.city-guide.is-walking #guide-arm-left { animation: city-swing calc(var(--dur-slow) * 1.3) var(--ease-soft) infinite alternate; }
+.city-guide.is-walking #guide-arm-right { animation: city-swing calc(var(--dur-slow) * 1.3) var(--ease-soft) infinite alternate-reverse; }
+@keyframes city-swing { from { transform: translateY(-5px); } to { transform: translateY(5px); } }
+.city-walker { transition: opacity var(--dur-slow) var(--ease-soft); }
+.city-walker.is-gone { opacity: 0; }
+
+/* ---------- the street the guide looks at ---------- */
+.city-emph {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-base) var(--ease-soft);
+}
+.city-emph[data-on="yes"] { opacity: 0.55; }
+.city-emph[data-away="n"] { background: linear-gradient(to top, var(--c-surface), transparent); }
+.city-emph[data-away="s"] { background: linear-gradient(to bottom, var(--c-surface), transparent); }
+.city-emph[data-away="w"] { background: linear-gradient(to left, var(--c-surface), transparent); }
+.city-emph[data-away="e"] { background: linear-gradient(to right, var(--c-surface), transparent); }
+
+/* ---------- the destination bubble (counter-scaled) ---------- */
+.city-bubble {
+  position: absolute;
+  width: var(--city-bubble);
+  height: var(--city-bubble);
+  padding: var(--space-1);
+  border-radius: var(--r-l);
+  background: var(--c-surface);
+  box-shadow: var(--shadow-3);
+  transform: translate(-50%, -50%) scale(calc(1 / var(--s))) scale(0.85);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-base) var(--ease-soft), transform var(--dur-slow) var(--ease-pop);
+}
+.city-bubble[data-on="yes"] { opacity: 1; transform: translate(-50%, -50%) scale(calc(1 / var(--s))); }
+.city-bubble.is-happy { box-shadow: 0 0 0 var(--ring-width) var(--c-right), var(--shadow-3); }
+.city-bubble__pic { display: block; width: 100%; height: 100%; }
+
+/* ---------- arrows next to the guide (counter-scaled) ---------- */
+.city-layer--ui { z-index: 2; }
+.city-pop {
+  position: absolute;
+  width: 0;
+  height: 0;
+  transform: scale(calc(1 / var(--s)));
+  --off: calc(var(--s) * var(--guide-half) + var(--city-btn) / 2 + var(--space-2));
+}
+.city-arrow-slot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--city-btn);
+  height: var(--city-btn);
+  margin: calc(var(--city-btn) / -2) 0 0 calc(var(--city-btn) / -2);
+  transform: translate(calc(var(--dx) * var(--off)), calc(var(--dy) * var(--off))) scale(0.8);
+  opacity: 0;
+  pointer-events: auto;
+  transition: opacity var(--dur-base) var(--ease-soft), transform var(--dur-slow) var(--ease-pop);
+}
+.city-pop.is-on .city-arrow-slot { opacity: 1; transform: translate(calc(var(--dx) * var(--off)), calc(var(--dy) * var(--off))); }
+.city-arrow {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-pill);
+  background: var(--c-surface);
+  color: var(--c-primary);
+}
+.city-arrow svg { width: 60%; height: 60%; transform: rotate(var(--rot)); }
+.city-arrow.is-wrong, .city-arrow.is-wrong.is-focused {
+  opacity: 0.4;
+  transform: none;
+  box-shadow: none;
+  background: var(--c-surface-soft);
+  color: var(--c-ink-soft);
+}
+
+/* held upright (same breakpoint as the other games): the arrows sit in the slot under the map */
+.city-pop--dock {
+  position: relative;
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  transform: none;
+}
+.city-pop--dock .city-arrow-slot,
+.city-pop--dock.is-on .city-arrow-slot { position: relative; margin: 0; transform: none; }
+
+/* ---------- the dock: look left / go / look right ---------- */
+.city-dock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity var(--dur-base) var(--ease-soft), visibility 0s linear var(--dur-base);
+}
+.city-dock[data-on="yes"] { visibility: visible; opacity: 1; transition-delay: 0s; }
+.city-dock__row { display: flex; align-items: center; gap: var(--space-4); }
+.city-dock[data-looks="no"] .city-look, .city-dock[data-looks="no"] .city-pips { display: none; }
+.city-go {
+  width: calc(var(--city-btn) * 1.25);
+  height: calc(var(--city-btn) * 1.25);
+  border-radius: var(--r-pill);
+  background: var(--c-right);
+  color: var(--c-on-primary);
+}
+.city-go svg { width: 56%; height: 56%; }
+.city-look {
+  width: var(--city-btn);
+  height: var(--city-btn);
+  border-radius: var(--r-pill);
+  background: var(--c-surface);
+  color: var(--c-ink);
+}
+.city-look svg { width: 66%; height: 66%; }
+.city-pips { display: flex; gap: var(--space-2); padding: var(--space-1) var(--space-2); border-radius: var(--r-pill); background: var(--c-surface); box-shadow: var(--shadow-1); }
+.city-pip {
+  width: calc(var(--unit) * 2);
+  height: calc(var(--unit) * 2);
+  border-radius: var(--r-pill);
+  border: calc(var(--unit) * 0.4) solid var(--c-ink-soft);
+  transition: background-color var(--dur-base) var(--ease-soft), border-color var(--dur-base) var(--ease-soft), transform var(--dur-base) var(--ease-pop);
+}
+.city-pip.is-done { background: var(--c-right); border-color: var(--c-right); transform: scale(1.15); }
+
+/* a go that is not allowed yet: a small, soft shake (no red, nothing harsh) */
+.city-go.is-nope { animation: city-nope var(--dur-slow) var(--ease-soft) 1; }
+@keyframes city-nope {
+  0%, 100% { translate: 0 0; }
+  25% { translate: calc(var(--unit) * -0.8) 0; }
+  60% { translate: calc(var(--unit) * 0.8) 0; }
+}
+
+/* the home tile and level head show the bear portrait */
+.btn--tile__art > img.city-tile-art, .level-head__art > img.city-tile-art { width: auto; height: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .city-place.is-goal #glow, .city-guide.is-walking #guide-arm-left, .city-guide.is-walking #guide-arm-right, .city-go.is-nope { animation: none; }
+  .city-light[data-state="flash"] .lamp-green .on { animation: none; opacity: 0.6; }
+  .city-bubble, .city-bubble[data-on="yes"] { transition: opacity var(--dur-base) var(--ease-soft); }
+  .city-arrow-slot, .city-pop.is-on .city-arrow-slot { transition: opacity var(--dur-base) var(--ease-soft); }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- Guide option: bear with backpack and reflective vest, portrait (front). Original art for play-and-learn. Style: docs/spikes/city-art/style.md -->
+<defs><clipPath id="bear-p-head-clip"><ellipse cx="200" cy="160" rx="114" ry="94"/></clipPath><clipPath id="bear-p-vest-clip"><path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z"/></clipPath></defs>
+<g stroke="#3b2f2c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="200" cy="376" rx="112" ry="12" fill="#3b2f2c" opacity="0.1" stroke="none"/>
+<g id="guide-backpack"><rect x="108" y="236" width="184" height="122" rx="44" fill="#4aa3e6"/><rect x="108" y="236" width="184" height="122" rx="44" fill="#3a86c4" stroke="none" clip-path="url(#bear-p-vest-clip)" opacity="0"/></g>
+<g fill="#b47b4c"><ellipse cx="166" cy="368" rx="26" ry="15"/><ellipse cx="234" cy="368" rx="26" ry="15"/></g>
+<g id="guide-arm-left"><ellipse cx="128" cy="300" rx="21" ry="44" transform="rotate(14 128 300)" fill="#b47b4c"/></g>
+<path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" fill="#e4f04c" stroke="none"/>
+<g clip-path="url(#bear-p-vest-clip)" stroke="none"><rect x="100" y="220" width="200" height="160" fill="#c9d63a"/><path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" transform="translate(-16 0)" fill="#e4f04c"/></g>
+<g clip-path="url(#bear-p-vest-clip)" fill="#ffffff" stroke-width="5"><rect x="100" y="300" width="200" height="16"/><rect x="100" y="334" width="200" height="16"/></g>
+<path d="M142 236 Q126 300 120 350 Q118 370 140 370 L260 370 Q282 370 280 350 Q274 300 258 236 Z" fill="none"/>
+<path d="M170 244 L200 288 L230 244 Z" fill="#f3dfc3" stroke="none"/>
+<path d="M170 244 L200 288 L230 244 M200 288 V368" fill="none" stroke-width="6"/>
+<path d="M164 240 Q156 266 158 298" fill="none" stroke-width="22"/><path d="M164 240 Q156 266 158 298" fill="none" stroke="#4aa3e6" stroke-width="10"/>
+<path d="M236 240 Q244 266 242 298" fill="none" stroke-width="22"/><path d="M236 240 Q244 266 242 298" fill="none" stroke="#4aa3e6" stroke-width="10"/>
+<g id="guide-arm-right"><ellipse cx="300" cy="242" rx="21" ry="44" transform="rotate(46 300 242)" fill="#b47b4c"/></g>
+<g id="guide-ears"><circle cx="112" cy="84" r="38" fill="#b47b4c"/><circle cx="288" cy="84" r="38" fill="#b47b4c"/><circle cx="116" cy="90" r="19" fill="#e7b38a" stroke-width="6"/><circle cx="284" cy="90" r="19" fill="#e7b38a" stroke-width="6"/></g>
+<g id="guide-head"><ellipse cx="200" cy="160" rx="114" ry="94" fill="#b47b4c" stroke="none"/><g clip-path="url(#bear-p-head-clip)" stroke="none"><rect x="80" y="60" width="240" height="200" fill="#9a6539"/><ellipse cx="188" cy="150" rx="114" ry="94" fill="#b47b4c"/></g><ellipse cx="200" cy="160" rx="114" ry="94" fill="none"/>
+<ellipse cx="200" cy="210" rx="50" ry="36" fill="#f3dfc3" stroke="none"/>
+<ellipse cx="134" cy="206" rx="18" ry="10" fill="#ffb3c0" stroke="none"/><ellipse cx="266" cy="206" rx="18" ry="10" fill="#ffb3c0" stroke="none"/>
+<g id="guide-eye-left"><ellipse cx="158" cy="164" rx="21" ry="25" fill="#3b2f2c" stroke="none"/><circle cx="150.8" cy="154.8" r="8" fill="#ffffff" stroke="none"/><circle cx="165.2" cy="173.2" r="3.5" fill="#ffffff" stroke="none"/></g><g id="guide-eye-right"><ellipse cx="242" cy="164" rx="21" ry="25" fill="#3b2f2c" stroke="none"/><circle cx="234.8" cy="154.8" r="8" fill="#ffffff" stroke="none"/><circle cx="249.2" cy="173.2" r="3.5" fill="#ffffff" stroke="none"/></g>
+<ellipse cx="200" cy="193" rx="16" ry="11" fill="#3b2f2c" stroke="none"/><circle cx="195" cy="189" r="3.5" fill="#ffffff" stroke="none"/>
+<path id="guide-mouth" d="M200 204 V212 M184 214 Q192 224 200 214 Q208 224 216 214" fill="none" stroke-width="6"/>
+</g></g>
+</svg>

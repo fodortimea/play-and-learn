@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Park bench seen from above, backrest on the north side (seat faces south). One 120x120 tile. Original art for play-and-learn. Style: docs/spikes/city-art/style.md -->
+<g stroke="#3b2f2c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="48" width="92" height="40" rx="10" fill="#3b2f2c" opacity="0.1" stroke="none"/><rect x="20" y="40" width="10" height="44" rx="4" fill="#4a3f3c"/><rect x="90" y="40" width="10" height="44" rx="4" fill="#4a3f3c"/><rect x="14" y="40" width="92" height="12" rx="6" fill="#c9a27a"/><rect x="14" y="58" width="92" height="10" rx="5" fill="#c9a27a" stroke-width="3.5"/><rect x="14" y="72" width="92" height="10" rx="5" fill="#c9a27a" stroke-width="3.5"/><path d="M22 44 H60" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6"/></g>
+</svg>

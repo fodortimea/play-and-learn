@@ -22,6 +22,7 @@ import '../games/demo.js';
 import '../games/dino.js';
 import '../games/lab.js';
 import '../games/animals.js';
+import '../games/city.js';
 
 const MIN_LOADING_MS = 500;
 
