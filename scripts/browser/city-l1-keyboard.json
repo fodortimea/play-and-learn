@@ -34,6 +34,11 @@
    "equals": true
   },
   {
+   "eval": "(()=>{const W=window;W.__said=[];const P=HTMLMediaElement.prototype,o=P.play;P.play=function(){try{const m=/([^\\/]+)\\.m4a/.exec(this.src||'');if(m)W.__said.push(decodeURIComponent(m[1]))}catch(e){}return o.apply(this,arguments)};W.__views=new Set();new MutationObserver(ms=>{for(const m of ms){const t=m.target;if(t.classList&&t.classList.contains('city-guide--foot')&&t.dataset.view)W.__views.add(t.dataset.view+(t.dataset.flip?'-L':''))}}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['data-view','data-flip']});return true})()",
+   "equals": true,
+   "note": "record clips played and foot guide views"
+  },
+  {
    "keyUntil": "ArrowRight",
    "until": "document.activeElement.dataset.level==='1'",
    "max": 3
@@ -168,6 +173,18 @@
   },
   {
    "eval": "['decide','kerb','light','carlight','carzebra','arrive'].every(x=>window.__cb.phases.has(x))",
+   "equals": true
+  },
+  {
+   "eval": "'views: '+[...window.__views].sort().join(',')+' | lines: '+window.__said.filter(k=>k.startsWith('city.')).slice(0,6).join(' ')",
+   "note": "guide views and opening lines"
+  },
+  {
+   "eval": "['front','back','side','side-L'].every(v=>window.__views.has(v))",
+   "equals": true
+  },
+  {
+   "eval": "(()=>{const s=window.__said.filter(k=>k.startsWith('city.'));const f=s.filter(k=>k.startsWith('city.from.'));const ft=s.indexOf('city.foot');return s[0]==='city.intro'&&f.length<=1&&(f.length?s[1]===f[0]&&ft===2:ft===1)})()",
    "equals": true
   }
  ]

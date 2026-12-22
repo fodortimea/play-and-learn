@@ -22,7 +22,7 @@
 //   judgeFootGo({ kind, ped, looks, carsNear }) -> { ok: true } | { ok: false, rule, resetLooks? }
 //   judgeCarGo({ light, pedestrianOnZebra })    -> { ok: true } | { ok: false, rule }
 //   errKey(rule) / doneKey(rule) / recapKey(mission, firstMistakeRule)
-//   newSession(rng, level?)                  -> { level, missions: [mission] }
+//   newSession(rng, level?)                  -> { level, start, missions: [mission] }  (start: where the foot chain begins, one of STARTS)
 //   sessionCoverage(session)                 -> which of the Appendix B2 variety requirements hold
 //
 // A mission: { index, mode: 'foot'|'car', from, to, guide, goKey, start, goal, route, tiles, length, nominalMs: [ms at each route node],
@@ -31,7 +31,7 @@
 //   mustMeet: [{ light, state, atMs }] (what the nominal journey meets), pedEvents: [{ crossing, side: 0|1, trigger: 'approach', tiles }] (car),
 //   traffic: [{ crossing, lane, arriveMs }] (foot: cars passing a zebra, relative to the mission start), mainRule }
 import {
-  GROUND, COLS, ROWS, DIRS, PLACES, CROSSINGS, LIGHTS, JUNCTION, TURNING_HEADS, DRIVEWAY, SHORTCUTS, LEVELS, GUIDES, RULES,
+  GROUND, COLS, ROWS, DIRS, PLACES, CROSSINGS, LIGHTS, JUNCTION, TURNING_HEADS, DRIVEWAY, SHORTCUTS, LEVELS, GUIDES, RULES, STARTS,
 } from './city-data.js';
 
 export const tileKey = (x, y) => `${x},${y}`;
@@ -152,6 +152,8 @@ export function buildDriveGraph() {
 
 export const placeWalkNode = (id) => { const d = placeById(id).door; return tileKey(d[0], d[1]); };
 export const placeDriveStop = (id) => cellOf(placeById(id).carStop);
+// Foot-only places have no car stop (carStop: null) and are never a car destination.
+export const CAR_PLACE_IDS = PLACES.filter((p) => p.carStop).map((p) => p.id);
 export const placeDriveStart = (id) => { const p = placeById(id); return cellOf(p.carStart || p.carStop); };
 
 // ---- routes ----
@@ -450,33 +452,61 @@ export function sessionCoverage(session) {
 
 const COVERAGE_OK = (cov) => Object.values(cov).every(Boolean);
 
+// A mission is worth playing when it teaches something: a foot mission is at least two tiles, a car mission meets a light or a
+// zebra townsperson (so home <-> kindergarten on foot, or a one-cell car hop, are never offered).
+const worthPlaying = (m) => (m.mode === 'foot' ? m.length >= 2 : m.lights.length > 0 || m.pedEvents.length > 0);
+
+// session.start is where the foot chain begins (one of STARTS); mission 0's `from` is the same place. The car missions
+// start on the home driveway.
 export function newSession(rng, level = 1) {
   const cfg = levelCfg(level);
   for (let attempt = 0; attempt < 400; attempt++) {
     const missions = [];
     let prevGuide = null;
-    let cur = 'home';
+    const start = pick(STARTS, rng);
+    let cur = start;
     let lastDest = null;
     const used = new Set();
-    const choose = (exclude) => {
-      const all = PLACE_IDS.filter((id) => !exclude.includes(id));
-      const fresh = all.filter((id) => !used.has(id));
-      return pick(fresh.length ? fresh : all, rng);
+    const shuffled = (list) => {
+      const a = list.slice();
+      for (let i = a.length - 1; i > 0; i--) { const j = randInt(rng, i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+      return a;
     };
-    for (let i = 0; i < cfg.onFoot; i++) {
-      const to = choose([cur, lastDest]);
-      const m = planMission({ index: i, mode: 'foot', from: cur, to, prevGuide }, rng, cfg);
-      missions.push(m); prevGuide = m.guide; used.add(to); cur = to; lastDest = to;
+    // places not yet used first (random order), then the used ones. A mission long enough to be a real walk or drive (at
+    // least 4 steps) is preferred, so neighbouring places do not chain up (the two south of the p1 light would otherwise be in
+    // nearly every session); among those the first whose mission is worth playing wins.
+    const build = (spec) => {
+      const all = (spec.mode === 'car' ? CAR_PLACE_IDS : PLACE_IDS).filter((id) => id !== spec.from && id !== lastDest);
+      const order = [...shuffled(all.filter((id) => !used.has(id))), ...shuffled(all.filter((id) => used.has(id)))];
+      const plans = new Map();
+      const plan = (to) => {
+        if (!plans.has(to)) plans.set(to, planMission({ ...spec, to, prevGuide }, rng, cfg));
+        return plans.get(to);
+      };
+      // ... and, best of all, one that is not a close neighbour (under 6 steps on foot) of a place already visited
+      const walk = buildWalkGraph();
+      const apart = (to) => [...used].every((u) => (walk.dist(placeWalkNode(u)).get(placeWalkNode(to)) ?? 99) >= 6);
+      for (const to of order) if (worthPlaying(plan(to)) && plan(to).length >= 4 && apart(to)) return plan(to);
+      for (const to of order) if (worthPlaying(plan(to)) && plan(to).length >= 4) return plan(to);
+      for (const to of order) if (worthPlaying(plan(to))) return plan(to);
+      return null;
+    };
+    let ok = true;
+    for (let i = 0; i < cfg.onFoot && ok; i++) {
+      const m = build({ index: i, mode: 'foot', from: cur });
+      if (!m) { ok = false; break; }
+      missions.push(m); prevGuide = m.guide; used.add(m.to); cur = m.to; lastDest = m.to;
     }
     cur = 'home';
     let startNode = null; // the first car mission starts on the driveway
-    for (let i = 0; i < cfg.byCar; i++) {
-      const to = choose([cur, lastDest]);
-      const m = planMission({ index: cfg.onFoot + i, mode: 'car', from: cur, to, prevGuide, startNode }, rng, cfg);
-      missions.push(m); prevGuide = m.guide; used.add(to); cur = to; lastDest = to;
-      startNode = placeDriveStop(to);
+    for (let i = 0; i < cfg.byCar && ok; i++) {
+      const m = build({ index: cfg.onFoot + i, mode: 'car', from: cur, startNode });
+      if (!m) { ok = false; break; }
+      missions.push(m); prevGuide = m.guide; used.add(m.to); cur = m.to; lastDest = m.to;
+      startNode = placeDriveStop(m.to);
     }
-    const session = { level, missions };
+    if (!ok) continue;
+    const session = { level, start, missions };
     if (COVERAGE_OK(sessionCoverage(session))) return session;
   }
   throw new Error('city: could not build a session that meets the variety requirements');

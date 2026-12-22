@@ -5,10 +5,10 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   TILE, COLS, ROWS, LEGEND, GROUND, DIRS, PLACES, FILLERS, TREES, PARKED_CARS, SHORTCUTS, CROSSINGS, LIGHTS, JUNCTION,
-  TURNING_HEADS, DRIVEWAY, LEVELS, GUIDES, RULES, KEYS,
+  TURNING_HEADS, DRIVEWAY, LEVELS, GUIDES, RULES, KEYS, STARTS,
 } from '../../js/games/city-data.js';
 import {
-  tileKey, cellKey, parseNode, PLACE_IDS, buildWalkGraph, buildDriveGraph, placeWalkNode, placeDriveStop, placeDriveStart,
+  tileKey, cellKey, parseNode, PLACE_IDS, CAR_PLACE_IDS, buildWalkGraph, buildDriveGraph, placeWalkNode, placeDriveStop, placeDriveStart,
   shortestRoute, routeTiles, decisionPoints, judgeWay, lightCycle, cycleLength, lightState, offsetForState, newLooks, addLook,
   looksComplete, carsNear, judgeFootGo, judgeCarGo, errKey, doneKey, recapKey, newSession, sessionCoverage,
 } from '../../js/games/city-logic.js';
@@ -74,8 +74,12 @@ test('Appendix B2: crossroads with 4 car lights, a pedestrian-light crossing wit
   for (const p of PARKED_CARS) assert.ok(!'<>v^X'.includes(at(p.tile[0], p.tile[1])));
 });
 
-test('places: the five of B1, doors on pavement, footprints on plot ground, doors face the building', () => {
-  assert.deepEqual(PLACE_IDS, ['home', 'bakery', 'greengrocer', 'library', 'playground']);
+test('places: the five of B1 plus the four of C2 (no filler plots left), doors on pavement, footprints on plot ground, doors face the building', () => {
+  assert.deepEqual(PLACE_IDS, ['home', 'bakery', 'greengrocer', 'library', 'playground', 'school', 'kindergarten', 'grandma', 'post']);
+  assert.deepEqual(CAR_PLACE_IDS, PLACE_IDS.filter((id) => id !== 'post'), 'post is foot-only');
+  assert.equal(FILLERS.length, 0);
+  assert.deepEqual(STARTS, ['home', 'school', 'kindergarten', 'grandma']);
+  for (const id of STARTS) assert.ok(PLACE_IDS.includes(id));
   const taken = new Set();
   const claim = (b, what) => {
     for (let y = b.y; y < b.y + b.h; y++) {
@@ -107,7 +111,7 @@ test('places: the five of B1, doors on pavement, footprints on plot ground, door
 
 test('car stops are lane cells next to the door, on the kerb side of the right-hand lane', () => {
   const drive = buildDriveGraph();
-  for (const p of PLACES.filter((x) => x.id !== 'home')) {
+  for (const p of PLACES.filter((x) => x.id !== 'home' && x.carStop)) {
     const [x, y, d] = p.carStop;
     assert.ok(drive.out.has(cellKey(x, y, d)), `${p.id} stop is a drive node`);
     assert.ok(Math.abs(x - p.door[0]) <= 1 && Math.abs(y - p.door[1]) <= 2, `${p.id} stop is in front of the door`);
@@ -167,8 +171,8 @@ test('drive graph: lane cells, directions respected, every place reaches every o
       assert.deepEqual([b.x - a.x, b.y - a.y], DIRS[a.dir]);
     }
   }
-  for (const a of PLACE_IDS) {
-    for (const b of PLACE_IDS) {
+  for (const a of CAR_PLACE_IDS) {
+    for (const b of CAR_PLACE_IDS) {
       if (a === b) continue;
       const route = shortestRoute(drive, placeDriveStart(a), placeDriveStop(b));
       assert.ok(route, `no driving route ${a} -> ${b}`);
@@ -418,9 +422,15 @@ test(`newSession over ${SESSIONS} seeds: shape, chaining, no repeats, variety re
       assert.notEqual(m.from, m.to, `seed ${seed} mission ${i}: destination equals start`);
       if (i > 0) assert.notEqual(m.to, s.missions[i - 1].to, `seed ${seed}: same place twice in a row`);
       // chaining
-      if (i === 0 || i === 3) assert.equal(m.from, 'home');
+      // the foot chain starts at session.start (one of STARTS, C3); the car missions start at home
+      if (i === 0) assert.equal(m.from, s.start);
+      else if (i === 3) assert.equal(m.from, 'home');
       else assert.equal(m.from, s.missions[i - 1].to);
-      assert.ok(PLACE_IDS.includes(m.to)); assert.ok(GUIDES.includes(m.guide));
+      assert.ok(STARTS.includes(s.start));
+      if (m.mode === 'foot') assert.ok(m.length >= 2, 'a foot mission is never a one-step hop');
+      else assert.ok(m.lights.length > 0 || m.pedEvents.length > 0, 'a car mission meets a light or a zebra');
+      assert.ok(m.mode === 'car' ? CAR_PLACE_IDS.includes(m.to) : PLACE_IDS.includes(m.to), 'car missions never go to a foot-only place');
+      assert.ok(GUIDES.includes(m.guide));
       guideCounts[m.guide]++;
       seenDest.add(m.to);
       // route validity
@@ -471,7 +481,7 @@ test(`newSession over ${SESSIONS} seeds: shape, chaining, no repeats, variety re
     assert.ok(['red', 'flash'].includes(footLightMission.mustMeet[0].state));
     assert.equal(light(footLightMission.mustMeet[0].light).kind, 'ped');
   }
-  assert.equal(seenDest.size, 5, 'all five places occur as destinations');
+  assert.equal(seenDest.size, PLACE_IDS.length, 'every place occurs as a destination');
   for (const g of Object.values(guideCounts)) assert.ok(g > SESSIONS * 5 * 0.25, 'the three guides take turns');
 });
 
@@ -540,10 +550,10 @@ const hits = (box, c) => { const r = stripes(c); return overlaps(box.x[0], box.x
 test('a waiting car never stands on a zebra (or on any crossing stripes): stop lines, stop spots and start points', () => {
   const cases = [
     ...LIGHTS.filter((l) => l.kind === 'car').map((l) => ({ what: `stop line of ${l.id}`, box: carBox(l.stop, 'line') })),
-    ...PLACES.map((p) => ({ what: `car stop of ${p.id}`, box: carBox(p.carStop, 'centre') })),
+    ...PLACES.filter((p) => p.carStop).map((p) => ({ what: `car stop of ${p.id}`, box: carBox(p.carStop, 'centre') })),
     ...PLACES.filter((p) => p.carStart).map((p) => ({ what: `car start of ${p.id}`, box: carBox(p.carStart, 'centre') })),
   ];
-  assert.ok(cases.length >= 6 + 5 + 1);
+  assert.ok(cases.length >= 6 + 8 + 1);
   for (const c of cases) for (const cr of CROSSINGS) assert.ok(!hits(c.box, cr), `${c.what} overlaps the stripes of ${cr.id}`);
 });
 
@@ -563,4 +573,75 @@ test('parked cars keep clear of every crossing (at least one free tile) and the 
   for (const c of CROSSINGS) assert.ok(near(gap, c) >= 3, `the short-cut gap is too close to ${c.id}`);
   // the lesson is "walk to the zebra": a zebra exists on the same road within a few tiles of the gap
   assert.ok(CROSSINGS.some((c) => c.kind === 'zebra' && c.axis === 'v' && Math.abs(c.tiles[0][0] - gap[0]) <= 4));
+});
+
+// ---- C-T7: nine places, varied starts, variety ----
+test('every place has its own door and car stop; no stop is on a crossing tile or on a stop line cell of a different road side', () => {
+  const doors = new Set(PLACES.map((p) => p.door.join(',')));
+  const withStop = PLACES.filter((p) => p.carStop);
+  const stops = new Set(withStop.map((p) => p.carStop.join(',')));
+  assert.equal(doors.size, PLACES.length, 'doors are all different');
+  assert.equal(stops.size, withStop.length, 'car stops are all different');
+  assert.deepEqual(PLACES.filter((p) => !p.carStop).map((p) => p.id), ['post'], 'only the post office is foot-only');
+  for (const p of PLACES) {
+    if (p.carStop) assert.ok(!inCrossing(p.carStop[0], p.carStop[1]), `${p.id} car stop is on a crossing`);
+    assert.ok(!inCrossing(p.door[0], p.door[1]) && !CROSSINGS.some((c) => c.ends.some((e) => e[0] === p.door[0] && e[1] === p.door[1])), `${p.id} door is on a crossing or a crossing kerb`);
+  }
+  const walk = buildWalkGraph(); const drive = buildDriveGraph();
+  for (const a of PLACE_IDS) for (const b of PLACE_IDS) {
+    if (a === b) continue;
+    assert.ok(shortestRoute(walk, placeWalkNode(a), placeWalkNode(b)), `walk ${a}->${b}`);
+    if (!CAR_PLACE_IDS.includes(a) || !CAR_PLACE_IDS.includes(b)) continue;
+    assert.ok(shortestRoute(drive, placeDriveStart(a), placeDriveStop(b)), `drive ${a}->${b}`);
+  }
+});
+
+test('variety (C3): at least 200 distinct sessions in 2000, every place a destination, every start used, coverage always holds', () => {
+  const sig = (s) => s.missions.map((m) => `${m.mode[0]}:${m.from}>${m.to}`).join('|');
+  const set = new Set(); const dest = new Set(); const destSessions = {}; const starts = new Set(); const startsLead = {};
+  for (let seed = 1; seed <= 2000; seed++) {
+    const s = newSession(seeded(seed * 7919));
+    set.add(sig(s)); starts.add(s.start); startsLead[s.start] = (startsLead[s.start] || 0) + 1;
+    assert.equal(s.missions[0].from, s.start);
+    for (const m of s.missions) dest.add(m.to);
+    for (const id of new Set(s.missions.map((m) => m.to))) destSessions[id] = (destSessions[id] || 0) + 1;
+    for (const [k, v] of Object.entries(sessionCoverage(s))) assert.ok(v, `seed ${seed}: ${k}`);
+  }
+  assert.ok(set.size >= 1000, `only ${set.size} distinct sessions`);
+  assert.deepEqual([...starts].sort(), [...STARTS].sort());
+  assert.deepEqual([...dest].sort(), [...PLACE_IDS].sort());
+  for (const [id, n] of Object.entries(destSessions)) assert.ok(n <= 2000 * 0.75, `${id} is a destination in ${n} of 2000 sessions (over 75%)`);
+  for (const n of Object.values(startsLead)) assert.ok(n > 2000 * 0.1, 'every start is common enough');
+});
+
+test('newSession with Math.random always succeeds (the retry loop is reliable) and varies', () => {
+  const set = new Set();
+  for (let i = 0; i < 2000; i++) {
+    const s = newSession(Math.random);
+    assert.equal(s.missions.length, 5);
+    set.add(s.missions.map((m) => `${m.mode[0]}:${m.from}>${m.to}`).join('|'));
+  }
+  assert.ok(set.size >= 200, `only ${set.size} distinct sessions`);
+});
+
+test('the south short cut (home door -> the bay gap) is one way, lands in the gap, and is judged foot-parked', () => {
+  const walk = buildWalkGraph();
+  const s = SHORTCUTS.find((x) => x.id === 'parked-south');
+  const a = tileKey(s.a[0], s.a[1]);
+  assert.equal(a, placeWalkNode('home'));
+  assert.deepEqual(s.b, SHORTCUTS[0].via[0], 'it lands in the same gap between the parked cars');
+  assert.ok(!walk.out.has(tileKey(s.b[0], s.b[1])), 'the gap is not a walk node, so there is no reverse arrow at the bakery');
+  assert.deepEqual(walk.offered.get(tileKey(1, 2)).map((o) => o.to), [tileKey(1, 6)], 'the bakery door offers only its own short cut');
+  assert.equal(judgeWay(walk, a, tileKey(s.b[0], s.b[1]), placeWalkNode('school')).rule, 'foot-parked');
+  // the arrow shown for each extra short cut points along the road crossing (city.js: dominant axis of the delta is vertical)
+  for (const x of SHORTCUTS.slice(1)) {
+    assert.ok(Math.abs(x.b[1] - x.a[1]) > Math.abs(x.b[0] - x.a[0]), `${x.id} arrow is vertical`);
+    assert.ok(!walk.out.has(tileKey(x.b[0], x.b[1])), `${x.id} lands off the walk graph (one-way)`);
+    assert.ok(walk.out.has(tileKey(x.a[0], x.a[1])) && x.via.every((v) => at(v[0], v[1]) !== undefined));
+  }
+  assert.deepEqual([...new Set(SHORTCUTS.map((x) => x.a.join(',')))].length, SHORTCUTS.length, 'one short cut per departure tile');
+  // a mission leaving home offers it, and it is never on the shortest route
+  const route = shortestRoute(walk, a, placeWalkNode('school'));
+  const dp = decisionPoints(walk, route, placeWalkNode('school'));
+  assert.ok(dp[0].index === 0 && dp[0].options.some((o) => o.kind === 'parked' && !o.onShortest));
 });

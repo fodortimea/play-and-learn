@@ -17,9 +17,10 @@
      arrive    the door opens, the happy guide in a bubble, the recap line; then round.answer(true) (core praise, next mission)
      end       after the last mission city.end, then the core celebration
    A mistake never moves the guide (a car only creeps and brakes), says the rule line, and asks again. No timers punish.
-   Left / right on a zebra are the GUIDE's own left / right (the face slides that way; when the guide walks down or east that
+   Left / right on a zebra are the GUIDE's own left / right (the whole figure turns that way; when the guide walks down or east that
    is the other side on screen), because the rule is "look left, right, left" from the walker's own point of view.
-   The guide on foot is drawn upright and never rotated (the car turns); the face slides on screen toward the emphasised street.
+   The guide on foot is never rotated (the car turns): it is a front, back or side picture (data-view, data-flip on .city-guide)
+   chosen by the walking heading, and it turns to the emphasised street while looking.
 
    Time: the lights run on a virtual clock (vt) that starts when the guide leaves and does not run on while the child thinks
    at a junction for longer than LEVELS.thinkMs, so the light plan of city-logic (first light red / flashing) still holds.
@@ -29,7 +30,7 @@
    Test hooks (data-*) on .city: phase, mission, mode, goal, guide, crossing, rule (last mistake, cleared on success), looks
    (e.g. LRL), danger (1 = a car moves close to the crossing), pedon (1 = somebody is on the zebra). Each light has data-state;
    buttons: .city-arrow[data-to][data-dir], .city-look[data-side], .city-go.
-   prefers-reduced-motion: the guide jumps between stop points, the face slide and the door open at once, lights do not fade.
+   prefers-reduced-motion: the guide jumps between stop points, the walking motion stops and the door opens at once, lights do not fade.
    Pictures that fail to load become a calm placeholder, the game stays playable. */
 import { registerGame } from '../core/registry.js';
 import * as focus from '../core/focus.js';
@@ -60,8 +61,8 @@ const HOLD_MARGIN = 12;
 const FOLLOW_GAP = 40;
 const ACCEL = 260;
 const DECEL = 360;
-const LOOK_X = 9;      // the face slides this far (guide art units) toward a street on the left / right of the screen
-const LOOK_Y = 5;     // ... and this far up / down: the street runs up or down the screen
+const VIEW_SWITCH = 1.4;   // the heading must lean this much more on the other axis before the guide's picture changes (no flicker at corners)
+const VIEW_FILES = { front: 'map', back: 'map-back', side: 'map-side' };
 const AHEAD_TILES = CFG.carDangerTiles;
 const DOOR_STEP = TILE * 0.55;
 
@@ -143,12 +144,12 @@ function artNames() {
   const names = new Set(['town-1-ground', 'tree', 'light-car', 'light-ped', 'walker-cat', 'walker-duck', 'guide-bear-portrait',
     'block-flats', 'block-flats-n', 'house-b', ...CAR_ARTS]);
   PLACES.forEach((p) => { names.add(placeVariant(p)); names.add(p.icon); });
-  ['bear', 'bunny', 'squirrel'].forEach((g) => ['map', 'car', 'happy'].forEach((k) => names.add(`guide-${g}-${k}`)));
+  ['bear', 'bunny', 'squirrel'].forEach((g) => ['car', 'happy', ...Object.values(VIEW_FILES)].forEach((k) => names.add(`guide-${g}-${k}`)));
   return [...names];
 }
 const INLINE_NAMES = () => [
   'light-car', 'light-ped', ...PLACES.map(placeVariant),
-  ...['bear', 'bunny', 'squirrel'].map((g) => `guide-${g}-map`),
+  ...['bear', 'bunny', 'squirrel'].flatMap((g) => Object.values(VIEW_FILES).map((f) => `guide-${g}-${f}`)),
 ];
 
 /* ---------- the path a guide follows: a polyline of tile centres with rounded corners ---------- */
@@ -604,30 +605,59 @@ function createGame(ctx, gen) {
   }
 
   /* ----- the guide ----- */
+  // The foot guide is three pictures (front, back, side) inlined together; one shows at a time (data-view), and the side view is
+  // mirrored for walking left (data-flip). Ids that repeat across the views become classes so the document keeps unique ids.
+  function footGuideEl(animal) {
+    const el = h('div', { class: 'city-mover city-guide city-guide--foot', 'aria-hidden': 'true' });
+    for (const [view, file] of Object.entries(VIEW_FILES)) {
+      const box = h('div', { class: 'city-guide__view' });
+      box.dataset.v = view;
+      const text = svgDone.get(inlineUrl(`guide-${animal}-${file}`));
+      if (text) {
+        box.innerHTML = text;
+        box.querySelectorAll('[id^="guide-"]').forEach((n) => { n.classList.add(n.id); n.removeAttribute('id'); });
+      } else el.classList.add('city-missing');
+      el.append(box);
+    }
+    return el;
+  }
+  // Pick the picture for a direction on screen (dx right, dy down). It stays as it is until the direction clearly leans the other
+  // way, so a rounded corner never flickers between views.
+  function setView(g, dx, dy) {
+    const ax = Math.abs(dx);
+    const ay = Math.abs(dy);
+    let { view, flip } = g;
+    if (view === 'side') {
+      if (ay > ax * VIEW_SWITCH) view = dy > 0 ? 'front' : 'back';
+      else if (ax > 0.5) flip = dx < 0;
+    } else if (ax > ay * VIEW_SWITCH) {
+      view = 'side';
+      flip = dx < 0;
+    } else if (ay > 0.5) view = dy > 0 ? 'front' : 'back';
+    if (view !== g.view || flip !== g.flip || !g.el.dataset.view) {
+      g.view = view;
+      g.flip = flip;
+      g.el.dataset.view = view;
+      if (view === 'side' && flip) g.el.dataset.flip = '1';
+      else delete g.el.dataset.flip;
+    }
+  }
   function makeGuide(m, startPath) {
     const foot = m.mode === 'foot';
-    const el = foot ? inline(`guide-${m.guide}-map`, 'city-mover city-guide city-guide--foot') : pic(`guide-${m.guide}-car`, 'city-mover city-guide city-guide--car');
+    const el = foot ? footGuideEl(m.guide) : pic(`guide-${m.guide}-car`, 'city-mover city-guide city-guide--car');
     el.style.width = px(TILE);
     el.style.height = px(foot ? TILE : CAR_LEN);
     moverLayer.append(el);
     const start = startPath.at(0);
     el.dataset.guide = m.guide;
-    const faceEl = foot ? el.querySelector('#guide-face') : null;
-    if (faceEl) {
-      // the head clip must stay put while the face slides: move it to a wrapper
-      const clip = faceEl.getAttribute('clip-path');
-      if (clip) {
-        const wrap = document.createElementNS(faceEl.namespaceURI, 'g');
-        wrap.setAttribute('clip-path', clip);
-        faceEl.removeAttribute('clip-path');
-        faceEl.parentNode.insertBefore(wrap, faceEl);
-        wrap.append(faceEl);
-      }
-    }
     const g = {
-      el, foot, s: 0, path: startPath, x: start.x, y: start.y, ang: start.ang, angTarget: start.ang, look: [0, 0], lookTarget: [0, 0],
-      face: null, off: 0, offTarget: 0, v: 0, faceEl,
+      el, foot, s: 0, path: startPath, x: start.x, y: start.y, ang: start.ang, angTarget: start.ang, lookTarget: [0, 0],
+      face: null, off: 0, offTarget: 0, v: 0, view: 'front', flip: false,
     };
+    if (foot) {
+      const r = (start.ang * Math.PI) / 180;
+      setView(g, Math.sin(r), -Math.cos(r));
+    }
     setMover(el, g.x, g.y, foot ? 0 : g.ang, foot ? sim.boost : 1);
     requestAnimationFrame(() => el.classList.add('is-in'));
     return g;
@@ -666,15 +696,19 @@ function createGame(ctx, gen) {
     if (moving) guide.angTarget = p.ang;
     else if (guide.face != null) guide.angTarget = guide.face;
     guide.ang += reduced() ? turnDiff(guide.ang, guide.angTarget) : turnDiff(guide.ang, guide.angTarget) * (1 - Math.exp(-dt * 12));
-    const k = reduced() ? 1 : 1 - Math.exp(-dt / 0.09);
-    guide.look = guide.look.map((v, i) => v + (guide.lookTarget[i] - v) * k);
     guide.off = reduced() ? guide.offTarget : guide.off + (guide.offTarget - guide.off) * (1 - Math.exp(-dt / 0.07));
     const rad = (guide.ang * Math.PI) / 180;
     guide.x = p.x + Math.sin(rad) * guide.off;
     guide.y = p.y - Math.cos(rad) * guide.off;
     setMover(guide.el, guide.x, guide.y, guide.foot ? 0 : guide.ang, guide.foot ? sim.boost : 1);
     guide.el.classList.toggle('is-walking', moving && guide.foot);
-    if (guide.faceEl) guide.faceEl.setAttribute('transform', `translate(${(guide.look[0] * LOOK_X).toFixed(2)} ${(guide.look[1] * LOOK_Y).toFixed(2)})`);
+    if (guide.foot) {
+      // which way the picture faces: the look target while checking a street, else the walking heading, else where it stands facing
+      const [lx, ly] = guide.lookTarget;
+      const heading = (guide.ang * Math.PI) / 180;
+      if (lx || ly) setView(guide, lx, ly);
+      else if (moving || guide.face != null) setView(guide, Math.sin(heading), -Math.cos(heading));
+    }
   }
 
   /* ----- the loop ----- */
@@ -924,6 +958,7 @@ function createGame(ctx, gen) {
 
     /* the mission lines */
     const lines = [];
+    if (i === 0 && session.start !== 'home') lines.push(`city.from.${session.start}`);   // after city.intro: where we are now
     if (i === 0 || m.mode !== prevMode) lines.push(foot ? KEYS.foot : KEYS.car);
     lines.push(m.goKey);
     setPrompt(m.goKey);

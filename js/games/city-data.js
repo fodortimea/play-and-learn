@@ -8,17 +8,17 @@
 //
 // THE STAR-1 TOWN (ground layer, then everything standing on it). Legend of the composite picture:
 //   < > v ^ road lane direction, X crossroads, # pavement (q = decorative only), Z zebra, L pedestrian-light crossing
-//   B bakery, G greengrocer, R library, Y playground, H home, F flats (filler), O house (filler), t tree, c parked car
+//   B bakery, G greengrocer, R library, Y playground, H home, F school/kindergarten/post (were flats), O grandma (was a house), t tree, c parked car
 //   (1,3) is the gap between the two parked cars: the tempting short cut (rule foot-parked), see SHORTCUTS.
 //
 //         x:  0 1 2 3 4 5 6 7 8 9 A B C D E F
 //   y=0       t B B F F t q v ^ q t t t t t t      NW: bakery (door south at 1,2), flats, trees
 //   y=1       t B B F F t # Z Z # R R F F O O      Z1 zebra across the north-south road (tiles 7,1 and 8,1)
 //   y=2       t # # # # # # v ^ # R R F F O O      pavement row 2 (NW) and column 9 (NE); library door south at (10,3)
-//   y=3       c . c q # q q v ^ # # # # q q q      bay (0..2,3) with parked cars at (0,3) and (2,3); Z3 lands at (4,3); P1 lands at (12,3)
+//   y=3       c . c q # q q v ^ # # # # # # #      bay (0..2,3) with parked cars at (0,3) and (2,3); Z3 lands at (4,3); P1 lands at (12,3)
 //   y=4       < < < < Z < < X X < < < L < < <      west-bound lane; Z3 = (4,4), P1 = (12,4)
 //   y=5       > > > > Z > > X X > > > L > > >      east-bound lane; Z3 = (4,5), P1 = (12,5)
-//   y=6       q w # # # q q v ^ q q # # # # q      home driveway w (1,6); home door (2,6); greengrocer door (11,6); playground door (14,6)
+//   y=6       q w # # # q q v ^ q q # # # # q      home driveway w (1,6); home door (2,6); school door (3,2), kindergarten door (3,6), post door (13,3), grandma door (15,3); greengrocer door (11,6); playground door (14,6)
 //   y=7       t H H F F t q v ^ q G G Y Y Y t
 //   y=8       t H H F F t q v ^ q G G Y Y Y t
 //
@@ -58,7 +58,7 @@ export const GROUND = [
   '......qv^q......', // y=0
   '......pv^p......', // y=1  Z1 at (7,1),(8,1)
   '.ppppppv^p......', // y=2
-  'bbbqpqqv^ppppqqq', // y=3  bay at (0..2,3); (4,3) and (12,3) are the kerbs of Z3 and P1
+  'bbbqpqqv^ppppppp', // y=3  bay at (0..2,3); (4,3) and (12,3) are the kerbs of Z3 and P1
   '<<<<<<<XX<<<<<<<', // y=4  Z3 at (4,4), P1 at (12,4)
   '>>>>>>>XX>>>>>>>', // y=5
   'qwpppqqv^qqppppq', // y=6
@@ -97,14 +97,35 @@ export const PLACES = [
     building: { x: 12, y: 7, w: 3, h: 2 }, doorSide: 'n', door: [14, 6],
     carStop: [14, 5, 'E'], // east-bound kerb lane in front of the door
   },
+  // C-T7 (Appendix C2): the four former filler plots are places now. Car stops are kept off every zebra / pedestrian-light stripe.
+  {
+    id: 'school', goKey: 'city.go.school', art: 'school', icon: 'icon-school',
+    building: { x: 3, y: 0, w: 2, h: 2 }, doorSide: 's', door: [3, 2],
+    carStop: [2, 4, 'W'], // west-bound kerb lane, one tile clear of the z3 stripes
+  },
+  {
+    id: 'kindergarten', goKey: 'city.go.kindergarten', art: 'kindergarten', icon: 'icon-kindergarten',
+    building: { x: 3, y: 7, w: 2, h: 2 }, doorSide: 'n', door: [3, 6],
+    carStop: [2, 5, 'E'], // east-bound kerb lane, one tile clear of the z3 stripes
+  },
+  {
+    id: 'grandma', goKey: 'city.go.grandma', art: 'house-grandma', icon: 'icon-grandma',
+    building: { x: 12, y: 1, w: 2, h: 2 }, doorSide: 's', door: [13, 3],
+    carStop: [14, 4, 'W'], // west-bound kerb lane, east of the p1 stripes (the p1 west-bound stop line cell)
+  },
+  {
+    // on foot only (posting a letter): no car stop, never a car destination
+    id: 'post', goKey: 'city.go.post', art: 'post-office', icon: 'icon-post',
+    building: { x: 14, y: 1, w: 2, h: 2 }, doorSide: 's', door: [15, 3],
+    carStop: null,
+  },
 ];
 
-export const FILLERS = [
-  { kind: 'flats', x: 3, y: 0, w: 2, h: 2 },
-  { kind: 'flats', x: 3, y: 7, w: 2, h: 2 },
-  { kind: 'flats', x: 12, y: 1, w: 2, h: 2 },
-  { kind: 'house', x: 14, y: 1, w: 2, h: 2 },
-];
+// Where the foot chain of a session may begin (the car missions always start on the home driveway).
+export const STARTS = ['home', 'school', 'kindergarten', 'grandma'];
+
+// No filler plots are left (the four became places); kept so the renderer's loop still works.
+export const FILLERS = [];
 
 export const TREES = [
   [0, 0], [0, 1], [0, 2], [5, 0], [5, 1],
@@ -124,6 +145,14 @@ export const PARKED_CARS = [
 // foot-parked) and is never taken. b = (1,6) is the home driveway tile, where it would land: not a walk node.
 export const SHORTCUTS = [
   { id: 'parked', rule: 'foot-parked', a: [1, 2], b: [1, 6], via: [[1, 3], [1, 4], [1, 5]] },
+  // C-T7: the same gap from the south side. A child leaving the home door (2,6) for the north (school, bakery) is tempted to go
+  // straight across through the gap: via the driveway (1,6), up the road, landing in the bay gap (1,3), which is not a walk node
+  // (so it is offered one way only, and the arrow points north).
+  { id: 'parked-south', rule: 'foot-parked', a: [2, 6], b: [1, 3], via: [[1, 6], [1, 5], [1, 4]] },
+  // The same from the kindergarten door (3,6) (the walk along the south pavement, then up through the gap) ...
+  { id: 'parked-south-kg', rule: 'foot-parked', a: [3, 6], b: [1, 3], via: [[2, 6], [1, 6], [1, 5], [1, 4]] },
+  // ... and from the school door (3,2) the other way: along the north pavement to the gap, then straight down to the driveway.
+  { id: 'parked-north-school', rule: 'foot-parked', a: [3, 2], b: [1, 6], via: [[2, 2], [1, 2], [1, 3], [1, 4], [1, 5]] },
 ];
 
 // Crossings. `tiles` run from ends[0] to ends[1]; the `ends` are pavement tiles (the kerbs).

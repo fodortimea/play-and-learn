@@ -135,7 +135,7 @@ Hungarian words: the standard terms *zebra, járda, járdaszegély, közlekedés
 ## Decided at approval (2026-12-22)
 
 1. **Name: *Közlekedj okosan!*** ("Travel smart!").
-2. **The guide character:** after the C-S1 sheet the user asked for **all three at random**: the bear cub, the bunny and the squirrel (2026-12-22). Each mission picks one of the three, never the same one twice in a row, so the friends take turns. All three need every pose (on foot ahead / look left / look right, in the car, portrait).
+2. **The guide character:** after the C-S1 sheet the user asked for **all three at random**: the bear cub, the bunny and the squirrel (2026-12-22). Each mission picks one of the three at random (amended 2026-12-22 after the first preview: repeats allowed, Appendix C). All three need every pose (on foot ahead / look left / look right, in the car, portrait).
 3. **Style approved** from the C-S1 corner (2026-12-22): `docs/spikes/city-art/style.md` is binding (120-unit tiles, ink outline, lights drawn standing up so their state is readable).
 4. **Words:** standard *járda* and *(közlekedési) lámpa*, as the kids use at home.
 5. **Road signs** (C-S3, user "Yes" 2026-12-22): the Romanian signs from Wikimedia Commons in `docs/spikes/city-signs/`, used unchanged (only editor metadata stripped), each author credited in `CREDITS.md`. No "priority to the right" sign exists in Romania: junction lessons use A34 (black X) or no sign.
@@ -220,3 +220,48 @@ Light cycle (Romania, HG 52–53; OUG 30(3)): car light red → red + amber → 
 | `city.end` | Nagyon ügyesen közlekedtél! Mindenhova biztonságosan eljutottunk. |
 
 Notes: `city.ask.zebra` is said at the first zebra of the session, `city.ask.zebra.short` after that. Every line is true per Appendix A (amber = stop if you still can, HG 53(1); flashing green = don't start, HG 60; zebra advice phrased as what we do). The arrival line is the recap of the rule met on that mission (the first mistake's rule if there was one, otherwise the main crossing on the route), else `city.done.plain`.
+
+## Appendix C: after the first preview (C-U1 findings, coordinator, 2026-12-22)
+
+User feedback on the v11/v12 previews and their decisions:
+- v11: the top-down animals "look a bit wonky" → redrawn upright (C-A3). Guide choice: "It could be random. I don't care if it's twice in a row" (replaces item 2's "never twice in a row"; done in C-T6).
+- v12: the front-facing figure "only looks at the screen and proceeds to go backwards" → the guide needs **front, back and side views** (C1). "All the tasks repeat … Can we make it more random where the mascot needs to go?" (only 24 distinct sessions) → **four new places** and **varied starting points** (C2–C4). User: "The ideas are ok. Proceed" (2026-12-22), with the coordinator's proposed words *iskola, óvoda, posta, nagymama*.
+
+### C1. The guide in four directions (C-A4 draws, C-T9 uses)
+- Files per animal (`bear`, `bunny`, `squirrel`), all `viewBox 0 0 120 120`, feet at the same height as the existing upright front view, same size and style:
+  - `guide-<a>-map.svg` (exists): **front**, used walking **down** the screen and standing still facing the viewer.
+  - `guide-<a>-map-back.svg` (new): **back**, walking **up**: back of the head with ears, backpack big and central, vest visible at the sides, no face.
+  - `guide-<a>-map-side.svg` (new): **side profile facing right**, walking **right**; the code mirrors it (`scaleX(-1)`) for walking left. Snout, eye, one ear in profile, backpack on the back (left side of the drawing), vest, one arm and two feet.
+- Ids in every view: `guide-feet` (walking motion), `guide-arm-left`/`guide-arm-right` where visible, `guide-backpack`.
+- **Looking at the kerb turns the whole figure** toward the street being checked: side view facing that screen direction on an east–west road; front (down) or back (up) view at z1 on the north–south road. The face slide of C-T6 is retired.
+
+### C2. Four new places (C-T7 defines them, C-A5 draws them)
+They replace the four filler plots (`FILLERS` in `city-data.js`). C-T7 decides the exact door tiles, door sides and car stops by the B2 rules (door on a pavement, car stop in a kerb lane clear of every crossing and stop line) and changes the ground map if a door needs pavement (C-A5 then redraws the ground).
+
+| id | Hungarian | Plot now | Building art | Bubble icon |
+|---|---|---|---|---|
+| `school` | iskola | flats at (3,0), 2×2 | `school` (+ `school-n`): a bigger building with a clock or bell, many windows | `icon-school` (school bag) |
+| `kindergarten` | óvoda | flats at (3,7), 2×2 | `kindergarten` (+ `-n`): small, colourful, low fence, sun or toy on the wall | `icon-kindergarten` (building blocks) |
+| `post` | posta | flats at (12,1), 2×2 | `post-office` (+ `-n`): post horn sign, yellow letterbox by the door | `icon-post` (envelope) |
+| `grandma` | nagymama | house at (14,1), 2×2 | `house-grandma` (+ `-n`): cosy cottage, flowers, bench | `icon-grandma` (glasses + heart, or a cake) |
+
+The town keeps every crossing, light, parked car and the short cut. Trees may move if a door or pavement needs the tile.
+
+### C3. Varied starts (C-T7)
+- The foot chain starts at **home, school, kindergarten or grandma** (random); the first spoken line names the start when it is not home (C4). The car missions still start on home's driveway (the car lives there).
+- Destinations: any place except the current one and the previous destination; the coverage rule (every ⭐ lesson met in a session) still holds.
+- Variety target, tested: at least **200 distinct sessions in 2000** generated (was 24), every place appears as a destination, and every start appears.
+
+### C4. New lines (C-T9 records exactly these; keys under `city.`)
+
+| Key | Hungarian |
+|---|---|
+| `city.go.school` | Menjünk el az iskolába! |
+| `city.go.kindergarten` | Menjünk el az óvodába! |
+| `city.go.post` | Menjünk el a postára! |
+| `city.go.grandma` | Menjünk el nagymamához! |
+| `city.from.school` | Most az iskolánál vagyunk. |
+| `city.from.kindergarten` | Most az óvodánál vagyunk. |
+| `city.from.grandma` | Most nagymamánál vagyunk. |
+
+Order at the start of a session that does not begin at home: `city.intro`, `city.from.<start>`, `city.foot`, `city.go.<to>`.
